@@ -593,3 +593,81 @@
 .capl .cs-stats { max-width: 1000px; margin-left: auto; margin-right: auto; }
 /* 인터뷰 도입 문장: 숫자 카드와 같은 왼쪽 선에 맞춤 */
 .capl .project-body .case p.cs-group { max-width: 1000px; margin-left: auto; margin-right: auto; text-align: left; }
+
+/* =====================================================================
+   저니맵: 왼쪽 행 이름 + 5단계 · 행동 흐름선 · 감정 곡선 · 기회
+   ===================================================================== */
+.capl .cs-jmap-wrap { overflow-x: auto; overscroll-behavior-x: contain; padding-bottom: 4px; }
+.capl .cs-jmap-wrap:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; border-radius: 12px; }
+.capl .cs-jmap {
+  display: grid; grid-template-columns: 112px repeat(5, minmax(0, 1fr)); column-gap: 12px; row-gap: 12px;
+  min-width: 880px;
+}
+.capl .project-body .case .cs-jmap p { max-width: none; margin: 0; }
+
+/* 행 이름: 어두운 라벨 칸 */
+.capl .project-body .case .cs-jm-label {
+  display: flex; align-items: center; justify-content: center; padding: 12px 8px; border-radius: 10px; text-align: center;
+  font-size: 12px; line-height: 1.4; font-weight: 600; color: var(--text);
+  background: rgba(255, 255, 255, .05); box-shadow: inset 0 0 0 1px rgba(255, 255, 255, .06);
+}
+
+/* 단계 머리: 이어진 보라 띠 + 번호 */
+.capl .project-body .case .cs-jm-phase {
+  position: relative; display: flex; align-items: center; justify-content: center; gap: 8px; padding: 12px 8px;
+  font-size: 14px; font-weight: 600; color: var(--text);
+  background: linear-gradient(rgba(113, 47, 255, .10), rgba(113, 47, 255, .18)); border-bottom: 1px solid rgba(186, 156, 255, .35);
+}
+.capl .cs-jm-phase:nth-child(2) { border-radius: 10px 0 0 0; }
+.capl .cs-jm-phase:nth-child(6) { border-radius: 0 10px 0 0; }
+.capl .cs-jm-phase b {
+  display: grid; place-items: center; width: 22px; height: 22px; border-radius: 6px; font-size: 12px; color: var(--text);
+  background: rgba(113, 47, 255, .3); box-shadow: inset 0 0 8px rgba(191, 151, 255, .35), 0 0 0 1px rgba(186, 156, 255, .3);
+}
+.capl .cs-jm-phase.is-loop b { background: #712fff; box-shadow: 0 0 14px rgba(113, 47, 255, .8), 0 0 0 1px rgba(214, 196, 255, .5); }
+
+/* 행동: 작은 카드가 화살표로 이어짐 */
+.capl .project-body .case .cs-jm-act {
+  position: relative; display: flex; align-items: center; justify-content: center; min-height: 64px; padding: 12px; border-radius: 12px; text-align: center;
+  font-size: 13px; line-height: 1.5; color: var(--body-text);
+  background: rgba(255, 255, 255, .02); box-shadow: inset 0 0 0 1px rgba(255, 255, 255, .1);
+}
+.capl .cs-jm-act:not(:nth-child(12))::after {
+  content: ""; position: absolute; z-index: 1; right: -11px; top: 50%; width: 10px; height: 10px; transform: translateY(-50%);
+  background: no-repeat center / 10px 10px url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 10 10'%3E%3Cpath d='M3 1.5 6.5 5 3 8.5' fill='none' stroke='%23b9a4ff' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
+}
+
+/* 감정 곡선 */
+.capl .cs-jm-curve { position: relative; grid-column: 2 / -1; height: 200px; border-radius: 12px;
+  background: rgba(255, 255, 255, .015); box-shadow: inset 0 0 0 1px rgba(255, 255, 255, .06); }
+.capl .cs-jm-curve svg { position: absolute; inset: 10px 0; width: 100%; height: calc(100% - 20px); overflow: visible; }
+.capl .cs-jm-base { stroke: rgba(255, 255, 255, .14); stroke-width: 1; stroke-dasharray: 4 6; vector-effect: non-scaling-stroke; }
+.capl .cs-jm-area { fill: url(#jmFill); }
+.capl .cs-jm-line { fill: none; stroke: #b9a4ff; stroke-width: 2; vector-effect: non-scaling-stroke; filter: drop-shadow(0 0 6px rgba(147, 130, 255, .8)); }
+.capl .project-body .case .cs-jm-pt {
+  position: absolute; left: var(--x); bottom: calc(100% - 10px - (100% - 20px) * var(--y)); transform: translateX(-50%);
+  display: flex; flex-direction: column-reverse; align-items: center; gap: 8px; width: 140px; text-align: center;
+  font-size: 12px; line-height: 1.4; font-weight: 500; color: var(--text);
+}
+.capl .cs-jm-pt i {
+  display: block; width: 12px; height: 12px; border-radius: 50%; margin-bottom: -6px;
+  background: #cdb6ff; box-shadow: 0 0 0 3px rgba(205, 182, 255, .2), 0 0 10px rgba(205, 182, 255, .8);
+}
+.capl .project-body .case .cs-jm-pt.is-low { color: #ffc2d1; }
+.capl .cs-jm-pt.is-low i { background: #ff9db3; box-shadow: 0 0 0 3px rgba(255, 157, 179, .2), 0 0 10px rgba(255, 127, 163, .7); }
+.capl .project-body .case .cs-jm-pt.is-worst { color: #ff9db3; font-weight: 600; }
+.capl .cs-jm-pt.is-worst i { width: 16px; height: 16px; margin-bottom: -8px; background: #ff5f8a; box-shadow: 0 0 0 4px rgba(255, 95, 138, .25), 0 0 16px rgba(255, 95, 138, .9); }
+
+/* 기회 */
+.capl .project-body .case .cs-jm-opp {
+  display: flex; align-items: center; justify-content: center; min-height: 52px; padding: 10px 12px; border-radius: 12px; text-align: center;
+  font-size: 13px; line-height: 1.5; font-weight: 500; color: #e3d8ff;
+  background: linear-gradient(rgba(60, 8, 126, 0), rgba(60, 8, 126, .3)), rgba(113, 47, 255, .10);
+  box-shadow: inset 0 0 12px rgba(191, 151, 255, .18), inset 0 0 0 1px rgba(186, 156, 255, .22);
+}
+.capl .project-body .case .cs-jm-opp.is-empty { color: var(--muted); background: none; box-shadow: inset 0 0 0 1px rgba(255, 255, 255, .06); font-weight: 400; }
+/* 모바일: 옆으로 넘겨도 행 이름은 왼쪽에 고정 */
+@media (max-width: 1023px) {
+  .capl .project-body .case .cs-jm-label { position: sticky; left: 0; z-index: 2; background: #0d0a22; box-shadow: inset 0 0 0 1px rgba(255, 255, 255, .08), 8px 0 12px rgba(3, 0, 20, .9); }
+  .capl .cs-jmap { grid-template-columns: 88px repeat(5, minmax(150px, 1fr)); }
+}

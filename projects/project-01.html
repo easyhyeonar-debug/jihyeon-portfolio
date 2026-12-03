@@ -9,7 +9,7 @@
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&display=swap">
   <link rel="stylesheet" href="../css/style.css?v=20261203r">
-  <link rel="stylesheet" href="../css/capl-reflect.css?v=20261204o">
+  <link rel="stylesheet" href="../css/capl-reflect.css?v=20261204q">
 </head>
 <body class="detail capl">
   <a href="../index.html#work" class="back-float" aria-label="작업 목록으로 돌아가기">
@@ -120,40 +120,51 @@
 
           <h3 class="cs-sub">저니맵</h3>
           <div class="cs-road">
-            <p class="cs-road-loop"><span aria-hidden="true">↺</span> 결과가 불발되면 1단계 프로필 수집부터 다시</p>
-            <ol class="cs-road-steps">
-              <li class="cs-road-legend" aria-hidden="true"><span></span><span>행동</span><span class="is-pain">페인포인트</span><span class="is-opp">캐플의 기회</span></li>
-              <li class="cs-road-step">
-                <p class="cs-road-node"><b>1</b>프로필 수집</p>
-                <p class="cs-road-do"><span class="cs-road-k">행동</span>지인·카페로 수집</p>
-                <p class="cs-road-pain"><span class="cs-road-k">페인포인트</span>형식이 제각각</p>
-                <p class="cs-road-opp"><span class="cs-road-k">캐플의 기회</span>구조화 프로필</p>
-              </li>
-              <li class="cs-road-step">
-                <p class="cs-road-node"><b>2</b>연락</p>
-                <p class="cs-road-do"><span class="cs-road-k">행동</span>배우·매니저 개별 연락</p>
-                <p class="cs-road-pain"><span class="cs-road-k">페인포인트</span>일일이 연락</p>
-                <p class="cs-road-opp"><span class="cs-road-k">캐플의 기회</span>앱 내 지원</p>
-              </li>
-              <li class="cs-road-step">
-                <p class="cs-road-node"><b>3</b>오디션</p>
-                <p class="cs-road-do"><span class="cs-road-k">행동</span>1~3회 진행</p>
-                <p class="cs-road-pain"><span class="cs-road-k">페인포인트</span>일정 조율</p>
-                <p class="cs-road-opp"><span class="cs-road-k">캐플의 기회</span>지원자 비교</p>
-              </li>
-              <li class="cs-road-step is-loop">
-                <p class="cs-road-node"><b>4</b>결과 통보</p>
-                <p class="cs-road-do"><span class="cs-road-k">행동</span>개별 통보</p>
-                <p class="cs-road-pain"><span class="cs-road-k">페인포인트</span>불발 시 처음부터 반복</p>
-                <p class="cs-road-opp"><span class="cs-road-k">캐플의 기회</span>상태 알림</p>
-              </li>
-              <li class="cs-road-step">
-                <p class="cs-road-node"><b>5</b>계약</p>
-                <p class="cs-road-do"><span class="cs-road-k">행동</span>계약서 수정</p>
-                <p class="cs-road-pain"><span class="cs-road-k">페인포인트</span>재작성</p>
-                <p class="cs-road-opp is-empty"><span class="cs-road-k">캐플의 기회</span>—</p>
-              </li>
-            </ol>
+            <p class="cs-road-loop"><span aria-hidden="true">↺</span> 4단계 결과 통보에서 불발되면 1단계 프로필 수집부터 다시</p>
+            <div class="cs-jmap-wrap" tabindex="0" role="region" aria-label="기존 캐스팅 과정 저니맵">
+              <div class="cs-jmap">
+                <p class="cs-jm-label cs-jm-label--phase">단계</p>
+                <p class="cs-jm-phase"><b>1</b>프로필 수집</p>
+                <p class="cs-jm-phase"><b>2</b>연락</p>
+                <p class="cs-jm-phase"><b>3</b>오디션</p>
+                <p class="cs-jm-phase is-loop"><b>4</b>결과 통보</p>
+                <p class="cs-jm-phase"><b>5</b>계약</p>
+
+                <p class="cs-jm-label">행동</p>
+                <p class="cs-jm-act">지인·카페로 프로필 수집</p>
+                <p class="cs-jm-act">배우·매니저에게 개별 연락</p>
+                <p class="cs-jm-act">오디션 1~3회 진행</p>
+                <p class="cs-jm-act">결과를 개별 통보</p>
+                <p class="cs-jm-act">계약서 수정</p>
+
+                <p class="cs-jm-label">감정 · 페인포인트</p>
+                <div class="cs-jm-curve">
+                  <svg viewBox="0 0 1000 180" preserveAspectRatio="none" aria-hidden="true" focusable="false">
+                    <defs>
+                      <linearGradient id="jmFill" x1="0" y1="0" x2="0" y2="1">
+                        <stop offset="0" stop-color="#9382ff" stop-opacity=".35"/>
+                        <stop offset="1" stop-color="#9382ff" stop-opacity="0"/>
+                      </linearGradient>
+                    </defs>
+                    <line class="cs-jm-base" x1="0" y1="60" x2="1000" y2="60"/>
+                    <path class="cs-jm-area" d="M100 60 C133.3 66.7 233.3 95.8 300 100 C366.7 104.2 433.3 78.3 500 85 C566.7 91.7 633.3 138.3 700 140 C766.7 141.7 866.7 102.5 900 95 L900 180 L100 180 Z"/>
+                    <path class="cs-jm-line" d="M100 60 C133.3 66.7 233.3 95.8 300 100 C366.7 104.2 433.3 78.3 500 85 C566.7 91.7 633.3 138.3 700 140 C766.7 141.7 866.7 102.5 900 95"/>
+                  </svg>
+                  <p class="cs-jm-pt" style="--x:10%;--y:.333"><i></i>형식이 제각각</p>
+                  <p class="cs-jm-pt is-low" style="--x:30%;--y:.556"><i></i>일일이 연락</p>
+                  <p class="cs-jm-pt is-low" style="--x:50%;--y:.472"><i></i>일정 조율</p>
+                  <p class="cs-jm-pt is-worst" style="--x:70%;--y:.778"><i></i>불발 시 처음부터 반복</p>
+                  <p class="cs-jm-pt is-low" style="--x:90%;--y:.528"><i></i>계약서 재작성</p>
+                </div>
+
+                <p class="cs-jm-label">캐플의 기회</p>
+                <p class="cs-jm-opp">구조화된 프로필</p>
+                <p class="cs-jm-opp">앱 안에서 지원</p>
+                <p class="cs-jm-opp">지원자 한눈에 비교</p>
+                <p class="cs-jm-opp">진행 상태 알림</p>
+                <p class="cs-jm-opp is-empty">—</p>
+              </div>
+            </div>
           </div>
 
           <div class="cs-statement">
