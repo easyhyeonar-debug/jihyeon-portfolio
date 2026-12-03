@@ -463,3 +463,38 @@
 
 /* ===== 맨 아래 반원 빛 삭제 ===== */
 .capl .rf-close { display: none; }
+
+/* ===== 인터뷰 결과: 표 대신 숫자 4개 ===== */
+.capl .cs-stats { list-style: none; margin: 32px 0 0; padding: 0; display: grid; grid-template-columns: repeat(2, 1fr);
+  border-top: 1px solid rgba(255, 255, 255, .14); border-bottom: 1px solid rgba(255, 255, 255, .14); }
+.capl .cs-stat { padding: 24px 16px 24px 0; }
+.capl .cs-stat:nth-child(even) { padding-left: 16px; border-left: 1px solid rgba(255, 255, 255, .08); }
+.capl .cs-stat:nth-child(-n+2) { border-bottom: 1px solid rgba(255, 255, 255, .08); }
+.capl .project-body .case .cs-stat p { max-width: none; margin: 0; }
+.capl .project-body .case .cs-stat-num {
+  font-size: 34px; line-height: 1.15; font-weight: 600; letter-spacing: -0.02em; color: #cdb6ff;
+}
+@supports ((-webkit-background-clip: text) or (background-clip: text)) {
+  .capl .project-body .case .cs-stat-num {
+    background-image: linear-gradient(180deg, #ffffff, #b9a4ff); -webkit-background-clip: text; background-clip: text; color: transparent;
+  }
+}
+.capl .cs-stat-num small { font-size: .55em; font-weight: 500; margin: 0 2px; }
+.capl .project-body .case .cs-stat-label { margin-top: 10px; font-size: 14px; line-height: 1.5; color: var(--text); font-weight: 500; }
+.capl .project-body .case .cs-stat-check { margin-top: 8px; font-size: 12px; line-height: 1.6; color: var(--muted); }
+@media (min-width: 1024px) {
+  .capl .cs-stats { grid-template-columns: repeat(4, 1fr); }
+  .capl .cs-stat, .capl .cs-stat:nth-child(even) { padding: 32px 24px; border-left: 1px solid rgba(255, 255, 255, .08); border-bottom: 0; }
+  .capl .cs-stat:nth-child(-n+2) { border-bottom: 0; }
+  .capl .cs-stat:first-child { padding-left: 0; border-left: 0; }
+  .capl .project-body .case .cs-stat-num { font-size: 44px; }
+}
+
+/* 인용: 숫자 바로 아래 가운데, 크게 */
+.capl .cs-quote--lead { margin: 48px auto 0; max-width: 720px; text-align: center; }
+.capl .project-body .case .cs-quote--lead p { font-size: 20px; line-height: 1.6; }
+.capl .cs-quote--lead cite { margin-top: 14px; }
+@media (min-width: 1024px) {
+  .capl .cs-quote--lead { margin-top: 56px; }
+  .capl .project-body .case .cs-quote--lead p { font-size: 24px; }
+}
