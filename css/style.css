@@ -1353,3 +1353,22 @@ html.paged {
 .project-body .case .step-title { font-size: 15px; }
 /* 개요 항목명 · 화면 상세 이름 · 주석 제목도 섹션 제목보다 작게 */
 .project .project-info dt, .project-body .case .sd-title span, .project-body .case .sd-head b { font-size: 15px; }
+
+/* ===== 간격 규칙 (웹 기준, 모든 화면 공통)
+   넘버링 → 제목 16px · 제목 → 본문 8px · 본문 → 내용(표·카드·이미지) 16px ===== */
+.project .overview-title, .project-body .case .case-label { margin-bottom: 16px; }
+.project .overview-headline, .project-body .case > h2 { margin-bottom: 8px; font-size: 20px; }
+/* 섹션 제목 바로 뒤가 본문이 아니라 소제목·결정 묶음이면 한 단계 띄움 */
+.project-body .case > h2 + .cs-sub, .project-body .case > h2 + .case-subtitle, .project-body .case > h2 + .cs-decision { margin-top: 24px; }
+/* 소제목·결정 제목 → 본문 8px */
+.project-body .case .cs-sub, .project-body .case .case-subtitle { margin-bottom: 8px; }
+.project-body .case .cs-decision-title { margin-bottom: 8px; }
+.project-body .case .cs-mini-title { margin-bottom: 8px; }
+/* 본문 → 내용 16px */
+.overview-visuals { margin-top: 16px; }
+.project-body .case .case-subtitle + p { margin-bottom: 16px; }
+.project-body .case .cs-method { margin-bottom: 0; }
+.cs-flow, .cs-table-wrap, .cs-quote, .cs-shots, .cs-pair, .cs-rank, .project-body .case .cs-tradeoff { margin-top: 16px; }@media (min-width: 1024px) {
+  .overview-body { row-gap: 16px; }
+  .overview-visuals { margin-top: 0; }
+}
