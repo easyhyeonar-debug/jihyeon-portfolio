@@ -448,3 +448,15 @@
 .capl .project-cover.rf-cover { padding-left: 0; padding-right: 0; }
 .capl .rf-cover > img { max-width: none; width: 100%; height: auto; border-radius: 0; box-shadow: none; }
 @media (max-width: 743px) { .capl .rf-cover > img { border-radius: 0; } }
+
+/* ===== 커버: 위쪽 고리 삭제, 사진을 맨 위부터 꽉 ===== */
+.capl .project-cover.rf-cover { padding: 0; }
+.capl .rf-horizon { display: none; }
+
+/* ===== 01 여정 배경: 원본 이미지를 자르지 않고 원본 비율 그대로 (화면 폭 꽉) ===== */
+.capl .cs-stage-bg { top: 50%; bottom: auto; height: auto; overflow: visible; transform: translateY(-50%);
+  -webkit-mask-image: none; mask-image: none; }
+.capl .cs-stage-bg img,
+.capl .cs-stage-bg img:nth-child(n) { position: static; display: block; width: 100%; height: auto; object-fit: initial; transform: none; }
+/* 배경이 위아래 글자보다 뒤에 있도록 */
+.capl #context > :not(.cs-stage) { position: relative; z-index: 1; }
