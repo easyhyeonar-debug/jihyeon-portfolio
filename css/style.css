@@ -1429,3 +1429,6 @@ html.paged {
 .project-body .overview-title { text-align: center; }
 /* 칩 톤 다운: 어두운 보라 배경 + 연보라 글씨 */
 .project-body .case .cs-decision-num, .project-body .case .cs-statement-label, .project-body .case .step-tag, .cs-tradeoff b { background: #2d1b4e; color: #cdb6ff; }
+
+/* 칩: 라운드 12px, 패딩 상하좌우 8px */
+.project-body .case .cs-decision-num, .project-body .case .cs-statement-label, .project-body .case .step-tag, .cs-tradeoff b { padding: 8px; border-radius: 12px; }
