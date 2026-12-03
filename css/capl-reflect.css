@@ -798,3 +798,27 @@
   .capl .cs-jm-loop::before { top: 18px; }
 }
 @media (max-width: 1023px) { .capl .project-body .case .cs-jm-phase { padding-left: 14px; } }
+
+/* ===== 저니맵: 모든 칸 카드로 통일 (줄마다 색 · 강조만 다르게) ===== */
+.capl .project-body .case .cs-jm-phase,
+.capl .project-body .case .cs-jm-label--phase,
+.capl .project-body .case .cs-jm-act,
+.capl .project-body .case .cs-jm-label--act,
+.capl .project-body .case .cs-jm-opp,
+.capl .project-body .case .cs-jm-label--opp { border: 0; border-radius: 12px; }
+.capl .cs-jm-phase:nth-child(2), .capl .cs-jm-phase:nth-child(6) { border-radius: 12px; }
+/* 단계: 밝은 회색 카드, 흰 글씨 굵게 */
+.capl .project-body .case .cs-jm-phase,
+.capl .project-body .case .cs-jm-label--phase {
+  min-height: 48px; padding: 12px; background: rgba(255, 255, 255, .07);
+  box-shadow: inset 0 0 0 1px rgba(255, 255, 255, .14);
+  font-size: 14px; font-weight: 700; color: var(--text);
+}
+/* 행동: 투명 유리 카드, 기본 굵기 */
+.capl .project-body .case .cs-jm-act,
+.capl .project-body .case .cs-jm-label--act { font-weight: 400; }
+.capl .project-body .case .cs-jm-label--act { font-weight: 600; }
+@media (max-width: 1023px) {
+  .capl .project-body .case .cs-jm-phase { justify-content: flex-start; padding: 12px 14px; border-radius: 12px; font-size: 14px; }
+  .capl .cs-jm-loop::after, .capl .cs-jm-loop::before { top: 24px; }
+}
