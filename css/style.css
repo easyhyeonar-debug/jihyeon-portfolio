@@ -1403,3 +1403,5 @@ html.paged {
 .project .overview-title, .project-body .case .case-label { margin-bottom: 16px; }
 .project .overview-headline, .project-body .case > h2 { margin-bottom: 12px; }
 .project-body .case .cs-sub, .project-body .case .case-subtitle, .project-body .case .cs-decision-title, .project-body .case .cs-mini-title { margin-bottom: 12px; }
+/* 넘버링 → 제목 8px */
+.project .overview-title, .project-body .case .case-label { margin-bottom: 8px; }
