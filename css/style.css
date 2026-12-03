@@ -240,7 +240,7 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
 /* 목차로 이동할 때 위쪽 여백 */
 .detail .case, .detail .overview { scroll-margin-top: 24px; }
 .overview { margin-bottom: 120px; }
-.project .overview-title { font-size: 13px; line-height: 1.6; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted); margin-bottom: 12px; }
+.project .overview-title { font-size: 13px; line-height: 1.6; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; color: #b49cff; margin-bottom: 12px; }
 .project .overview-headline { margin-bottom: 32px; font-size: 20px; line-height: 1.5; font-weight: 700; letter-spacing: -0.01em; }
 .overview p { margin-bottom: 0; font-size: 14px; }
 /* Overview 프로젝트 정보 (Team Project / Output / Period / 스토어) */
@@ -262,7 +262,7 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
 @media (min-width: 1024px) {
   .overview, .case { margin-bottom: 200px; }
 }
-.project-body .case .case-label { font-size: 13px; line-height: 1.6; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted); margin-bottom: 12px; }
+.project-body .case .case-label { font-size: 13px; line-height: 1.6; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; color: #b49cff; margin-bottom: 12px; }
 .case h2 { font-size: 20px; line-height: 1.5; font-weight: 700; letter-spacing: -0.01em; margin-bottom: 32px; } /* Overview 제목과 같은 크기 */
 .project-body .case p { margin-bottom: 0; font-size: 14px; }
 .project-body .case p + p { margin-top: 16px; }
