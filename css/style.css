@@ -13,6 +13,7 @@
   --bg: #0f0e16;
   --surface: #19172a;
   --text: #f1f1f6;
+  --body-text: #cfcfda; /* 본문 문단: 제목보다 살짝 어둡게 */
   --muted: #9b9db4;
   --line: rgba(255, 255, 255, .07);
   --accent: #7c97ff;
@@ -218,7 +219,10 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
 .project-cover + .project { padding-top: 64px; }
 .project h1 { font-size: clamp(30px, 7vw, 60px); line-height: 1.2; letter-spacing: -0.02em; }
 .project-meta { display: grid; grid-template-columns: 1fr 1fr; gap: 8px 16px; margin: 20px 0 36px; color: var(--muted); font-size: 14px; }
-.project-body p { max-width: 680px; font-size: 17px; line-height: 1.8; margin-bottom: 36px; }
+.project-body p { max-width: 680px; font-size: 17px; line-height: 1.8; margin-bottom: 36px; color: var(--body-text); }
+/* 강조 문장과 제목 역할의 문단은 그대로 흰색 */
+.project-body .cs-statement-text, .project-body .cs-quote p, .project-body .cs-mini-title,
+.project-body .ds-font, .project-body .sd-title, .project-body .sd-head { color: var(--text); }
 /* 상세 페이지 목차 */
 .case-toc { margin-bottom: 64px; border-top: 1px solid var(--line); }
 .case-toc ol { display: grid; grid-template-columns: repeat(2, 1fr); list-style: none; }
