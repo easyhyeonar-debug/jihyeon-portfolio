@@ -9,7 +9,7 @@
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&display=swap">
   <link rel="stylesheet" href="../css/style.css?v=20261203r">
-  <link rel="stylesheet" href="../css/capl-reflect.css?v=20261204j">
+  <link rel="stylesheet" href="../css/capl-reflect.css?v=20261204l">
 </head>
 <body class="detail capl">
   <a href="../index.html#work" class="back-float" aria-label="작업 목록으로 돌아가기">
@@ -119,18 +119,41 @@
           </blockquote>
 
           <h3 class="cs-sub">저니맵</h3>
-          <div class="cs-table-wrap" tabindex="0">
-            <table class="cs-table cs-journey">
-              <thead>
-                <tr class="cs-journey-loop" aria-hidden="true"><td></td><td colspan="4"><span>↺ 결과가 불발되면 프로필 수집부터 다시</span></td><td></td></tr>
-                <tr><th scope="col">단계</th><th scope="col">프로필 수집</th><th scope="col">연락</th><th scope="col">오디션</th><th scope="col">결과 통보</th><th scope="col">계약</th></tr>
-              </thead>
-              <tbody>
-                <tr><th scope="row">행동</th><td>지인·카페로 수집</td><td>배우·매니저 개별 연락</td><td>1~3회 진행</td><td>개별 통보</td><td>계약서 수정</td></tr>
-                <tr class="is-pain"><th scope="row">페인포인트</th><td>형식이 제각각</td><td>일일이 연락</td><td>일정 조율</td><td>불발 시 처음부터 반복</td><td>재작성</td></tr>
-                <tr class="is-opp"><th scope="row">캐플의 기회</th><td>구조화 프로필</td><td>앱 내 지원</td><td>지원자 비교</td><td>상태 알림</td><td>—</td></tr>
-              </tbody>
-            </table>
+          <div class="cs-road">
+            <p class="cs-road-loop"><span aria-hidden="true">↺</span> 결과가 불발되면 1단계 프로필 수집부터 다시</p>
+            <ol class="cs-road-steps">
+              <li class="cs-road-legend" aria-hidden="true"><span></span><span>행동</span><span class="is-pain">페인포인트</span><span class="is-opp">캐플의 기회</span></li>
+              <li class="cs-road-step">
+                <p class="cs-road-node"><b>1</b>프로필 수집</p>
+                <p class="cs-road-do"><span class="cs-road-k">행동</span>지인·카페로 수집</p>
+                <p class="cs-road-pain"><span class="cs-road-k">페인포인트</span>형식이 제각각</p>
+                <p class="cs-road-opp"><span class="cs-road-k">캐플의 기회</span>구조화 프로필</p>
+              </li>
+              <li class="cs-road-step">
+                <p class="cs-road-node"><b>2</b>연락</p>
+                <p class="cs-road-do"><span class="cs-road-k">행동</span>배우·매니저 개별 연락</p>
+                <p class="cs-road-pain"><span class="cs-road-k">페인포인트</span>일일이 연락</p>
+                <p class="cs-road-opp"><span class="cs-road-k">캐플의 기회</span>앱 내 지원</p>
+              </li>
+              <li class="cs-road-step">
+                <p class="cs-road-node"><b>3</b>오디션</p>
+                <p class="cs-road-do"><span class="cs-road-k">행동</span>1~3회 진행</p>
+                <p class="cs-road-pain"><span class="cs-road-k">페인포인트</span>일정 조율</p>
+                <p class="cs-road-opp"><span class="cs-road-k">캐플의 기회</span>지원자 비교</p>
+              </li>
+              <li class="cs-road-step is-loop">
+                <p class="cs-road-node"><b>4</b>결과 통보</p>
+                <p class="cs-road-do"><span class="cs-road-k">행동</span>개별 통보</p>
+                <p class="cs-road-pain"><span class="cs-road-k">페인포인트</span>불발 시 처음부터 반복</p>
+                <p class="cs-road-opp"><span class="cs-road-k">캐플의 기회</span>상태 알림</p>
+              </li>
+              <li class="cs-road-step">
+                <p class="cs-road-node"><b>5</b>계약</p>
+                <p class="cs-road-do"><span class="cs-road-k">행동</span>계약서 수정</p>
+                <p class="cs-road-pain"><span class="cs-road-k">페인포인트</span>재작성</p>
+                <p class="cs-road-opp is-empty"><span class="cs-road-k">캐플의 기회</span>—</p>
+              </li>
+            </ol>
           </div>
 
           <div class="cs-statement">

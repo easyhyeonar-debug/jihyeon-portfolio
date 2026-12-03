@@ -498,3 +498,79 @@
   .capl .cs-quote--lead { margin-top: 56px; }
   .capl .project-body .case .cs-quote--lead p { font-size: 24px; }
 }
+
+/* =====================================================================
+   저니맵 → 로드맵: 번호 노드가 선으로 이어지고, 단계마다 행동 · 페인포인트 · 기회
+   ===================================================================== */
+.capl .cs-road { margin-top: 32px; }
+.capl .project-body .case .cs-road p { max-width: none; margin: 0; }
+.capl .project-body .case .cs-road .cs-road-loop {
+  display: inline-flex; align-items: center; gap: 6px; margin-bottom: 24px; padding: 6px 14px; border-radius: 32px;
+  font-size: 12px; line-height: 20px; font-weight: 500; color: #ffb3d0;
+  box-shadow: inset 0 0 0 1px rgba(255, 140, 180, .35), inset 0 -7px 11px rgba(255, 120, 170, .12);
+}
+.capl .cs-road-steps { list-style: none; margin: 0; padding: 0; }
+.capl .cs-road-legend { display: none; }
+
+/* 모바일 · 태블릿: 세로 타임라인 */
+.capl .cs-road-step { position: relative; padding: 0 0 32px 44px; }
+.capl .cs-road-step:last-child { padding-bottom: 0; }
+.capl .cs-road-step:not(:last-child)::before {
+  content: ""; position: absolute; left: 14px; top: 34px; bottom: 4px; width: 1px;
+  background: linear-gradient(180deg, rgba(220, 205, 255, .8), rgba(147, 130, 255, .15)); box-shadow: 0 0 8px rgba(147, 130, 255, .5);
+}
+.capl .project-body .case .cs-road-node { display: flex; align-items: center; min-height: 28px; margin-bottom: 12px; font-size: 15px; font-weight: 600; color: var(--text); }
+.capl .cs-road-node b {
+  position: absolute; left: 0; top: 0; display: grid; place-items: center; width: 28px; height: 28px; border-radius: 8px;
+  font-size: 13px; font-weight: 700; color: var(--text);
+  background: linear-gradient(rgba(60, 8, 126, 0), rgba(60, 8, 126, .32)), rgba(113, 47, 255, .14);
+  box-shadow: inset 0 0 12px rgba(191, 151, 255, .3), 0 0 0 1px rgba(186, 156, 255, .28), 0 0 18px rgba(113, 47, 255, .35);
+}
+.capl .cs-road-step.is-loop .cs-road-node b {
+  color: #fff; background: linear-gradient(rgba(140, 90, 255, .2), rgba(113, 47, 255, .55)), rgba(113, 47, 255, .3);
+  box-shadow: inset 0 0 12px rgba(230, 210, 255, .45), 0 0 0 1px rgba(214, 196, 255, .5), 0 0 24px rgba(113, 47, 255, .7);
+}
+.capl .project-body .case .cs-road-do,
+.capl .project-body .case .cs-road-pain,
+.capl .project-body .case .cs-road-opp { display: flex; gap: 12px; padding: 8px 0; font-size: 14px; line-height: 1.5; border-top: 1px solid rgba(255, 255, 255, .06); }
+.capl .project-body .case .cs-road-do { color: var(--body-text); }
+.capl .project-body .case .cs-road-pain { color: #ffb3c4; }
+.capl .project-body .case .cs-road-opp { color: #d4c8ff; font-weight: 500; }
+.capl .project-body .case .cs-road-opp.is-empty { color: var(--muted); font-weight: 400; }
+.capl .cs-road-k { flex: 0 0 76px; font-size: 12px; line-height: 21px; font-weight: 500; color: var(--muted); }
+/* 페인포인트 · 기회 앞 색 점 */
+.capl .cs-road-pain::before, .capl .cs-road-opp::before,
+.capl .cs-road-legend .is-pain::before, .capl .cs-road-legend .is-opp::before {
+  content: ""; flex: none; align-self: center; width: 6px; height: 6px; border-radius: 50%; order: 1;
+}
+.capl .cs-road-pain::before, .capl .cs-road-legend .is-pain::before { background: #ff7fa3; box-shadow: 0 0 8px rgba(255, 127, 163, .7); }
+.capl .cs-road-opp::before, .capl .cs-road-legend .is-opp::before { background: #9382ff; box-shadow: 0 0 8px rgba(147, 130, 255, .8); }
+.capl .cs-road-opp.is-empty::before { display: none; }
+.capl .cs-road-pain .cs-road-k, .capl .cs-road-opp .cs-road-k { order: 0; }
+.capl .cs-road-pain::before, .capl .cs-road-opp::before { order: 1; margin-left: -6px; }
+.capl .cs-road-pain, .capl .cs-road-opp { flex-wrap: nowrap; }
+
+/* PC: 가로 로드맵 (왼쪽 범례 + 5단계) */
+@media (min-width: 1024px) {
+  .capl .cs-road-steps {
+    display: grid; grid-template-columns: 104px repeat(5, minmax(0, 1fr)); grid-template-rows: auto auto auto auto; column-gap: 20px;
+  }
+  .capl .cs-road-legend, .capl .cs-road-step { display: grid; grid-row: 1 / span 4; grid-template-rows: subgrid; padding: 0; }
+  .capl .cs-road-legend span { display: flex; align-items: center; gap: 8px; padding: 16px 0; font-size: 12px; font-weight: 500; color: var(--muted); border-top: 1px solid rgba(255, 255, 255, .1); }
+  .capl .cs-road-legend span:first-child { border-top: 0; }
+  .capl .cs-road-legend .is-pain::before, .capl .cs-road-legend .is-opp::before { order: -1; }
+  .capl .cs-road-k { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+  .capl .project-body .case .cs-road-node { position: relative; flex-direction: column; align-items: flex-start; gap: 12px; margin: 0; padding-bottom: 20px; }
+  .capl .cs-road-node b { position: static; }
+  /* 노드 사이 가로 빛줄기 */
+  .capl .cs-road-step:not(:last-child)::before {
+    left: 36px; right: -20px; top: 14px; bottom: auto; width: auto; height: 1px;
+    background: linear-gradient(90deg, rgba(220, 205, 255, .85), rgba(147, 130, 255, .2));
+  }
+  .capl .project-body .case .cs-road-do,
+  .capl .project-body .case .cs-road-pain,
+  .capl .project-body .case .cs-road-opp { padding: 16px 0; border-top: 1px solid rgba(255, 255, 255, .1); }
+  .capl .cs-road-pain::before, .capl .cs-road-opp::before { order: -1; margin: 0; align-self: flex-start; margin-top: 8px; }
+  .capl .cs-road-pain, .capl .cs-road-opp { gap: 8px; }
+}
+@media (max-width: 1023px) { .capl .cs-road-pain::before, .capl .cs-road-opp::before { display: none; } }
