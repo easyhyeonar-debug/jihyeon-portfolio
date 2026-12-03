@@ -589,3 +589,5 @@
   .capl .cs-stats { gap: 16px; }
   .capl .cs-stat, .capl .cs-stat:nth-child(even), .capl .cs-stat:nth-child(-n+2), .capl .cs-stat:first-child { padding: 28px 24px; }
 }
+/* 숫자 카드 좌우 여백 = 01 여정 카드와 같게 (최대 1000px, 가운데) */
+.capl .cs-stats { max-width: 1000px; margin-left: auto; margin-right: auto; }
