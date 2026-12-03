@@ -410,3 +410,25 @@
 .capl .project-body .case .cs-statement-text { font-size: 18px; line-height: 1.6; font-weight: 500; }
 .capl .cs-statement-text em { background: none; -webkit-background-clip: border-box; background-clip: border-box; color: #c9bcff; }
 @media (min-width: 1024px) { .capl .cs-statement { padding: 40px 0; } }
+
+/* ===== 01 여정 배경: 앱 화면 대신 보라 빛 그래픽 ===== */
+.capl .cs-stage-bg { display: block; overflow: visible; -webkit-mask-image: none; mask-image: none; }
+.capl .cs-stage-bg img {
+  position: absolute; left: 50%; top: 50%; width: 125%; max-width: 1500px; height: auto; aspect-ratio: auto;
+  transform: translate(-50%, -50%); border-radius: 0; box-shadow: none; filter: none; opacity: .85;
+  object-fit: contain;
+}
+.capl .cs-stage-bg img:nth-child(n) { transform: translate(-50%, -50%); }
+.capl .cs-stage::after { content: none; }
+@media (max-width: 1023px) {
+  .capl .cs-stage-bg img { width: 220%; max-width: none; transform: translate(-50%, -50%) rotate(90deg); }
+  .capl .cs-stage-bg img:nth-child(n) { transform: translate(-50%, -50%) rotate(90deg); }
+}
+.capl .cs-stage-bg { inset: -80px 0; overflow: hidden;
+  -webkit-mask-image: linear-gradient(180deg, transparent 0%, #000 25%, #000 75%, transparent 100%);
+          mask-image: linear-gradient(180deg, transparent 0%, #000 25%, #000 75%, transparent 100%); }
+.capl .cs-stage-bg img { width: 100%; max-width: 1100px; opacity: .75; }
+@media (max-width: 1023px) {
+  .capl .cs-stage-bg { inset: -40px 0; }
+  .capl .cs-stage-bg img { width: 160%; max-width: none; }
+}
