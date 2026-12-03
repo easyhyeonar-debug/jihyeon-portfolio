@@ -671,3 +671,35 @@
   .capl .project-body .case .cs-jm-label { position: sticky; left: 0; z-index: 2; background: #0d0a22; box-shadow: inset 0 0 0 1px rgba(255, 255, 255, .08), 8px 0 12px rgba(3, 0, 20, .9); }
   .capl .cs-jmap { grid-template-columns: 88px repeat(5, minmax(150px, 1fr)); }
 }
+
+/* ===== 저니맵: 감정 줄 대신, 1~4단계를 감싸는 반복 화살표 ===== */
+.capl .project-body .case .cs-jm-label { grid-column: 1; }
+.capl .project-body .case .cs-jm-loop {
+  position: relative; grid-column: 2 / span 4; height: 52px; margin: -4px calc((100% - 36px) / 8) 4px;
+  border: 1.5px solid #ff9db3; border-top: 0; border-radius: 0 0 18px 18px;
+  box-shadow: 0 6px 14px -8px rgba(255, 127, 163, .7);
+}
+/* 1단계로 돌아가는 화살촉 (왼쪽 위, 위를 향함) */
+.capl .cs-jm-loop::before {
+  content: ""; position: absolute; left: -6.5px; top: -2px; width: 0; height: 0;
+  border-left: 6px solid transparent; border-right: 6px solid transparent; border-bottom: 9px solid #ff9db3;
+  filter: drop-shadow(0 0 4px rgba(255, 127, 163, .8));
+}
+.capl .cs-jm-loop span {
+  position: absolute; left: 50%; bottom: 0; transform: translate(-50%, 50%);
+  display: inline-flex; align-items: center; gap: 6px; padding: 6px 14px; border-radius: 32px; white-space: nowrap;
+  font-size: 12px; line-height: 20px; font-weight: 600; color: #ffc2d1;
+  background: #120a1f; box-shadow: inset 0 0 0 1px rgba(255, 140, 180, .45), 0 0 16px rgba(255, 95, 138, .25);
+}
+.capl .cs-jm-loop b { font-weight: 700; }
+/* 반복 화살표 아래 라벨 자리만큼 띄움 */
+.capl .cs-jm-loop + .cs-jm-label, .capl .cs-jm-loop ~ .cs-jm-opp { margin-top: 18px; }
+/* 화살표 양끝을 1단계·4단계 카드 가운데에 정확히 맞춤 */
+.capl .project-body .case .cs-jm-loop { margin: -4px 0 4px; border: 0; border-radius: 0; box-shadow: none; --half: calc((100% - 36px) / 8); }
+.capl .cs-jm-loop::after {
+  content: ""; position: absolute; top: 0; bottom: 0; left: var(--half); right: var(--half);
+  border: 1.5px solid #ff9db3; border-top: 0; border-radius: 0 0 18px 18px;
+  box-shadow: 0 6px 14px -8px rgba(255, 127, 163, .7); pointer-events: none;
+}
+.capl .cs-jm-loop::before { left: calc(var(--half) - 5.25px); z-index: 1; }
+.capl .cs-jm-loop span { z-index: 1; }
