@@ -1,0 +1,376 @@
+/* =====================================================================
+   CAPL(project-01) 전용 스타일 — "violet event horizon"
+   - 서체(Pretendard · Montserrat)와 사용자가 맞춘 글자 크기는 그대로 유지
+   - 색 · 표면 · 컴포넌트 · 빛 연출만 이 페이지에 덮어씀 (body.capl 범위)
+   ===================================================================== */
+.capl {
+  --bg: #030014;
+  --band: #030014;
+  --surface: rgba(255, 255, 255, .01);
+  --thumb: #080519;
+  --text: #f4f0ff;
+  --body-text: #a8a6b7;   /* Lavender fog */
+  --muted: #918ea0;       /* Dusk lavender */
+  --line: rgba(255, 255, 255, .08);
+  --accent: #9382ff;
+  --card: rgba(255, 255, 255, .01);
+  --card-ring: inset 0 0 0 1px rgba(255, 255, 255, .1);
+
+  --rf-link: #9382ff;
+  --rf-pink: #e59cff;
+  --rf-lilac: #ba9cff;
+  --rf-blue: #9cb2ff;
+  --rf-edge: rgba(255, 255, 255, .1);
+  --rf-prism: linear-gradient(90deg, var(--rf-pink), var(--rf-lilac), var(--rf-blue));
+  --rf-prism-rim: linear-gradient(90deg, rgba(229, 156, 255, .24), rgba(186, 156, 255, .24), rgba(156, 178, 255, .24));
+  --rf-fade-rule: linear-gradient(90deg, rgba(255, 255, 255, 0), rgba(255, 255, 255, .08) 24.33%, rgba(255, 255, 255, .08) 74.78%, rgba(255, 255, 255, 0));
+  /* 미디어 베젤: 8px 유리 립 + 1px 테두리 */
+  --rf-bezel: 0 0 0 8px rgba(255, 255, 255, .03), 0 0 0 9px rgba(255, 255, 255, .1);
+  background: #030014;
+}
+.capl a { color: inherit; }
+.capl .project-body p a, .capl .project-body li a { color: var(--rf-link); }
+
+/* ---------- 제목: 위에서 비춘 듯한 펄 레터링 (굵기 500, 크기는 기존 유지) ---------- */
+.capl .project .overview-headline,
+.capl .project-body .case > h2 {
+  font-weight: 500;
+  letter-spacing: normal;
+  color: #fff;
+}
+@supports ((-webkit-background-clip: text) or (background-clip: text)) {
+  .capl .project .overview-headline,
+  .capl .project-body .case > h2 {
+    background-image: linear-gradient(#ffffff, rgba(255, 255, 255, .7));
+    -webkit-background-clip: text; background-clip: text;
+    color: transparent;
+  }
+}
+/* 항목 이름(소제목 · 결정 제목 · 단계 제목) = 연라일락, 500 */
+.capl .project-body .case .cs-sub,
+.capl .project-body .case .cs-decision-title,
+.capl .project-body .case .cs-mini-title,
+.capl .project-body .case .step-title,
+.capl .project-body .case .cs-js-title,
+.capl .project .project-info dt,
+.capl .project-body .case .sd-head b { color: var(--text); font-weight: 500; letter-spacing: normal; }
+
+/* ---------- 섹션 넘버링: 박스 없이 프리즘 글자 (자간 기본) ---------- */
+.capl .project .overview-title,
+.capl .project-body .case .case-label {
+  letter-spacing: normal; font-weight: 600; color: var(--rf-lilac);
+}
+@supports ((-webkit-background-clip: text) or (background-clip: text)) {
+  .capl .project .overview-title,
+  .capl .project-body .case .case-label {
+    background-image: var(--rf-prism);
+    -webkit-background-clip: text; background-clip: text; color: transparent;
+  }
+  .capl .project .overview-title { width: fit-content; }
+}
+
+/* ---------- 챕터 리드 가운데 정렬: 넘버링 · 제목 · 첫 문단 ---------- */
+.capl .project-body .case > .case-label,
+.capl .project-body .case > h2 { text-align: center; }
+.capl .project-body .case > .case-label { width: fit-content; margin-left: auto; margin-right: auto; }
+.capl .project-body .case > h2 + p { margin-left: auto; margin-right: auto; text-align: center; }
+
+/* ---------- 프리즘 배지: 본문 안 작은 라벨 ---------- */
+.capl .project-body .case .cs-decision-num,
+.capl .project-body .case .cs-statement-label,
+.capl .project-body .case .step-tag,
+.capl .project-body .case .cs-tradeoff b,
+.capl .project-body .case .cs-flow-loop,
+.capl .project-body .case .sd-title span {
+  position: relative;
+  display: inline-flex; align-items: center; width: fit-content; max-width: none;
+  min-height: 32px; padding: 6px 14px 6px 15px; border: 0; border-radius: 32px;
+  background: none;
+  box-shadow: inset 0 -7px 11px 0 rgba(164, 143, 255, .12);
+  -webkit-backdrop-filter: blur(6px); backdrop-filter: blur(6px);
+  font-weight: 500; letter-spacing: normal; line-height: 20px;
+  color: #e3d8ff;
+}
+.capl .project-body .case .cs-decision-num,
+.capl .project-body .case .cs-statement-label { display: flex; }
+/* 1px 프리즘 테두리 (마스크) */
+.capl .project-body .case .cs-decision-num::before,
+.capl .project-body .case .cs-statement-label::before,
+.capl .project-body .case .step-tag::before,
+.capl .project-body .case .cs-tradeoff b::before,
+.capl .project-body .case .cs-flow-loop::before,
+.capl .project-body .case .sd-title span::before {
+  content: ""; position: absolute; inset: 0; border-radius: inherit; padding: 1px; pointer-events: none;
+  background: var(--rf-prism-rim);
+  -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
+  -webkit-mask-composite: xor;
+          mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0); mask-composite: exclude;
+}
+/* 글자: 프리즘 색 위에 흰색 40% 베일 */
+@supports ((-webkit-background-clip: text) or (background-clip: text)) {
+  .capl .project-body .case .cs-decision-num,
+  .capl .project-body .case .cs-statement-label,
+  .capl .project-body .case .step-tag,
+  .capl .project-body .case .cs-tradeoff b,
+  .capl .project-body .case .sd-title span {
+    background-image: linear-gradient(rgba(255, 255, 255, .4), rgba(255, 255, 255, .4)), var(--rf-prism);
+    -webkit-background-clip: text; background-clip: text; color: transparent;
+  }
+}
+.capl .project-body .case .cs-tradeoff b { margin-right: 10px; vertical-align: middle; }
+/* 반복 경고만 분홍 기운 유지 */
+.capl .project-body .case .cs-flow-loop { color: #ffb3d0; box-shadow: inset 0 -7px 11px 0 rgba(255, 120, 170, .14); }
+.capl .project-body .case .cs-flow-loop::before { background: linear-gradient(90deg, rgba(255, 140, 180, .4), rgba(229, 156, 255, .3)); }
+/* 화면 상세 이름: 같은 배지, 조금 크게 */
+.capl .project-body .case .sd-title span { min-height: 40px; padding: 10px 22px; letter-spacing: .04em; }
+
+/* ---------- 목차: 끝이 사라지는 1px 선 ---------- */
+.capl .case-toc { border-top: 1px solid; border-image: var(--rf-fade-rule) 1; }
+.capl .case-toc li { border-bottom: 1px solid; border-image: var(--rf-fade-rule) 1; }
+.capl .case-toc a { color: rgba(255, 255, 255, .9); transition: color .3s cubic-bezier(.6, .6, 0, 1); }
+.capl .case-toc a:hover { color: rgba(255, 255, 255, .6); }
+.capl .case-toc .toc-num { color: var(--rf-lilac); }
+.capl .case-toc .toc-ko { color: var(--muted); }
+@media (min-width: 1024px) {
+  .capl .case-toc li { border-bottom: 0; }
+  .capl .case-toc { border-bottom: 1px solid; }
+}
+
+/* ---------- 섹션 배경: 따로 칠하지 않고 한 장의 미드나잇 ---------- */
+.capl .case-band { background: transparent; box-shadow: none; clip-path: none; }
+
+/* ---------- 개요 ---------- */
+.capl .overview-visuals img { border-radius: 16px; box-shadow: var(--rf-bezel); }
+.capl .project-info dd { color: var(--muted); }
+.capl .store-btn {
+  height: 36px; padding: 8px 16px; border-radius: 8px; font-size: 13px; font-weight: 500; color: var(--text);
+  background: linear-gradient(rgba(243, 238, 255, 0), rgba(243, 238, 255, .04)), rgba(147, 130, 255, .01);
+  box-shadow: inset 0 0 12px rgba(255, 255, 255, .08);
+  outline: 1px solid rgba(243, 238, 255, .08); outline-offset: -1px;
+  -webkit-backdrop-filter: blur(8px); backdrop-filter: blur(8px);
+}
+
+/* ---------- 표: 흐린 유리 + 은은한 선 ---------- */
+.capl .cs-table-wrap {
+  border-radius: 16px;
+  background: rgba(255, 255, 255, .01) radial-gradient(57.89% 132% at 65.79% -35%, rgba(120, 123, 255, .06), rgba(120, 123, 255, 0));
+  box-shadow: inset 0 0 0 1px var(--rf-edge);
+}
+.capl .cs-table th, .capl .cs-table td { border-bottom-color: rgba(255, 255, 255, .06); }
+.capl .cs-table tbody tr:last-child th, .capl .cs-table tbody tr:last-child td { border-bottom: 0; }
+.capl .cs-table thead th { color: var(--muted); font-weight: 500; letter-spacing: normal; }
+.capl .cs-table tbody th { color: var(--text); font-weight: 500; }
+.capl .cs-table td { color: var(--body-text); }
+.capl .cs-table .is-opp, .capl .cs-table tr.is-opp td { color: #d4c8ff; font-weight: 500; }
+/* 선택안 열: 안에서 켜진 보라 빛 */
+.capl .cs-ab .is-pick {
+  background: linear-gradient(rgba(60, 8, 126, 0), rgba(60, 8, 126, .32)), rgba(113, 47, 255, .12);
+  color: var(--text);
+}
+.capl .cs-ab thead .is-pick { color: #e3d8ff; box-shadow: inset 0 1px 0 rgba(191, 151, 255, .35); }
+
+/* ---------- 인용 · 문제 정의: 유리 카드 ---------- */
+.capl .cs-quote, .capl .cs-statement, .capl .sd-note {
+  position: relative;
+  border: 0; border-radius: 16px;
+  background-color: rgba(255, 255, 255, .01);
+  background-image: radial-gradient(57.89% 132% at 65.79% -35%, rgba(120, 123, 255, .06), rgba(120, 123, 255, 0)),
+                    linear-gradient(rgba(255, 255, 255, 0) 54.17%, rgba(255, 255, 255, .04));
+  box-shadow: none;
+  -webkit-backdrop-filter: blur(12px); backdrop-filter: blur(12px);
+}
+.capl .cs-quote::before, .capl .cs-statement::before, .capl .sd-note::before {
+  content: ""; position: absolute; inset: 0; border-radius: inherit; padding: 1px; pointer-events: none;
+  background: linear-gradient(180deg, rgba(255, 255, 255, .12), rgba(255, 255, 255, .03));
+  -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
+  -webkit-mask-composite: xor;
+          mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0); mask-composite: exclude;
+}
+.capl .cs-quote { padding: 24px 28px; }
+.capl .cs-quote cite { color: var(--muted); }
+/* 문제 정의는 핵심 결론이라 안쪽 테두리를 보라 빛으로 */
+.capl .cs-statement { box-shadow: inset 0 0 12px rgba(191, 151, 255, .24); }
+.capl .cs-statement::before { background: linear-gradient(90deg, rgba(229, 156, 255, .3), rgba(186, 156, 255, .3), rgba(156, 178, 255, .3)); }
+.capl .cs-statement-text em { color: #e3d8ff; }
+@supports ((-webkit-background-clip: text) or (background-clip: text)) {
+  .capl .cs-statement-text em { background-image: var(--rf-prism); -webkit-background-clip: text; background-clip: text; color: transparent; }
+}
+.capl .project-body .case .cs-tradeoff { color: var(--body-text); }
+
+/* ---------- 순위 리스트: 박스 대신 끝이 사라지는 선 ---------- */
+.capl .cs-rank li { background: none; border-radius: 0; padding: 12px 4px; border-bottom: 1px solid; border-image: var(--rf-fade-rule) 1; color: var(--body-text); }
+.capl .cs-rank li:last-child { border-bottom: 0; }
+
+/* ---------- 번호 배지: 칠한 색 대신 안에서 켜진 유리 ---------- */
+.capl .step-num, .capl .cs-js-num, .capl .cs-rank li::before {
+  color: var(--text); background: linear-gradient(rgba(60, 8, 126, 0), rgba(60, 8, 126, .32)), rgba(113, 47, 255, .14);
+  box-shadow: inset 0 0 12px rgba(191, 151, 255, .3), 0 0 0 1px rgba(186, 156, 255, .28), 0 0 18px rgba(113, 47, 255, .35);
+  -webkit-backdrop-filter: blur(8px); backdrop-filter: blur(8px);
+}
+.capl .step.is-key .step-num, .capl .cs-js.is-loop .cs-js-num, .capl .cs-rank li:first-child::before {
+  color: #fff; background: linear-gradient(rgba(140, 90, 255, .2), rgba(113, 47, 255, .55)), rgba(113, 47, 255, .3);
+  box-shadow: inset 0 0 12px rgba(230, 210, 255, .45), 0 0 0 1px rgba(214, 196, 255, .5), 0 0 24px rgba(113, 47, 255, .7);
+}
+/* 연결선: 가는 빛줄기 */
+.capl .step:not(:last-child)::before, .capl .cs-js:not(:last-child)::before { box-shadow: 0 0 8px rgba(147, 130, 255, .6); }
+@media (min-width: 744px) {
+  .capl .step:not(:last-child)::before { height: 1px; background: linear-gradient(90deg, rgba(220, 205, 255, .9), rgba(147, 130, 255, .15)); }
+}
+@media (min-width: 1024px) {
+  .capl .cs-js:not(:last-child)::before { height: 1px; top: 16px; background: linear-gradient(90deg, rgba(220, 205, 255, .9), rgba(147, 130, 255, .15)); }
+}
+@media (max-width: 1023px) {
+  .capl .cs-js:not(:last-child)::before { width: 1px; left: 16px; background: linear-gradient(180deg, rgba(220, 205, 255, .9), rgba(147, 130, 255, .15)); }
+}
+
+/* ---------- 유리 패널 (서비스 구조 · 01 여정) ---------- */
+.capl .steps-panel, .capl .project-body .case .cs-glass {
+  position: relative; border-radius: 24px;
+  background-color: rgba(255, 255, 255, .02);
+  background-image: radial-gradient(60% 120% at 50% -30%, rgba(120, 123, 255, .10), rgba(120, 123, 255, 0)),
+                    linear-gradient(rgba(255, 255, 255, 0) 50%, rgba(255, 255, 255, .04));
+  box-shadow: inset 0 0 0 1px var(--rf-edge), inset 0 -7px 24px rgba(164, 143, 255, .08);
+}
+.capl .project-body .case .cs-glass { background-color: rgba(3, 0, 20, .35); -webkit-backdrop-filter: blur(16px) saturate(1.15); backdrop-filter: blur(16px) saturate(1.15); }
+.capl .project-body .case .step-desc, .capl .project-body .case .cs-js-desc { color: var(--muted); }
+/* 01 여정 뒤 UI: 보라 빛이 위쪽 가운데에 고이도록 */
+.capl .cs-stage::after {
+  content: ""; position: absolute; z-index: -1; left: 50%; top: 10%; width: min(720px, 90%); height: 60%; transform: translateX(-50%);
+  background: radial-gradient(50% 50% at 50% 50%, rgba(113, 47, 255, .28), rgba(113, 47, 255, 0));
+  pointer-events: none;
+}
+.capl .cs-stage-bg img { filter: brightness(.32) saturate(.8); box-shadow: 0 0 0 1px rgba(255, 255, 255, .08); }
+
+/* ---------- 이미지: 미디어 베젤 ---------- */
+.capl .cs-shot img { border-radius: 16px; box-shadow: var(--rf-bezel), 0 30px 60px rgba(0, 0, 0, .4); }
+.capl .cs-shot figcaption { margin-top: 18px; color: var(--muted); }
+.capl .sd-phone { border-radius: 28px; box-shadow: var(--rf-bezel), 0 0 80px rgba(113, 47, 255, .22); }
+.capl .sf-phone { box-shadow: var(--rf-bezel), 0 20px 40px rgba(0, 0, 0, .45); }
+.capl .cs-shots-arrow {
+  color: var(--text);
+  background: linear-gradient(rgba(60, 8, 126, 0), rgba(60, 8, 126, .32)), rgba(113, 47, 255, .14);
+  box-shadow: inset 0 0 12px rgba(191, 151, 255, .3), 0 0 0 1px rgba(186, 156, 255, .28), 0 0 18px rgba(113, 47, 255, .35);
+}
+.capl .sd-pin, .capl .sd-num { background: #712fff; box-shadow: 0 0 0 4px rgba(113, 47, 255, .22), 0 0 14px rgba(147, 130, 255, .8); }
+.capl .sd-num { box-shadow: none; }
+
+/* ---------- 디자인 시스템 패널 ---------- */
+.capl .ds-panel {
+  border: 0; border-radius: 24px; background: rgba(255, 255, 255, .01);
+  box-shadow: inset 0 0 0 1px var(--rf-edge), inset 0 0 0 8px rgba(255, 255, 255, .015);
+}
+.capl .ds-box { border: 1px solid rgba(255, 255, 255, .06); border-radius: 16px; background: radial-gradient(100% 146.88% at 100% 100%, rgba(255, 255, 255, .03), rgba(3, 0, 20, 0)); }
+.capl .ds-heading { color: var(--muted); }
+
+/* ---------- 뒤로가기: 내비 캡슐 유리 ---------- */
+.capl .back-float {
+  color: rgba(255, 255, 255, .9);
+  background: rgba(3, 0, 20, .35);
+  box-shadow: inset 0 0 0 1px rgba(255, 255, 255, .08);
+  -webkit-backdrop-filter: blur(16px); backdrop-filter: blur(16px);
+}
+.capl .back-float:hover { background: rgba(255, 255, 255, .06); }
+
+/* =====================================================================
+   오비탈 호라이즌 — 커버(시작)와 마무리(끝)에 같은 빛
+   ===================================================================== */
+.capl .project-cover.rf-cover {
+  position: relative; isolation: isolate; overflow: hidden;
+  padding: 168px 20px 0; background: #030014;
+}
+.capl .rf-cover > img {
+  position: relative; z-index: 1; display: block; width: 100%; max-width: 1216px; height: auto; margin: 0 auto;
+  border-radius: 16px 16px 0 0;
+  box-shadow: 0 0 0 8px rgba(255, 255, 255, .03), 0 0 0 9px rgba(255, 255, 255, .1);
+}
+/* 이미지 아래쪽은 캔버스로 녹아들게 */
+.capl .rf-cover::after {
+  content: ""; position: absolute; z-index: 2; left: 0; right: 0; bottom: 0; height: 18%;
+  background: linear-gradient(rgba(3, 0, 20, 0), #030014); pointer-events: none;
+}
+.rf-horizon {
+  --core: 230px;
+  position: absolute; z-index: 0; left: 50%; top: 168px; width: 0; height: 0; pointer-events: none;
+}
+/* 은은한 중앙 안개 + 동심원 궤도 3개 */
+.rf-horizon::before {
+  content: ""; position: absolute; left: -370px; top: -370px; width: 740px; height: 740px; border-radius: 50%;
+  background:
+    radial-gradient(circle, transparent 189px, rgba(255, 255, 255, .12) 190px, transparent 191px),
+    radial-gradient(circle, transparent 284px, rgba(255, 255, 255, .08) 285px, transparent 286px),
+    radial-gradient(circle, transparent 368px, rgba(255, 255, 255, .06) 369px, transparent 370px),
+    radial-gradient(circle, rgba(113, 47, 255, .18), rgba(113, 47, 255, 0) 70%);
+  animation: rf-spin 100s linear infinite;
+}
+/* 어두운 코어 + 하얗게 달아오른 안쪽 테 + 보라 번짐 */
+.rf-core {
+  position: absolute; left: calc(var(--core) / -2); top: calc(var(--core) / -2); width: var(--core); height: var(--core); border-radius: 50%;
+  background: radial-gradient(circle at 50% 40%, #0b0624, #030014 70%);
+  box-shadow:
+    0 0 0 3px rgba(250, 246, 255, .95),
+    0 0 0 8px rgba(214, 196, 255, .35),
+    0 0 8px 6px rgba(240, 232, 255, .8),
+    0 0 60px 18px rgba(113, 47, 255, .65),
+    0 0 160px 60px rgba(113, 47, 255, .25);
+}
+/* 별: 1–3px 점, 코어 근처에 몰리게 */
+.rf-stars {
+  position: absolute; left: 0; top: 0; width: 2px; height: 2px; border-radius: 50%; background: transparent;
+  box-shadow:
+    -160px -150px 0 0 rgba(255,255,255,.7), 140px -170px 0 0 rgba(255,255,255,.5), -230px -60px 0 0 rgba(255,255,255,.45),
+    210px -90px 0 0 rgba(255,255,255,.65), -90px -230px 0 0 rgba(255,255,255,.4), 70px -250px 0 -.5px rgba(255,255,255,.6),
+    -320px -140px 0 -.5px rgba(255,255,255,.35), 300px -30px 0 0 rgba(255,255,255,.4), -40px -300px 0 0 rgba(255,255,255,.3),
+    250px -220px 0 .5px rgba(255,255,255,.55), -270px -250px 0 0 rgba(255,255,255,.3), 380px -160px 0 -.5px rgba(255,255,255,.35),
+    -420px -40px 0 0 rgba(255,255,255,.25), 450px -90px 0 0 rgba(255,255,255,.25), -150px -320px 0 -.5px rgba(255,255,255,.35),
+    170px -330px 0 0 rgba(255,255,255,.3), -520px -150px 0 -.5px rgba(255,255,255,.2), 540px -200px 0 0 rgba(255,255,255,.2),
+    -360px -300px 0 .5px rgba(255,255,255,.3), 360px -290px 0 0 rgba(255,255,255,.25), 20px -140px 0 -.5px rgba(255,255,255,.5);
+  animation: rf-spin 70s linear infinite;
+}
+@keyframes rf-spin { to { transform: rotate(360deg); } }
+@media (prefers-reduced-motion: reduce) { .rf-horizon::before, .rf-stars, .rf-close-stars { animation: none; } }
+
+@media (max-width: 743px) {
+  .capl .project-cover.rf-cover { padding-top: 112px; }
+  .rf-horizon { top: 112px; transform: scale(.55); }
+  .capl .rf-cover > img { border-radius: 12px 12px 0 0; }
+}
+@media (min-width: 744px) and (max-width: 1023px) {
+  .capl .project-cover.rf-cover { padding-top: 140px; }
+  .rf-horizon { top: 140px; transform: scale(.8); }
+}
+
+/* ---------- 마무리: 같은 고리를 적도에서 자른 빛의 띠 ---------- */
+.rf-close { position: relative; height: 340px; overflow: hidden; pointer-events: none; }
+.rf-close::before { /* 적도에서 잘린 고리 */
+  content: ""; position: absolute; left: 50%; bottom: -300px; width: 600px; height: 600px; margin-left: -300px; border-radius: 50%;
+  background: radial-gradient(circle at 50% 30%, #0b0624, #030014 70%);
+  box-shadow:
+    0 0 0 2px rgba(250, 246, 255, .9),
+    0 0 0 7px rgba(214, 196, 255, .25),
+    0 0 10px 6px rgba(240, 232, 255, .55),
+    0 0 80px 24px rgba(113, 47, 255, .5);
+}
+.rf-close::after { /* 이음매를 따라 옆으로 번지는 보라 리본 */
+  content: ""; position: absolute; left: 50%; bottom: -15px; width: 950px; max-width: 120%; height: 30px; transform: translateX(-50%);
+  border-radius: 50%; background: rgba(160, 120, 255, .85); filter: blur(18px);
+}
+.rf-close-stars {
+  position: absolute; left: 50%; bottom: 120px; width: 2px; height: 2px; border-radius: 50%;
+  box-shadow:
+    -220px -40px 0 0 rgba(255,255,255,.5), 200px -60px 0 0 rgba(255,255,255,.4), -90px -80px 0 -.5px rgba(255,255,255,.55),
+    120px -20px 0 0 rgba(255,255,255,.35), -340px 10px 0 -.5px rgba(255,255,255,.3), 330px -10px 0 0 rgba(255,255,255,.3),
+    20px -70px 0 -.5px rgba(255,255,255,.45), -160px 30px 0 0 rgba(255,255,255,.35), 260px 40px 0 -.5px rgba(255,255,255,.3);
+}
+@media (max-width: 743px) {
+  .rf-close { height: 220px; }
+  .rf-close::before { width: 360px; height: 360px; margin-left: -180px; bottom: -180px; }
+}
+
+/* ---------- 푸터: 위쪽 가운데에만 남는 잔광 ---------- */
+.capl .site-footer {
+  position: relative;
+  background-color: #030014;
+  background-image: radial-gradient(50% 44.06% at 50% 0%, rgba(147, 130, 255, .08), rgba(147, 130, 255, 0));
+  border-top: 1px solid rgba(255, 255, 255, .1);
+  color: var(--muted);
+}
