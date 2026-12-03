@@ -432,3 +432,10 @@
   .capl .cs-stage-bg { inset: -40px 0; }
   .capl .cs-stage-bg img { width: 160%; max-width: none; }
 }
+
+/* ===== 01 여정 배경: 화면 양끝까지 꽉 채움 ===== */
+.capl .cs-stage-bg { left: 50%; right: auto; width: 100vw; margin-left: -50vw; }
+.capl .cs-stage-bg img,
+.capl .cs-stage-bg img:nth-child(n) {
+  left: 0; top: 0; width: 100%; height: 100%; max-width: none; transform: none; object-fit: fill;
+}
