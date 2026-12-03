@@ -378,3 +378,35 @@
 /* 제목 크기 24px */
 .capl .project .overview-headline,
 .capl .project-body .case > h2 { font-size: 24px; line-height: 1.4; }
+
+/* =====================================================================
+   덜 기계적으로: 표 · 인용 · 문제 정의에서 상자를 걷어냄
+   ===================================================================== */
+/* 표: 배경·테두리 상자 없이 가로선만 */
+.capl .cs-table-wrap { border-radius: 0; background: none; box-shadow: none; border-top: 1px solid rgba(255, 255, 255, .14); }
+.capl .cs-table th, .capl .cs-table td { padding: 16px 20px 16px 0; border-bottom: 1px solid rgba(255, 255, 255, .06); }
+.capl .cs-table tbody tr:last-child th, .capl .cs-table tbody tr:last-child td { border-bottom: 1px solid rgba(255, 255, 255, .06); }
+.capl .cs-table thead th { padding-top: 12px; padding-bottom: 12px; font-size: 12px; font-weight: 500; color: var(--muted); border-bottom-color: rgba(255, 255, 255, .1); }
+.capl .cs-table tbody th { font-weight: 600; }
+.capl .cs-journey-loop td { padding: 14px 20px 0 0; border-bottom: 0; }
+/* 선택안: 칠한 칸 대신 글자 밝기와 작은 점 하나 */
+.capl .cs-ab .is-pick { background: none; color: var(--text); }
+.capl .cs-ab thead .is-pick { box-shadow: none; color: var(--text); }
+.capl .cs-ab thead .is-pick::before {
+  content: ""; display: inline-block; width: 6px; height: 6px; margin: 0 8px 2px 0; border-radius: 50%;
+  background: #9382ff; vertical-align: middle;
+}
+.capl .cs-ab td:not(.is-pick) { color: var(--muted); }
+
+/* 인용: 카드 없이 문장만 크게 */
+.capl .cs-quote, .capl .cs-statement { background: none; box-shadow: none; -webkit-backdrop-filter: none; backdrop-filter: none; border-radius: 0; }
+.capl .cs-quote::before, .capl .cs-statement::before { content: none; }
+.capl .cs-quote { padding: 8px 0 0; }
+.capl .project-body .case .cs-quote p { font-size: 18px; line-height: 1.6; font-weight: 500; color: var(--text); }
+.capl .cs-quote cite { margin-top: 10px; font-size: 13px; }
+
+/* 문제 정의: 위아래 선 사이에 한 문장 */
+.capl .cs-statement { padding: 32px 0; border-top: 1px solid rgba(255, 255, 255, .14); border-bottom: 1px solid rgba(255, 255, 255, .14); }
+.capl .project-body .case .cs-statement-text { font-size: 18px; line-height: 1.6; font-weight: 500; }
+.capl .cs-statement-text em { background: none; -webkit-background-clip: border-box; background-clip: border-box; color: #c9bcff; }
+@media (min-width: 1024px) { .capl .cs-statement { padding: 40px 0; } }
