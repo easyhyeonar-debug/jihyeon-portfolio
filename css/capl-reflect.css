@@ -374,3 +374,7 @@
   border-top: 1px solid rgba(255, 255, 255, .1);
   color: var(--muted);
 }
+
+/* 제목 크기 24px */
+.capl .project .overview-headline,
+.capl .project-body .case > h2 { font-size: 24px; line-height: 1.4; }
