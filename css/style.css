@@ -219,7 +219,7 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
 .project-cover + .project { padding-top: 64px; }
 .project h1 { font-size: clamp(30px, 7vw, 60px); line-height: 1.2; letter-spacing: -0.02em; }
 .project-meta { display: grid; grid-template-columns: 1fr 1fr; gap: 8px 16px; margin: 20px 0 36px; color: var(--muted); font-size: 14px; }
-.project-body p { max-width: 680px; font-size: 17px; line-height: 1.8; margin-bottom: 36px; color: var(--body-text); }
+.project-body p { max-width: 680px; font-size: 14px; line-height: 1.8; margin-bottom: 36px; color: var(--body-text); }
 /* 강조 문장과 제목 역할의 문단은 그대로 흰색 */
 .project-body .cs-statement-text, .project-body .cs-quote p, .project-body .cs-mini-title,
 .project-body .ds-font, .project-body .sd-title, .project-body .sd-head { color: var(--text); }
@@ -694,12 +694,12 @@ html.paged {
 @media (min-width: 744px) {
   :root { --header-h: 64px; --gutter: 32px; --section-y: 104px; }
   .back-float { top: 24px; left: calc(24px + var(--safe-l)); width: 48px; height: 48px; }
-  .overview p { font-size: 18px; }
+  .overview p { font-size: 14px; }
   .project-info dt { font-size: 18px; }
   .project-info dd { font-size: 16px; }
   .case h2 { font-size: 28px; }
   .project .overview-headline { font-size: 28px; }
-  .project-body .case p { font-size: 18px; }
+  .project-body .case p { font-size: 14px; }
   .project-body .case .case-note { font-size: 13px; }
   .case-subtitle { font-size: 24px; } /* 가설 수정 제목과 같은 크기 */
   .case-list { font-size: 18px; }
@@ -1007,7 +1007,7 @@ html.paged {
   .project-body .case .case-subtitle, .project-body .case .hypo .hypo-title, .project-body .case .verify .hypo-title, .project-body .case .case-screen h3 { font-size: 24px; }
   .project-body .case .case-subtitle { margin-top: 96px; }
   .project-body .case .hypo, .project-body .case .verify { margin-top: 96px; }
-  .project-body .case .hypo-title + .hypo-sub, .project-body .case .case-subtitle + p { font-size: 16px; }
+  .project-body .case .hypo-title + .hypo-sub, .project-body .case .case-subtitle + p { font-size: 14px; }
   .str-card .str-head, .flow-node h4, .project-body .case .persona-quote, .project-body .case .vs-head .persona-quote, .ctx-title,
   .project-body .case .hs-new-text, .project-body .case .verify .verify-hypo { font-size: 18px; }
   .project-body .case .verify + .hypo { margin-top: 64px; }
