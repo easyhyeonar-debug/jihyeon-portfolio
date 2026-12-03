@@ -8,7 +8,7 @@
   <title>프로젝트 01 — 이지현 포트폴리오</title>
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&display=swap">
-  <link rel="stylesheet" href="../css/style.css?v=20261118e">
+  <link rel="stylesheet" href="../css/style.css?v=20261203a">
 </head>
 <body class="detail">
   <a href="../index.html#work" class="back-float" aria-label="작업 목록으로 돌아가기">
@@ -25,10 +25,10 @@
         <nav class="case-toc" aria-label="목차">
           <ol>
             <li><a href="#overview"><span class="toc-num">00</span><span class="toc-en">Overview</span><span class="toc-ko">개요</span></a></li>
-            <li><a href="#research"><span class="toc-num">01</span><span class="toc-en">Desk Research</span><span class="toc-ko">데스크 리서치</span></a></li>
-            <li><a href="#insight"><span class="toc-num">02</span><span class="toc-en">Insight</span><span class="toc-ko">인사이트</span></a></li>
-            <li><a href="#strategy"><span class="toc-num">03</span><span class="toc-en">Strategy</span><span class="toc-ko">전략과 구조</span></a></li>
-            <li><a href="#design"><span class="toc-num">04</span><span class="toc-en">Design</span><span class="toc-ko">디자인 결정</span></a></li>
+            <li><a href="#context"><span class="toc-num">01</span><span class="toc-en">Context &amp; Problem</span><span class="toc-ko">배경과 문제</span></a></li>
+            <li><a href="#insights"><span class="toc-num">02</span><span class="toc-en">Key Insights</span><span class="toc-ko">핵심 발견</span></a></li>
+            <li><a href="#decisions"><span class="toc-num">03</span><span class="toc-en">Key Decisions</span><span class="toc-ko">핵심 결정</span></a></li>
+            <li><a href="#design"><span class="toc-num">04</span><span class="toc-en">Final Design</span><span class="toc-ko">최종 디자인</span></a></li>
             <li><a href="#result"><span class="toc-num">05</span><span class="toc-en">Launch</span><span class="toc-ko">출시와 회고</span></a></li>
           </ol>
         </nav>
@@ -67,343 +67,185 @@
           </div>
         </section>
 
-        <!-- 1. 왜 만들었어? — 짧게 -->
-        <section class="case case-band" id="research" aria-labelledby="research-title">
-          <p class="case-label">01 Desk Research</p>
-          <h2 id="research-title">작품도 배우도 늘었는데, 둘을 잇는 길은 그대로였다</h2>
-          <div class="case-head">
-            <div>
-              <p>제작사로서 작품을 준비할 때마다 같은 벽에 부딪혔습니다. 이미 알려진 배우는 비싸고, 새로운 얼굴은 찾을 곳이 없었습니다.</p>
-              <p>이 문제는 제가 먼저 겪었습니다. 영화 현장에 미술소품 담당으로 참여했지만, 제작이 원활히 돌아가도록 제작실장 역할까지 도맡았습니다. 그때 처음 배우 섭외를 맡으면서, 인맥이 없으면 단역 한 명 구하기도 어렵다는 걸 알게 됐습니다. 회사 매니지먼트를 통해 연기학원을 소개받고, 직접 오디션을 보러 가고, 출연료를 하나하나 맞춰야 했습니다.</p>
-            </div>
-            <div class="scroller-nav" role="group" aria-label="문제점 카드 넘기기">
-              <button type="button" class="scroller-btn" data-dir="-1" aria-label="이전 카드"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
-              <button type="button" class="scroller-btn" data-dir="1" aria-label="다음 카드"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
-            </div>
-          </div>
-          <ul class="case-scroller" aria-label="문제점 4가지 (옆으로 넘겨 보기)" tabindex="0">
-            <li class="case-card problem-card">
-              <img class="pc-bg" src="../images/project-01/problem-01.jpg" alt="" loading="lazy" aria-hidden="true">
-              <svg class="pc-icon" viewBox="0 0 24 24" width="40" height="40" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 17l6-6 4 4 8-8"/><path d="M14 7h7v7"/></svg>
-              <div class="pc-body">
-                <h3 class="pc-title">해마다 커지는 콘텐츠 시장</h3>
-                <p class="pc-desc">OTT, 유튜브 오리지널, 웹드라마, 숏폼까지 배우가 설 무대가 빠르게 늘고 있다.</p>
-                <div class="pc-extra">
-                  <p class="pc-stat"><strong>128.3조 → 157.4조 원</strong>국내 콘텐츠산업 매출 2020 → 2024 (4년간 약 23% 증가)</p>
-                  <p class="pc-source">출처: 문화체육관광부 콘텐츠산업조사</p>
-                </div>
-              </div>
-            </li>
-            <li class="case-card problem-card">
-              <img class="pc-bg" src="../images/project-01/problem-02.jpg" alt="" loading="lazy" aria-hidden="true">
-              <svg class="pc-icon" viewBox="0 0 24 24" width="40" height="40" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 17H7a5 5 0 0 1 0-10h2"/><path d="M15 7h2a5 5 0 0 1 4 8"/><path d="M8 12h3"/><path d="M3 3l18 18"/></svg>
-              <div class="pc-body">
-                <h3 class="pc-title">작품도 배우도 늘었지만 둘을 잇는 길은 한정적</h3>
-                <p class="pc-desc">작품과 활동하는 예술인은 해마다 늘었지만, 캐스팅은 여전히 에이전시와 지인 추천, 학원에 기대고 있었다.</p>
-                <div class="pc-extra">
-                  <p class="pc-stat"><strong>10만 → 20만 명</strong>예술활동증명을 받은 활동하는 예술인 2021 → 2025 (4년 반 만에 2배)</p>
-                  <p class="pc-source">출처: 한국예술인복지재단</p>
-                </div>
-              </div>
-            </li>
-            <li class="case-card problem-card">
-              <img class="pc-bg" src="../images/project-01/problem-03.jpg" alt="" loading="lazy" aria-hidden="true">
-              <svg class="pc-icon" viewBox="0 0 24 24" width="40" height="40" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>
-              <div class="pc-body">
-                <h3 class="pc-title">소속사가 없으면 닿기 힘든 오디션 소식</h3>
-                <p class="pc-desc">오디션 정보는 소속사와 인맥 안에서만 돌아, 신인 배우는 기회가 있는지조차 알기 어려웠다.</p>
-                <div class="pc-extra">
-                  <p class="pc-quote">“오디션 정보는 대체 어디서 얻는 거야?”</p>
-                </div>
-              </div>
-            </li>
-            <li class="case-card problem-card">
-              <img class="pc-bg" src="../images/project-01/problem-04.jpg" alt="" loading="lazy" aria-hidden="true">
-              <svg class="pc-icon" viewBox="0 0 24 24" width="40" height="40" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
-              <div class="pc-body">
-                <h3 class="pc-title">제작사는 어려운 신인발굴</h3>
-                <p class="pc-desc">제작사와 매니지먼트는 가능성 있는 신인을 찾고 싶어도, 체계적으로 찾아볼 통로가 없었다.</p>
-              </div>
-            </li>
-          </ul>
-        </section>
+        <!-- 01. Context & Problem -->
+        <section class="case case-band" id="context" aria-labelledby="context-title">
+          <p class="case-label">01 Context &amp; Problem</p>
+          <h2 id="context-title">캐스팅은 흩어진 채널과 반복되는 수작업에 기대고 있었다</h2>
 
-        <!-- 2. 그걸 어떻게 알았어? — 중간 -->
-        <section class="case" id="insight" aria-labelledby="insight-title">
-          <p class="case-label">02 Insight</p>
-          <h2 id="insight-title">배우는 기회를 원하지만, 노출은 꺼린다</h2>
-          <p>이후에 회사 매니지먼트 소속 배우들과 매니저들의 이야기를 가까이서 들었고, 그 과정에서 붙잡아야 할 지점이 보였습니다. 배우들은 더 많은 오디션 정보를 원하면서도, 프로필과 오디션 활동이 드러나는 것은 조심스러워했습니다. 신인은 알려지고 싶어 했고, 경력 배우는 맡아온 배역 이미지를 지키고 싶어 했습니다.</p>
-
-
-          <div class="insight-board">
-            <div class="insight-context">
-              <div class="ctx"><p class="ctx-top"><span class="ctx-tag">인터뷰 목적</span><b class="ctx-title">가설 검증</b></p><p class="ctx-text">데스크 리서치 확인 · 숨은 맥락 발견</p></div>
-              <div class="ctx"><p class="ctx-top"><span class="ctx-tag">인터뷰 질문</span><b class="ctx-title">5가지 질문</b></p><p class="ctx-text">정보 경로 · 지원 기준 · 알고 싶은 정보 · 노출 부담 · 경험 공유</p></div>
-              <div class="ctx"><p class="ctx-top"><span class="ctx-tag">진행 방식</span><b class="ctx-title">비대면 서면 인터뷰</b></p><p class="ctx-text">카카오톡 전달 · 인터뷰지 작성 · 원하는 시간에 응답</p></div>
-            </div>
-
-            <div class="vs-grid" role="group" aria-label="신인 배우와 경력 배우 인터뷰 비교">
-              <article class="vs-card">
-                <header class="vs-head persona-head">
-                  <img class="vs-avatar" src="../images/project-01/persona-rookie.svg" alt="" width="120" height="120">
-                  <div>
-                    <h3 class="persona-tag">신인 배우</h3>
-                    <p class="persona-quote">“어디서든 불러주면 감사하지만, 디렉터에게만 보여주고 싶어요”</p>
-                  </div>
-                </header>
-                <div class="vs-qa"><p class="vs-q">Q. 오디션 정보는 어디서 얻나요?</p><p class="vs-a">연기학원 공고, 학원 선생님, 학원을 찾아오는 캐스팅 디렉터, 지인</p></div>
-                <div class="vs-qa"><p class="vs-q">Q. 받는 정보는 얼마나 자세한가요?</p><p class="vs-a">단역은 대본 없이 대사 한두 줄과 간단한 상황만 안다</p></div>
-                <div class="vs-qa"><p class="vs-q">Q. 프로필이 드러나는 게 부담되나요?</p><p class="vs-a">지금은 부담 없지만, 이미지가 생기면 부담될 것 같다</p></div>
-                <div class="vs-qa"><p class="vs-q">Q. 누구에게 가장 보이기 싫나요?</p><p class="vs-a">같은 배우들</p></div>
-                <div class="vs-qa"><p class="vs-q">Q. 오디션 경험은 어떻게 나누나요?</p><p class="vs-a">오디션 후기, 감독 스타일을 자유롭게 나눈다</p></div>
-                <div class="vs-qa"><p class="vs-q">Q. 지원할 때 무엇을 먼저 보나요?</p><p class="vs-a">필모그래피가 될 배역인지, 비중이 있는지</p></div>
-                <div class="vs-qa"><p class="vs-q">Q. 지원 전에 꼭 알고 싶은 정보는?</p><p class="vs-a">감독, 주연 배우, 지원자 수 (비용을 내고서라도)</p></div>
-                <div class="vs-qa is-key"><p class="vs-q">Q. 어떤 기회를 원하나요?</p><p class="vs-a">나에게 맞는 배역</p></div>
-              </article>
-              <article class="vs-card">
-                <header class="vs-head persona-head">
-                  <img class="vs-avatar" src="../images/project-01/persona-veteran.svg" alt="" width="120" height="120">
-                  <div>
-                    <h3 class="persona-tag">경력 배우</h3>
-                    <p class="persona-quote">“이미지가 중요해서, 말 한마디도 파급력이 있어요”</p>
-                  </div>
-                </header>
-                <div class="vs-qa"><p class="vs-q">Q. 오디션 정보는 어디서 얻나요?</p><p class="vs-a">소속사와 매니저</p></div>
-                <div class="vs-qa"><p class="vs-q">Q. 받는 정보는 얼마나 자세한가요?</p><p class="vs-a">대본과 감독 정도만 알고, 대부분 구두나 카톡으로 받는다</p></div>
-                <div class="vs-qa"><p class="vs-q">Q. 프로필이 드러나는 게 부담되나요?</p><p class="vs-a">이미지가 중요하고 말 한마디의 파급력이 있어 부담된다</p></div>
-                <div class="vs-qa"><p class="vs-q">Q. 누구에게 가장 보이기 싫나요?</p><p class="vs-a">대중과 업계 전반</p></div>
-                <div class="vs-qa"><p class="vs-q">Q. 오디션 경험은 어떻게 나누나요?</p><p class="vs-a">작은 배역은 친한 신인에게만 묻는다</p></div>
-                <div class="vs-qa"><p class="vs-q">Q. 지원할 때 무엇을 먼저 보나요?</p><p class="vs-a">작품성과 감독</p></div>
-                <div class="vs-qa"><p class="vs-q">Q. 지원 전에 꼭 알고 싶은 정보는?</p><p class="vs-a">몇 부작인지, 같은 배역의 다른 배우가 있는지</p></div>
-                <div class="vs-qa is-key"><p class="vs-q">Q. 어떤 기회를 원하나요?</p><p class="vs-a">나에게 딱 맞는 배역</p></div>
-              </article>
-            </div>
-
-            <dl class="insight-foot">
-              <div><dt>대상 선정</dt><dd>[선정 기준을 적어주세요]</dd></div>
-              <div><dt>참가자 구성</dt><dd>[참가자 구성을 적어주세요]</dd></div>
-            </dl>
+          <h3 class="cs-sub">현장에서 본 병목</h3>
+          <p>영화 제작실장으로 캐스팅을 직접 맡았을 때, 배우 프로필은 카톡·메일·카페·지인 소개로 흩어져 있었습니다. 공식 오디션은 공고 후 대기 시간이 길었고, 잘 알려지지 않은 작품은 지원자도 적었습니다. 결국 인맥으로 배우를 찾았고, 맞는 배우가 나올 때까지 같은 과정을 반복했습니다.</p>
+          <div class="cs-flow" role="img" aria-label="프로필 수집, 개별 연락, 오디션, 결과 통보 순서로 진행되고, 불발되면 프로필 수집부터 다시 반복한 뒤 계약서를 수정하는 캐스팅 과정">
+            <ol class="cs-flow-steps">
+              <li>프로필 수집</li>
+              <li>개별 연락</li>
+              <li>오디션</li>
+              <li>결과 통보</li>
+              <li class="cs-flow-end">계약서 수정</li>
+            </ol>
+            <p class="cs-flow-loop"><span aria-hidden="true">↺</span> 불발 시 처음부터</p>
           </div>
 
-          <!-- 가설 검증 결과: 가설 → 결과 → 연결된 설계 -->
-          <section class="verify" aria-labelledby="verify-title">
-            <div class="hypo-head">
-              <svg class="verify-chevron" viewBox="0 0 48 48" aria-hidden="true">
-                <defs><linearGradient id="vchev" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f0e2ff"/><stop offset="1" stop-color="#b56bff"/></linearGradient></defs>
-                <path d="M8 6 L24 18 L40 6 L40 12 L24 24 L8 12 Z" fill="url(#vchev)" opacity=".45"/>
-                <path d="M8 16 L24 28 L40 16 L40 22 L24 34 L8 22 Z" fill="url(#vchev)" opacity=".7"/>
-                <path d="M8 26 L24 38 L40 26 L40 32 L24 44 L8 32 Z" fill="url(#vchev)"/>
-              </svg>
-              <p class="hypo-eyebrow">가설 검증 결과</p>
-              <h3 class="hypo-title" id="verify-title">다섯 가지 가설은 모두 맞았고, 하나는 더 구체적이었어요.</h3>
-            </div>
-            <ol class="verify-list case-scroller is-centered" aria-label="가설 검증 결과 5가지 (옆으로 넘겨 보기)" tabindex="0">
-              <li class="verify-row">
-                <span class="verify-badge">검증 완료</span>
-                <p class="verify-hypo">오디션 정보는 닫혀 있다</p>
-                <div class="verify-result">
-                  <p>두 배우 모두 정보를 얻는 경로가 한정적이고, 얻는 정보도 부족했다.</p>
-                </div>
-                <ul class="verify-design" aria-label="연결된 설계"><li>홈</li><li>상세 조건</li></ul>
-              </li>
-              <li class="verify-row is-key">
-                <span class="verify-badge">검증 완료 · 더 구체적</span>
-                <p class="verify-hypo">배우는 기회를 원하지만 노출은 꺼린다</p>
-                <div class="verify-result">
-                  <p>신인도 “디렉터에게만”을 원했다. 꺼리는 건 노출 자체가 아니라, 원하지 않는 사람에게 보이는 것이다.</p>
-                </div>
-                <ul class="verify-design" aria-label="연결된 설계"><li>공개 범위 3단계</li></ul>
-              </li>
-              <li class="verify-row">
-                <span class="verify-badge">검증 완료</span>
-                <p class="verify-hypo">정보 공유는 사람마다 다르다</p>
-                <div class="verify-result">
-                  <p>신인은 자유롭게 나누고, 경력 배우는 가려서 나눈다.</p>
-                </div>
-                <ul class="verify-design" aria-label="연결된 설계"><li>커뮤니티 익명 선택</li></ul>
-              </li>
-              <li class="verify-row">
-                <span class="verify-badge">검증 완료</span>
-                <p class="verify-hypo">지원 전에 가능성을 알고 싶어 한다</p>
-                <div class="verify-result">
-                  <p>신인은 지원자 수를 “비용을 내고서라도” 보고 싶다고 했다.</p>
-                </div>
-                <ul class="verify-design" aria-label="연결된 설계"><li>경쟁률 (멤버십)</li></ul>
-              </li>
-              <li class="verify-row">
-                <span class="verify-badge">검증 완료</span>
-                <p class="verify-hypo">디렉터는 관심이 생기면 더 본다</p>
-                <div class="verify-result">
-                  <p>관심이 생기면 영상과 미팅으로 이어진다.</p>
-                </div>
-                <ul class="verify-design" aria-label="연결된 설계"><li>포트폴리오 3개 · 10개</li></ul>
-              </li>
-            </ol>
-          </section>
+          <h3 class="cs-sub">인터뷰로 확인한 것</h3>
+          <p>제 경험이 개인적인 일이 아니라 업계 공통의 문제인지, 제작 현장 캐스팅 담당자 인터뷰로 확인했습니다.</p>
+          <div class="cs-table-wrap" tabindex="0">
+            <table class="cs-table">
+              <thead><tr><th scope="col">항목</th><th scope="col">내 경험</th><th scope="col">인터뷰 결과</th></tr></thead>
+              <tbody>
+                <tr><th scope="row">단역 컨택까지</th><td>1주일 이상</td><td><span class="ph">[평균 N일]</span></td></tr>
+                <tr><th scope="row">오디션 횟수</th><td>1~3회</td><td><span class="ph">[N~N회]</span></td></tr>
+                <tr><th scope="row">재진행 시 추가 기간</th><td>약 2주</td><td><span class="ph">[N주]</span></td></tr>
+                <tr><th scope="row">주요 탐색 경로</th><td>지인 소개</td><td><span class="ph">[N명 중 N명이 지인·비공식 경로]</span></td></tr>
+              </tbody>
+            </table>
+          </div>
+          <blockquote class="cs-quote">
+            <p>“<span class="ph">[인터뷰에서 나온 인상적인 한 마디]</span>”</p>
+            <cite>— 제작사 <span class="ph">[직함]</span></cite>
+          </blockquote>
 
-          <!-- 초기 가설 vs 인터뷰로 알게 된 것 -->
-          <div class="hypo">
-            <div class="hypo-head">
-              <p class="hypo-eyebrow">가설 수정</p>
-              <h3 class="hypo-title">배우들은 오디션을 못 찾는 게 아니었다</h3>
-              <p class="hypo-sub">처음엔 흩어진 오디션 정보만 한곳에 모으면 된다고 생각했다. 그런데 인터뷰를 해 보니 막힌 곳은 따로 있었다.</p>
-            </div>
+          <h3 class="cs-sub">저니맵</h3>
+          <div class="cs-table-wrap" tabindex="0">
+            <table class="cs-table cs-journey">
+              <thead>
+                <tr class="cs-journey-loop" aria-hidden="true"><td></td><td colspan="4"><span>↺ 결과가 불발되면 프로필 수집부터 다시</span></td><td></td></tr>
+                <tr><th scope="col">단계</th><th scope="col">프로필 수집</th><th scope="col">연락</th><th scope="col">오디션</th><th scope="col">결과 통보</th><th scope="col">계약</th></tr>
+              </thead>
+              <tbody>
+                <tr><th scope="row">행동</th><td>지인·카페로 수집</td><td>배우·매니저 개별 연락</td><td>1~3회 진행</td><td>개별 통보</td><td>계약서 수정</td></tr>
+                <tr class="is-pain"><th scope="row">페인포인트</th><td>형식이 제각각</td><td>일일이 연락</td><td>일정 조율</td><td>불발 시 처음부터 반복</td><td>재작성</td></tr>
+                <tr class="is-opp"><th scope="row">캐플의 기회</th><td>구조화 프로필</td><td>앱 내 지원</td><td>지원자 비교</td><td>상태 알림</td><td>—</td></tr>
+              </tbody>
+            </table>
+          </div>
 
-            <!-- 한눈에 보기: 처음 생각 → 인터뷰에서 들은 것 → 바뀐 생각 → 설계 -->
-            <ol class="hs-rows">
-              <li class="hs-row">
-                <div class="hs-cell hs-cell--old"><span class="hs-num">발견 01</span><span class="hs-label">처음 생각</span><s>오디션을 찾게 해주면 된다</s></div>
-                <span class="hs-arrow" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
-                <div class="hs-cell hs-cell--heard"><span class="hs-label">인터뷰에서 들은 것</span><p class="hs-said">“몇 부작인지, 감독과 주연, 지원자 수가 궁금했어요”</p><span class="hs-who">경력 배우</span></div>
-                <span class="hs-arrow" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
-                <div class="hs-cell hs-cell--new"><span class="hs-label">바뀐 생각</span><p class="hs-new-text">찾는 것보다 <em>지원을 판단할 정보</em>가 부족했다</p></div>
-                <span class="hs-arrow" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
-                <div class="hs-cell hs-cell--design"><span class="hs-label">설계 반영 사항</span><ul class="hs-tags"><li>기본 정보 · 누구나</li><li class="is-key">판단 정보 · 멤버십</li></ul><p class="hs-goal">많이 지원하기보다, 나에게 맞는 오디션을 골라 지원</p></div>
-              </li>
-              <li class="hs-row">
-                <div class="hs-cell hs-cell--old"><span class="hs-num">발견 02</span><span class="hs-label">처음 생각</span><s>오디션은 합격을 위한 관문이다</s></div>
-                <span class="hs-arrow" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
-                <div class="hs-cell hs-cell--heard"><span class="hs-label">인터뷰에서 들은 것</span><p class="hs-said">“오디션장에서 있었던 일을 동료와 나눠요”</p><span class="hs-who">신인 배우</span></div>
-                <span class="hs-arrow" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
-                <div class="hs-cell hs-cell--new"><span class="hs-label">바뀐 생각</span><p class="hs-new-text">신인에게 오디션은 <em>배우고 성장하는 기회</em>였다</p></div>
-                <span class="hs-arrow" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
-                <div class="hs-cell hs-cell--design"><span class="hs-label">설계 반영 사항</span><ul class="hs-tags"><li>성장 이벤트</li><li class="is-key">배움의 장</li><li>익명 커뮤니티</li></ul><p class="hs-goal">오디션이 없는 날에도 배우로서 자라는 앱</p></div>
-              </li>
-            </ol>
+          <div class="cs-statement">
+            <p class="cs-statement-label">문제 정의</p>
+            <p class="cs-statement-text">캐스팅 과정이 비공식 채널에 흩어져 있고 단계마다 수작업이 반복돼서, <em>제작사는 시간과 인력을, 배우는 기회를</em> 잃는다.</p>
+          </div>
+
+          <h3 class="cs-sub">Goal</h3>
+          <div class="cs-table-wrap" tabindex="0">
+            <table class="cs-table">
+              <thead><tr><th scope="col">대상</th><th scope="col">목표</th><th scope="col">지표</th></tr></thead>
+              <tbody>
+                <tr><th scope="row">제작사</th><td>캐스팅 기간 단축</td><td>공고부터 캐스팅 확정까지 걸리는 시간</td></tr>
+                <tr><th scope="row">배우</th><td>기회 접근성 확대</td><td>프로필 등록 완료율, 공고 지원 수</td></tr>
+                <tr><th scope="row">비즈니스</th><td>안정적인 제작 운영</td><td>확보한 배우 DB 규모</td></tr>
+              </tbody>
+            </table>
           </div>
         </section>
 
-        <!-- 3. 그래서 어떻게 풀기로 했어? — 중간 -->
-        <section class="case" id="strategy" aria-labelledby="strategy-title">
-          <p class="case-label">03 Strategy &amp; Structure</p>
-          <h2 id="strategy-title">지원할수록 배우 DB가 쌓이는 구조</h2>
-
-          <p>제작사이자 매니지먼트를 함께 운영하는 회사였기 때문에, 이 문제를 풀 조건이 갖춰져 있었습니다.</p>
-          <div class="str-cards">
-            <article class="str-card">
-              <h4 class="str-head">오디션을 직접 공급할 수 있다</h4>
-              <dl class="str-body">
-                <div class="str-row"><dt>STRENGTH</dt><dd>자사 작품의 오디션을 플랫폼에 바로 열 수 있음</dd></div>
-                <div class="str-row is-effect"><dt>EFFECT</dt><dd>출시 첫날부터 지원할 오디션이 있는 플랫폼</dd></div>
-              </dl>
-            </article>
-            <article class="str-card">
-              <h4 class="str-head">배우를 가까이서 이해할 수 있다</h4>
-              <dl class="str-body">
-                <div class="str-row"><dt>STRENGTH</dt><dd>사내 매니지먼트로 소속 배우와 매일 함께함</dd></div>
-                <div class="str-row is-effect"><dt>EFFECT</dt><dd>배우가 원하는 것과 꺼리는 것을 가까이서 확인</dd></div>
-              </dl>
-            </article>
+        <!-- 02. Key Insights -->
+        <section class="case" id="insights" aria-labelledby="insights-title">
+          <p class="case-label">02 Key Insights</p>
+          <h2 id="insights-title">문제는 배우 수가 아니라, 쌓이지 않는 정보였다</h2>
+          <p class="cs-method">리서치: 제작 현장 캐스팅 담당자 <span class="ph">[N명]</span>, 배우·준비생 <span class="ph">[N명]</span> 인터뷰 + 본인의 제작실장 경험</p>
+          <div class="cs-table-wrap" tabindex="0">
+            <table class="cs-table cs-insight">
+              <thead><tr><th scope="col"><span class="sr-only">대상</span></th><th scope="col">발견</th><th scope="col">의미</th><th scope="col">기회</th></tr></thead>
+              <tbody>
+                <tr><th scope="row">제작자</th><td><span class="ph">[인터뷰에서 새로 알게 된 것. 예: 받은 프로필이 메신저에 묻혀 다음 작품에서 다시 찾지 못한다]</span></td><td>문제는 배우 수보다 쌓이지 않는 정보에 있다</td><td class="is-opp">검색·비교할 수 있는 배우 DB</td></tr>
+                <tr><th scope="row">배우</th><td><span class="ph">[배우 인터뷰 발견]</span></td><td><span class="ph">[의미]</span></td><td class="is-opp">한 번 등록하면 계속 쓰이는 표준 프로필</td></tr>
+                <tr><th scope="row">아티스트 커뮤니티</th><td>캐스팅 공고는 띄엄띄엄 올라온다</td><td>공고가 없는 기간에는 앱을 열 이유가 없다</td><td class="is-opp">공고와 상관없이 머무를 수 있는 공간</td></tr>
+              </tbody>
+            </table>
           </div>
-
-          <h3 class="case-subtitle">서비스 구조</h3>
-          <p>캐스팅플레이스는 배우 앱과 어드민 두 축으로 설계했고, 두 축을 잇는 것은 프로필입니다. 배우가 앱에서 정해진 형식으로 프로필을 만들면, 어드민에서는 모든 지원자를 같은 기준으로 비교할 수 있습니다.</p>
-
-          <div class="steps-panel">
-            <ol class="steps" aria-label="배우 앱에서 만든 프로필이 어드민으로 이어지는 서비스 구조">
-              <li class="step">
-                <span class="step-num">1</span>
-                <p class="step-tag">Actor App</p>
-                <h4 class="step-title">배우 앱</h4>
-                <p class="step-desc">진행 중인 오디션을 탐색하고, 정해진 형식으로 프로필을 만들어 지원합니다.</p>
-              </li>
-              <li class="step is-key">
-                <span class="step-num">2</span>
-                <p class="step-tag">Profile</p>
-                <h4 class="step-title">프로필</h4>
-                <p class="step-desc">두 축을 잇는 공통 데이터. 모든 지원자가 같은 형식으로 쌓입니다.</p>
-              </li>
-              <li class="step">
-                <span class="step-num">3</span>
-                <p class="step-tag">Admin</p>
-                <h4 class="step-title">어드민</h4>
-                <p class="step-desc">오디션을 등록·관리하고, 지원자를 같은 기준으로 비교하며 배우 DB를 찾아봅니다.</p>
-              </li>
-            </ol>
-          </div>
-
-          <h3 class="case-subtitle">지원할수록 쌓이는 선순환</h3>
-          <p>오디션이 열리면 배우가 지원하고, 지원이 쌓일수록 제작사가 찾아볼 수 있는 배우 DB가 커집니다. 커진 DB는 다시 신인 발굴과 다음 오디션으로 이어집니다.</p>
-          <div class="cyc" role="img" aria-label="제작사가 오디션을 공급하고, 배우가 프로필로 지원하고, 쌓인 배우 DB가 다시 제작사에 신인을 추천하는 선순환">
-          <svg class="cyc-arcs" viewBox="0 0 720 560" aria-hidden="true"><defs><linearGradient id="cyc-g0" gradientUnits="userSpaceOnUse" x1="437.2" y1="148.5" x2="529.4" y2="285.2"><stop offset="0" stop-color="#8a38f5" stop-opacity="0"/><stop offset=".55" stop-color="#7d45ec"/><stop offset="1" stop-color="#a77bff"/></linearGradient><path id="cyc-t0" d="M470.5 73.5 A252 252 0 0 1 611.4 317.6"/><linearGradient id="cyc-g1" gradientUnits="userSpaceOnUse" x1="452.6" y1="442.6" x2="288.2" y2="454.1"><stop offset="0" stop-color="#8a38f5" stop-opacity="0"/><stop offset=".55" stop-color="#7d45ec"/><stop offset="1" stop-color="#a77bff"/></linearGradient><path id="cyc-t1" d="M214.6 515.5 A252 252 0 0 0 505.4 515.5"/><linearGradient id="cyc-g2" gradientUnits="userSpaceOnUse" x1="190.2" y1="308.9" x2="262.5" y2="160.7"><stop offset="0" stop-color="#8a38f5" stop-opacity="0"/><stop offset=".55" stop-color="#7d45ec"/><stop offset="1" stop-color="#a77bff"/></linearGradient><path id="cyc-t2" d="M108.6 317.6 A252 252 0 0 1 249.5 73.5"/></defs><path d="M437.2 148.5 A170 170 0 0 1 529.4 285.2" stroke="url(#cyc-g0)" stroke-width="18" fill="none"/><polygon points="529.8,308.9 546.0,280.7 512.1,283.7" fill="#a77bff"/><text class="cyc-en"><textPath href="#cyc-t0" startOffset="50%" text-anchor="middle">OPEN AUDITION</textPath></text><path d="M452.6 442.6 A170 170 0 0 1 288.2 454.1" stroke="url(#cyc-g1)" stroke-width="18" fill="none"/><polygon points="267.4,442.6 283.7,470.7 298.0,439.9" fill="#a77bff"/><text class="cyc-en"><textPath href="#cyc-t1" startOffset="50%" text-anchor="middle">APPLY WITH PROFILE</textPath></text><path d="M190.2 308.9 A170 170 0 0 1 262.5 160.7" stroke="url(#cyc-g2)" stroke-width="18" fill="none"/><polygon points="282.8,148.5 250.3,148.5 269.8,176.4" fill="#a77bff"/><text class="cyc-en"><textPath href="#cyc-t2" startOffset="50%" text-anchor="middle">DISCOVER TALENT</textPath></text><circle cx="360" cy="300" r="84" fill="none" stroke="rgba(180,156,255,.22)" stroke-dasharray="2 6" stroke-linecap="round"/></svg>
-          <div class="cyc-node" style="--x:50.0%;--y:23.2%"><span class="cyc-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 11v8a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-8z"/><path d="M4 11l-.9-3.9a1 1 0 0 1 .8-1.2l13.6-2.9a1 1 0 0 1 1.2.8L19.5 7z"/><path d="M8.5 5.5l2.6 3.4M13.4 4.4 16 7.8"/></svg></span><b>제작사</b></div>
-          <div class="cyc-node" style="--x:70.4%;--y:68.8%"><span class="cyc-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M5 20a7 7 0 0 1 14 0"/></svg></span><b>배우</b></div>
-          <div class="cyc-node" style="--x:29.6%;--y:68.8%"><span class="cyc-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="6" rx="7" ry="3"/><path d="M5 6v6c0 1.7 3.1 3 7 3s7-1.3 7-3V6"/><path d="M5 12v6c0 1.7 3.1 3 7 3s7-1.3 7-3v-6"/></svg></span><b>배우 DB</b></div>
-          <p class="cyc-label" style="--x:75.7%;--y:34.5%">오디션 공급</p>
-          <p class="cyc-label" style="--x:50.0%;--y:92.1%">프로필로 지원</p>
-          <p class="cyc-label" style="--x:24.3%;--y:34.5%">신인 추천</p>
-          <span class="cyc-sat" style="--x:44.7%;--y:5.7%">신인<br>발굴</span>
-          <span class="cyc-sat" style="--x:55.3%;--y:5.7%">지원자<br>비교</span>
-          <span class="cyc-sat" style="--x:86.4%;--y:58.9%">오디션<br>정보</span>
-          <span class="cyc-sat" style="--x:89.2%;--y:72.3%">공정한<br>지원</span>
-          <span class="cyc-sat" style="--x:83.6%;--y:85.0%">프로필<br>노출</span>
-          <span class="cyc-sat" style="--x:13.6%;--y:58.9%">프로필<br>축적</span>
-          <span class="cyc-sat" style="--x:10.8%;--y:72.3%">조건<br>검색</span>
-          <span class="cyc-sat" style="--x:16.4%;--y:85.0%">멤버십</span>
-          <p class="cyc-hub" style="--x:50.0%;--y:53.6%">지원할수록<br><b>쌓이는 배우 DB</b></p>
-          </div>
-          <ul class="cyc-keys" aria-label="주체별 얻는 가치"><li><b>제작사</b>신인 발굴 · 지원자 비교</li><li><b>배우</b>오디션 정보 · 공정한 지원 · 프로필 노출</li><li><b>배우 DB</b>프로필 축적 · 조건 검색 · 멤버십</li></ul>
+          <blockquote class="cs-quote">
+            <p>“<span class="ph">[배우 인터뷰 인용 한 줄]</span>”</p>
+            <cite>— 배우 <span class="ph">[경력/구분]</span></cite>
+          </blockquote>
         </section>
 
-        <!-- 4. 화면은 어떻게 만들었어? — 가장 길게 -->
+        <!-- 03. Key Decisions -->
+        <section class="case" id="decisions" aria-labelledby="decisions-title">
+          <p class="case-label">03 Key Decisions</p>
+          <h2 id="decisions-title">작은 팀으로 빠르게, 쓸수록 쌓이는 구조를 택했다</h2>
+
+          <article class="cs-decision">
+            <p class="cs-decision-num">Decision 1</p>
+            <h3 class="cs-decision-title">양면 앱 대신 ‘배우 앱 + 제작사 어드민’</h3>
+            <p>MVP 단계에서 제작사는 우리 회사 한 곳뿐이었습니다. 외부 수요를 검증하기 전에 제작사용 앱을 만드는 건 과한 투자라고 판단해, 제작사 업무는 내부 어드민에서 처리하고 배우 경험에 리소스를 집중했습니다.</p>
+            <div class="cs-table-wrap" tabindex="0">
+              <table class="cs-table cs-ab">
+                <thead><tr><th scope="col"><span class="sr-only">구분</span></th><th scope="col">A안: 양면 앱</th><th scope="col" class="is-pick">✅ B안: 배우 앱 + 어드민</th></tr></thead>
+                <tbody>
+                  <tr><th scope="row">장점</th><td>외부 제작사로 바로 확장</td><td class="is-pick">출시 속도, 배우 경험에 집중</td></tr>
+                  <tr><th scope="row">단점</th><td>개발자 1명으로 두 흐름은 무리</td><td class="is-pick">외부 제작사 유입 시 확장 필요</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <p class="cs-tradeoff"><b>트레이드오프</b> 확장성 대신 출시 속도를 택했고, ‘제작사 셀프서비스’는 다음 단계로 남겼습니다.</p>
+            <div class="cs-shots cs-shots--d1">
+              <figure class="cs-shot"><img src="../images/project-01/screens/apply.png" alt="배우 앱 지원하기 화면" width="375" height="812" loading="lazy"><figcaption>배우 앱 · 지원하기</figcaption></figure>
+              <div class="steps-panel cs-steps"><ol class="steps" aria-label="배우 앱에서 만든 프로필이 어드민으로 이어지는 서비스 구조">
+                <li class="step"><span class="step-num">1</span><p class="step-tag">Actor App</p><h4 class="step-title">배우 앱</h4><p class="step-desc">공고를 탐색하고, 정해진 형식의 프로필로 지원합니다.</p></li>
+                <li class="step is-key"><span class="step-num">2</span><p class="step-tag">Profile</p><h4 class="step-title">프로필</h4><p class="step-desc">두 축을 잇는 공통 데이터. 지원할수록 배우 DB로 쌓입니다.</p></li>
+                <li class="step"><span class="step-num">3</span><p class="step-tag">Admin</p><h4 class="step-title">어드민</h4><p class="step-desc">공고를 등록하고, 지원자를 같은 기준으로 비교합니다.</p></li>
+              </ol></div>
+            </div>
+          </article>
+
+          <article class="cs-decision">
+            <p class="cs-decision-num">Decision 2</p>
+            <h3 class="cs-decision-title">자유 형식 대신 구조화된 프로필</h3>
+            <p>제작자는 한 배역에 프로필 <span class="ph">[N개]</span>를 비교하고, 인터뷰에서 <span class="ph">[N명 중 N명이 “형식이 제각각이라 비교가 어렵다”]</span>고 답했습니다. 배우 쪽에서도 <span class="ph">[배우 인터뷰 근거. 예: 지원처마다 프로필을 다시 만든다]</span>. 그래서 프로필을 정해진 필드로 구조화했습니다.</p>
+            <div class="cs-table-wrap" tabindex="0">
+              <table class="cs-table cs-ab">
+                <thead><tr><th scope="col"><span class="sr-only">구분</span></th><th scope="col">A안: 자유 형식</th><th scope="col" class="is-pick">✅ B안: 구조화 프로필</th></tr></thead>
+                <tbody>
+                  <tr><th scope="row">장점</th><td>개성 표현, 입력 부담 적음</td><td class="is-pick">비교·검색 가능, DB로 쌓임</td></tr>
+                  <tr><th scope="row">단점</th><td>비교·검색 불가</td><td class="is-pick">입력 피로, 개성 감소</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <div class="cs-pair">
+              <div>
+                <p class="cs-mini-title">정보 위계</p>
+                <p>인터뷰에서 제작자가 “가장 먼저 본다”고 꼽은 순서를 따랐습니다.</p>
+                <ol class="cs-rank">
+                  <li><b>첫인상</b>대표 사진, 나이대, 키</li>
+                  <li><b>역량</b>필모그래피, 연기 영상</li>
+                  <li><b>보조</b>특기, 자기소개</li>
+                </ol>
+              </div>
+              <div>
+                <p class="cs-mini-title">입력 피로 줄이기</p>
+                <p>필수/선택 항목을 나누고 단계형 입력으로 설계했습니다.</p>
+              </div>
+            </div>
+            <div class="cs-shots">
+              <figure class="cs-shot"><img src="../images/project-01/screens/profile.png" alt="내 프로필 화면" width="375" height="1443" loading="lazy"><figcaption>프로필 등록 · 관리</figcaption></figure>
+              <figure class="cs-shot"><img src="../images/project-01/screens/artist-detail.png" alt="아티스트 프로필 상세 화면" width="375" height="812" loading="lazy"><figcaption>프로필 상세</figcaption></figure>
+            </div>
+          </article>
+
+          <article class="cs-decision">
+            <p class="cs-decision-num">Decision 3</p>
+            <h3 class="cs-decision-title">캐스팅을 넘어 아티스트 피드</h3>
+            <p>공고는 띄엄띄엄 올라와서, 캐스팅만 있는 앱은 공고가 없는 기간에 열 이유가 없습니다. 그래서 배우·모델·가수·댄서·MC·성우 등이 머무를 수 있는 피드를 넣었습니다.</p>
+            <div class="cs-table-wrap" tabindex="0">
+              <table class="cs-table cs-ab">
+                <thead><tr><th scope="col"><span class="sr-only">구분</span></th><th scope="col">A안: 캐스팅 전용</th><th scope="col" class="is-pick">✅ B안: 캐스팅 + 피드</th></tr></thead>
+                <tbody>
+                  <tr><th scope="row">장점</th><td>목적이 명확, 운영 부담 적음</td><td class="is-pick">리텐션, 아티스트 범위 확장</td></tr>
+                  <tr><th scope="row">단점</th><td>공고 공백기에 이탈</td><td class="is-pick">운영 부담, 본질이 흐려질 위험</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <p class="cs-tradeoff"><b>본질을 지키는 장치</b> 피드 게시물을 프로필과 연결했습니다. 제작사에게 피드는 최근 활동이 보이는 ‘살아 있는 프로필’이 되고, 결국 캐스팅으로 이어집니다. 구조화 프로필에서 줄어든 개성 표현도 피드가 채웁니다.</p>
+            <div class="cs-shots cs-shots--flow">
+              <figure class="cs-shot"><img src="../images/project-01/screens/caplzone.png" alt="캐플 존 피드 화면" width="375" height="812" loading="lazy"><figcaption>피드 (캐플 존)</figcaption></figure>
+              <span class="cs-shots-arrow" aria-label="게시물에서 프로필로 이동"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+              <figure class="cs-shot"><img src="../images/project-01/screens/artist-detail.png" alt="게시물 작성자의 아티스트 프로필 화면" width="375" height="812" loading="lazy"><figcaption>작성자 프로필</figcaption></figure>
+            </div>
+          </article>
+        </section>
+
+        <!-- 04. Final Design (앱 설명) -->
         <section class="case" id="design" aria-labelledby="design-title">
-          <p class="case-label">04 Design Decisions</p>
-          <h2 id="design-title">디자인 결정</h2>
-
-          <ul class="ab-grid" aria-label="기존 방식과 캐스팅플레이스 비교">
-            <li class="ab-col">
-              <div class="ab-card ab-asis">
-                <span class="ab-pill">As-Is</span>
-                <div class="ab-icon ab-icon--asis" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="10.5" width="14" height="10" rx="1.5"/><path d="M8 10.5V7.5a4 4 0 0 1 8 0v3"/><path d="M12 14.5v2.5"/></svg></div>
-                <p class="ab-text">오디션 정보가 소속사·인맥 안에서만 돌아<br>신인은 기회가 있는지도 모름</p>
-                <p class="ab-tags">#정보 폐쇄 #기회 불평등</p>
-                <span class="ab-dot" aria-hidden="true"></span>
-              </div>
-              <span class="ab-line" aria-hidden="true"></span>
-              <div class="ab-card ab-tobe">
-                <span class="ab-pill">To-Be</span>
-                <div class="ab-icon ab-icon--tobe" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 11 12 4l8.5 7"/><path d="M6 9.2V20h12V9.2"/><path d="M10 20v-5.5h4V20"/></svg></div>
-                <h4 class="ab-title">진행 중인 오디션을 한곳에</h4>
-                <p class="ab-desc">소속사가 없어도 지금 열린 오디션을<br>바로 확인하고 지원할 수 있는 홈</p>
-                <p class="ab-tags">#정보 개방 #누구나 지원</p>
-              </div>
-            </li>
-            <li class="ab-col">
-              <div class="ab-card ab-asis">
-                <span class="ab-pill">As-Is</span>
-                <div class="ab-icon ab-icon--asis" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 12S6 5.5 12 5.5 21.5 12 21.5 12 18 18.5 12 18.5 2.5 12 2.5 12z"/><circle cx="12" cy="12" r="3"/></svg></div>
-                <p class="ab-text">지원하면 프로필과 활동이 드러나<br>동료와 업계의 시선이 부담</p>
-                <p class="ab-tags">#노출 부담 #이미지 관리</p>
-                <span class="ab-dot" aria-hidden="true"></span>
-              </div>
-              <span class="ab-line" aria-hidden="true"></span>
-              <div class="ab-card ab-tobe">
-                <span class="ab-pill">To-Be</span>
-                <div class="ab-icon ab-icon--tobe" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="11" r="2.2"/><path d="M5.8 16.2a3.4 3.4 0 0 1 6.4 0"/><path d="M15 10h3"/><path d="M15 13.5h3" stroke-dasharray="1 2"/></svg></div>
-                <h4 class="ab-title">보여줄 만큼만 보여주는 프로필</h4>
-                <p class="ab-desc">[실제 기능에 맞게 수정] 공개 범위를 직접 정해<br>원하는 곳에만 프로필을 보여줌</p>
-                <p class="ab-tags">#노출 부담 완화 #원하는 만큼만</p>
-              </div>
-            </li>
-            <li class="ab-col">
-              <div class="ab-card ab-asis">
-                <span class="ab-pill">As-Is</span>
-                <div class="ab-icon ab-icon--asis" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3.5"/><path d="M3 20a6 6 0 0 1 12 0"/><path d="M16 4.5a3.5 3.5 0 0 1 0 7"/><path d="M18 14.6a6 6 0 0 1 3 5.4"/></svg></div>
-                <p class="ab-text">제작사는 추천받은 배우에만 의존하고<br>지원자를 비교할 기준이 없음</p>
-                <p class="ab-tags">#발굴 한계 #추천 의존</p>
-                <span class="ab-dot" aria-hidden="true"></span>
-              </div>
-              <span class="ab-line" aria-hidden="true"></span>
-              <div class="ab-card ab-tobe">
-                <span class="ab-pill">To-Be</span>
-                <div class="ab-icon ab-icon--tobe" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 20.5h17"/><rect x="5" y="12" width="3" height="5.5" rx=".5"/><rect x="10.5" y="8" width="3" height="9.5" rx=".5"/><rect x="16" y="4" width="3" height="13.5" rx=".5"/></svg></div>
-                <h4 class="ab-title">같은 기준으로 비교하는 어드민</h4>
-                <p class="ab-desc">정해진 형식의 프로필로 지원자를 비교하고<br>지원할수록 배우 DB가 쌓임</p>
-                <p class="ab-tags">#신인 발굴 #배우 DB</p>
-              </div>
-            </li>
-          </ul>
-
+          <p class="case-label">04 Final Design</p>
+          <h2 id="design-title">캐스팅플레이스 화면</h2>
           <h3 class="case-subtitle">디자인 시스템</h3>
           <p>Figma에서 실제로 쓰인 값을 모아 정리했습니다. 밝은 화면을 바탕으로, 보라 한 가지를 포인트로 씁니다.</p>
           <div class="ds">
