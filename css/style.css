@@ -1427,3 +1427,5 @@ html.paged {
   color: #b49cff; font-size: 13px; line-height: 1.6; font-weight: 600; letter-spacing: 0.1em; margin-bottom: 8px;
 }
 .project-body .overview-title { text-align: center; }
+/* 칩 톤 다운: 어두운 보라 배경 + 연보라 글씨 */
+.project-body .case .cs-decision-num, .project-body .case .cs-statement-label, .project-body .case .step-tag, .cs-tradeoff b { background: #2d1b4e; color: #cdb6ff; }
