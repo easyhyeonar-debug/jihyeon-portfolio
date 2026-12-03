@@ -1405,3 +1405,18 @@ html.paged {
 .project-body .case .cs-sub, .project-body .case .case-subtitle, .project-body .case .cs-decision-title, .project-body .case .cs-mini-title { margin-bottom: 12px; }
 /* 넘버링 → 제목 8px */
 .project .overview-title, .project-body .case .case-label { margin-bottom: 8px; }
+
+/* ===== 작은 라벨은 칩(뱃지): 보라 배경 + 흰 글씨 =====
+   섹션 넘버링 · DECISION n · 문제 정의 · 트레이드오프 등 · 단계 태그 */
+.project .overview-title, .project-body .case .case-label, .project-body .case .cs-decision-num,
+.project-body .case .cs-statement-label, .project-body .case .step-tag, .cs-tradeoff b {
+  display: inline-block; width: fit-content; max-width: none;
+  padding: 4px 10px; border-radius: 999px;
+  background: #8a38f5; color: #fff;
+  font-size: 12px; line-height: 1.5; font-weight: 700; letter-spacing: .04em;
+}
+.project-body .case .case-label, .project-body .case .cs-decision-num, .project-body .case .cs-statement-label { display: block; }
+.project-body .overview-title { display: block; margin-left: auto; margin-right: auto; }
+.cs-tradeoff b { margin-right: 8px; letter-spacing: 0; }
+.project-body .case .step-tag { letter-spacing: .04em; }.project-body .case .cs-decision-title { margin-top: 8px; }
+.project-body .case .cs-statement-text { margin-top: 12px; }
