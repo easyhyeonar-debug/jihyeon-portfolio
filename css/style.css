@@ -1372,3 +1372,21 @@ html.paged {
   .overview-body { row-gap: 16px; }
   .overview-visuals { margin-top: 0; }
 }
+
+/* ===== 간격 +8px: 넘버링 → 제목 24 · 제목 → 본문 16 · 본문 → 내용 24 (섹션 제목 → 소제목 32) ===== */
+.project .overview-title, .project-body .case .case-label { margin-bottom: 24px; }
+.project .overview-headline, .project-body .case > h2 { margin-bottom: 16px; }
+.project-body .case > h2 + .cs-sub, .project-body .case > h2 + .case-subtitle, .project-body .case > h2 + .cs-decision { margin-top: 32px; }
+.project-body .case .cs-sub, .project-body .case .case-subtitle, .project-body .case .cs-decision-title, .project-body .case .cs-mini-title { margin-bottom: 16px; }
+.overview-visuals { margin-top: 24px; }
+.project-body .case .case-subtitle + p { margin-bottom: 24px; }
+.cs-flow, .cs-table-wrap, .cs-quote, .cs-shots, .cs-pair, .cs-rank, .project-body .case .cs-tradeoff { margin-top: 24px; }
+
+/* ===== Overview: 넘버링 · 제목 · 소개 문단 가운데 정렬 ===== */
+.project .overview-title, .project .overview-headline { text-align: center; }
+.project-body .overview-main > p { margin-left: auto; margin-right: auto; text-align: center; }
+@media (min-width: 1024px) {
+  .overview-body { row-gap: 24px; }
+  .overview-visuals { margin-top: 0; }
+  .overview-main > p { grid-column: 1 / -1; }
+}.project-body .overview-title { margin-left: auto; margin-right: auto; }
