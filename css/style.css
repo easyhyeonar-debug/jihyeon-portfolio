@@ -1420,3 +1420,10 @@ html.paged {
 .cs-tradeoff b { margin-right: 8px; letter-spacing: 0; }
 .project-body .case .step-tag { letter-spacing: .04em; }.project-body .case .cs-decision-title { margin-top: 8px; }
 .project-body .case .cs-statement-text { margin-top: 12px; }
+
+/* 섹션 넘버링은 칩이 아니라 보라색 글자로 (칩은 본문 안 라벨에만) */
+.project .overview-title, .project-body .case .case-label {
+  display: block; width: auto; max-width: none; padding: 0; border-radius: 0; background: none;
+  color: #b49cff; font-size: 13px; line-height: 1.6; font-weight: 600; letter-spacing: 0.1em; margin-bottom: 8px;
+}
+.project-body .overview-title { text-align: center; }
