@@ -1390,3 +1390,12 @@ html.paged {
   .overview-visuals { margin-top: 0; }
   .overview-main > p { grid-column: 1 / -1; }
 }.project-body .overview-title { margin-left: auto; margin-right: auto; }
+
+/* ===== 본문 → 내용(표·카드·이미지) 32px ===== */
+.overview-visuals { margin-top: 32px; }
+.project-body .case .case-subtitle + p { margin-bottom: 32px; }
+.cs-flow, .cs-table-wrap, .cs-quote, .cs-shots, .cs-pair, .cs-rank, .project-body .case .cs-tradeoff { margin-top: 32px; }
+@media (min-width: 1024px) {
+  .overview-body { row-gap: 32px; }
+  .overview-visuals { margin-top: 0; }
+}
