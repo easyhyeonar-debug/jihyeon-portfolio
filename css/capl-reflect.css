@@ -822,3 +822,8 @@
   .capl .project-body .case .cs-jm-phase { justify-content: flex-start; padding: 12px 14px; border-radius: 12px; font-size: 14px; }
   .capl .cs-jm-loop::after, .capl .cs-jm-loop::before { top: 24px; }
 }
+/* 저니맵: 모든 칸 글씨 크기 통일 (14px) */
+.capl .project-body .case .cs-jm-label,
+.capl .project-body .case .cs-jm-phase,
+.capl .project-body .case .cs-jm-act,
+.capl .project-body .case .cs-jm-opp { font-size: 14px; line-height: 1.5; }
