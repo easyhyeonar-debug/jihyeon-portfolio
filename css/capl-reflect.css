@@ -591,3 +591,5 @@
 }
 /* 숫자 카드 좌우 여백 = 01 여정 카드와 같게 (최대 1000px, 가운데) */
 .capl .cs-stats { max-width: 1000px; margin-left: auto; margin-right: auto; }
+/* 인터뷰 도입 문장: 숫자 카드와 같은 왼쪽 선에 맞춤 */
+.capl .project-body .case p.cs-group { max-width: 1000px; margin-left: auto; margin-right: auto; text-align: left; }
