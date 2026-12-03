@@ -1436,3 +1436,9 @@ html.paged {
 .project-body .case .cs-decision-num, .project-body .case .cs-statement-label, .project-body .case .step-tag, .cs-tradeoff b { padding: 8px 12px; }
 /* 칩 라운드 8px */
 .project-body .case .cs-decision-num, .project-body .case .cs-statement-label, .project-body .case .step-tag, .cs-tradeoff b { border-radius: 8px; }
+
+/* 소제목을 지운 자리: 새 묶음은 소제목 자리만큼 띄우고, 본문 → 내용은 32px */
+.project-body .case p.cs-group { margin-top: 56px; }
+.project-body .case p.cs-lead { margin-bottom: 32px; }
+.project-body .case p.cs-lead + .ds { margin-top: 0; }
+@media (min-width: 1024px) { .project-body .case p.cs-group { margin-top: 72px; } }
