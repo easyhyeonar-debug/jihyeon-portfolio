@@ -1332,3 +1332,24 @@ html.paged {
   .cs-shots--d1 .cs-shot { flex: 0 0 220px; }
   .project-body .case .cs-quote p { font-size: 18px; }
 }
+/* ===== 제목 크기 · 그룹핑 정리 (모든 화면 크기 공통) =====
+   1단계: 섹션 번호 + 섹션 제목(17px)은 붙여서 한 묶음
+   2단계: 소제목(15px) + 그 내용은 붙이고, 묶음 사이는 넓게 */
+.project .overview-title, .project-body .case .case-label { margin-bottom: 6px; }
+.project .overview-headline, .project-body .case > h2 { margin-bottom: 32px; font-size: 17px; line-height: 1.5; letter-spacing: -0.01em; }
+.project-body .case .cs-sub, .project-body .case .case-subtitle { margin: 56px 0 10px; font-size: 15px; line-height: 1.5; letter-spacing: -0.01em; }
+.project-body .case > h2 + .cs-sub { margin-top: 0; }
+.project-body .case .case-subtitle + p { margin-bottom: 24px; }
+.project-body .case .cs-decision-num { font-size: 12px; }
+.project-body .case .cs-decision-title { margin: 2px 0 10px; font-size: 15px; line-height: 1.5; }
+.project-body .case .cs-mini-title { margin-bottom: 4px; font-size: 14px; }
+.project-body .case .cs-statement-text { font-size: 16px; }
+.project-body .case .cs-quote p { font-size: 15px; }
+@media (min-width: 1024px) {
+  .project-body .case .cs-sub, .project-body .case .case-subtitle { margin-top: 72px; }
+  .project-body .case > h2 + .cs-sub { margin-top: 0; }
+}
+/* 단계 카드 제목도 섹션 제목(17px)보다 작게 */
+.project-body .case .step-title { font-size: 15px; }
+/* 개요 항목명 · 화면 상세 이름 · 주석 제목도 섹션 제목보다 작게 */
+.project .project-info dt, .project-body .case .sd-title span, .project-body .case .sd-head b { font-size: 15px; }
