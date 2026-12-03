@@ -460,3 +460,6 @@
 .capl .cs-stage-bg img:nth-child(n) { position: static; display: block; width: 100%; height: auto; object-fit: initial; transform: none; }
 /* 배경이 위아래 글자보다 뒤에 있도록 */
 .capl #context > :not(.cs-stage) { position: relative; z-index: 1; }
+
+/* ===== 맨 아래 반원 빛 삭제 ===== */
+.capl .rf-close { display: none; }
