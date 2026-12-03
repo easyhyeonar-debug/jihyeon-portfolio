@@ -827,3 +827,11 @@
 .capl .project-body .case .cs-jm-phase,
 .capl .project-body .case .cs-jm-act,
 .capl .project-body .case .cs-jm-opp { font-size: 14px; line-height: 1.5; }
+/* 반복 화살표: 더 위로, 빛 없이 단색 */
+.capl .project-body .case .cs-jm-loop { height: 30px; margin-top: -6px; }
+.capl .cs-jm-loop::after { box-shadow: none; border-color: #ff9db3; }
+.capl .cs-jm-loop::before { filter: none; }
+.capl .cs-jm-loop span { background: #1c1020; box-shadow: inset 0 0 0 1px #ff9db3; color: #ff9db3; }
+@media (max-width: 1023px) {
+  .capl .project-body .case .cs-jm-loop { height: auto; margin-top: 0; }
+}
