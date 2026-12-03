@@ -703,3 +703,61 @@
 }
 .capl .cs-jm-loop::before { left: calc(var(--half) - 5.25px); z-index: 1; }
 .capl .cs-jm-loop span { z-index: 1; }
+
+/* ===== 저니맵: 정해둔 1000px 틀 안에 + 모바일은 세로로 쌓아 잘리지 않게 ===== */
+.capl .cs-road, .capl .project-body .case .cs-road + * { }
+.capl .cs-road { max-width: 1000px; margin-left: auto; margin-right: auto; }
+@media (min-width: 1024px) { .capl .cs-jmap { min-width: 0; } }
+
+@media (max-width: 1023px) {
+  .capl .cs-jmap-wrap { overflow: visible; padding: 0; }
+  .capl .cs-jmap { min-width: 0; grid-template-columns: 36px minmax(0, 1fr); column-gap: 8px; row-gap: 8px; }
+  .capl .project-body .case .cs-jm-label { display: none; }
+  .capl .project-body .case .cs-jm-phase,
+  .capl .project-body .case .cs-jm-act,
+  .capl .project-body .case .cs-jm-opp { grid-column: 2; }
+  .capl .project-body .case .cs-jm-phase { justify-content: flex-start; padding: 12px 14px; border-radius: 10px; }
+  .capl .project-body .case .cs-jm-phase:not(:nth-child(2)) { margin-top: 16px; }
+  .capl .project-body .case .cs-jm-act,
+  .capl .project-body .case .cs-jm-opp { flex-direction: column; align-items: flex-start; justify-content: center; gap: 2px; min-height: 0; padding: 12px 14px; text-align: left; }
+  .capl .project-body .case .cs-jm-act::before,
+  .capl .project-body .case .cs-jm-opp::before { font-size: 11px; font-weight: 500; color: var(--muted); }
+  .capl .project-body .case .cs-jm-act::before { content: "행동"; }
+  .capl .project-body .case .cs-jm-opp::before { content: "캐플의 기회"; color: #b9a4ff; }
+  .capl .cs-jm-act::after, .capl .cs-jm-act:not(:nth-child(12))::after { content: none; }
+  .capl .project-body .case .cs-jm-loop + .cs-jm-label, .capl .project-body .case .cs-jm-loop ~ .cs-jm-opp { margin-top: 0; }
+  /* 반복 화살표: 왼쪽 세로 괄호 (4단계 → 1단계) */
+  .capl .project-body .case .cs-jm-loop { grid-column: 1; grid-row: 1 / 11; height: auto; margin: 0; }
+  .capl .cs-jm-loop::after {
+    left: 12px; right: -8px; top: 22px; bottom: 22px;
+    border: 1.5px solid #ff9db3; border-right: 0; border-radius: 14px 0 0 14px;
+    box-shadow: -6px 0 14px -8px rgba(255, 127, 163, .7);
+  }
+  .capl .cs-jm-loop::before {
+    left: auto; right: -10px; top: 22px; transform: translateY(-50%) rotate(90deg); transform-origin: center;
+  }
+  .capl .cs-jm-loop span {
+    left: 13px; top: 50%; bottom: auto; transform: translate(-50%, -50%) rotate(-90deg);
+  }
+}
+@media (max-width: 1023px) {
+  .capl .project-body .case .cs-jm-phase:nth-child(2) { grid-row: 1; }
+  .capl .project-body .case .cs-jm-act:nth-child(8) { grid-row: 2; }
+  .capl .project-body .case .cs-jm-opp:nth-child(15) { grid-row: 3; }
+  .capl .project-body .case .cs-jm-phase:nth-child(3) { grid-row: 4; }
+  .capl .project-body .case .cs-jm-act:nth-child(9) { grid-row: 5; }
+  .capl .project-body .case .cs-jm-opp:nth-child(16) { grid-row: 6; }
+  .capl .project-body .case .cs-jm-phase:nth-child(4) { grid-row: 7; }
+  .capl .project-body .case .cs-jm-act:nth-child(10) { grid-row: 8; }
+  .capl .project-body .case .cs-jm-opp:nth-child(17) { grid-row: 9; }
+  .capl .project-body .case .cs-jm-phase:nth-child(5) { grid-row: 10; }
+  .capl .project-body .case .cs-jm-act:nth-child(11) { grid-row: 11; }
+  .capl .project-body .case .cs-jm-opp:nth-child(18) { grid-row: 12; }
+  .capl .project-body .case .cs-jm-phase:nth-child(6) { grid-row: 13; }
+  .capl .project-body .case .cs-jm-act:nth-child(12) { grid-row: 14; }
+  .capl .project-body .case .cs-jm-opp:nth-child(19) { grid-row: 15; }
+}
+/* 01 섹션 전체: 모든 블록이 같은 1000px 틀 안에 */
+.capl #context > .cs-sub, .capl #context > .cs-statement, .capl #context > .cs-table-wrap {
+  max-width: 1000px; margin-left: auto; margin-right: auto;
+}
