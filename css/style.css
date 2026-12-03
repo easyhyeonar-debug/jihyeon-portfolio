@@ -1432,3 +1432,5 @@ html.paged {
 
 /* 칩: 라운드 12px, 패딩 상하좌우 8px */
 .project-body .case .cs-decision-num, .project-body .case .cs-statement-label, .project-body .case .step-tag, .cs-tradeoff b { padding: 8px; border-radius: 12px; }
+/* 칩 좌우 패딩 12px */
+.project-body .case .cs-decision-num, .project-body .case .cs-statement-label, .project-body .case .step-tag, .cs-tradeoff b { padding: 8px 12px; }
