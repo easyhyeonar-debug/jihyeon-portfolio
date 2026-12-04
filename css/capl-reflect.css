@@ -840,3 +840,7 @@
   .capl .project-body .case .cs-jm-loop ~ .cs-jm-opp,
   .capl .project-body .case .cs-jm-loop + .cs-jm-label { margin-top: 32px; }
 }
+/* 문제 정의: 가운데 정렬 */
+.capl .project-body .case .cs-statement { text-align: center; }
+.capl .project-body .case .cs-statement-label { margin-left: auto; margin-right: auto; }
+.capl .project-body .case .cs-statement-text { margin-left: auto; margin-right: auto; }
