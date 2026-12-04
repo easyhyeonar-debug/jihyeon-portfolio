@@ -986,3 +986,19 @@
 }
 .capl .cs-vs-list li.is-pro::before { content: "+"; color: #cdb6ff; background: rgba(113, 47, 255, .3); }
 .capl .cs-vs-list li.is-con::before { content: "−"; color: #ff9db3; background: rgba(255, 157, 179, .14); }
+
+/* 선택/미선택 대비 강화 */
+.capl .cs-vs-card:not(.is-pick) {
+  background: transparent; box-shadow: none; border: 1px dashed rgba(255, 255, 255, .14);
+  opacity: .55;
+}
+.capl .cs-vs-card:not(.is-pick) .cs-vs-list li::before { color: var(--muted); background: rgba(255, 255, 255, .08); }
+.capl .cs-vs-card.is-pick {
+  background: linear-gradient(160deg, rgba(133, 72, 255, .42), rgba(80, 24, 190, .32)), rgba(60, 8, 126, .35);
+  box-shadow: inset 0 0 0 1.5px rgba(205, 182, 255, .75), 0 0 32px rgba(113, 47, 255, .35);
+}
+.capl .cs-vs-card.is-pick .cs-vs-badge::before { content: "✓ "; }
+.capl .cs-vs-card.is-pick .cs-vs-badge { background: #7b3dff; color: #fff; box-shadow: none; }
+.capl .project-body .case .cs-vs-card.is-pick p.cs-vs-head { font-size: 17px; }
+.capl .cs-vs-card.is-pick .cs-vs-list li { color: #e6dcff; }
+.capl .cs-vs-card.is-pick .cs-vs-list li.is-pro { color: #fff; font-weight: 600; }
