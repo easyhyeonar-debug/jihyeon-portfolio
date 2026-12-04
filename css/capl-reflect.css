@@ -1212,3 +1212,12 @@
 }
 .capl .project-body .case .cs-vs-card.is-pick p.cs-vs-head { font-size: 19px; }
 .capl .cs-vs-card.is-pick .cs-vs-list li { font-size: 15px; }
+
+/* Body copy directly under headings: 16px (supporting notes stay 14px) */
+.capl .overview-main p,
+.capl .project-body .case > p:not([class]),
+.capl .project-body .case > p.cs-group,
+.capl .project-body .case > p.cs-lead,
+.capl .project-body .case .cs-dstep-body > p:not([class]) {
+  font-size: 16px;
+}
