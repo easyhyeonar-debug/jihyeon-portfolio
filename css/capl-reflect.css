@@ -938,3 +938,14 @@
 .capl .project-body .case .cs-ins p.cs-ins-bubble { margin-top: 28px; }
 .capl .project-body .case .cs-ins p.cs-ins-opp-text { margin-top: 10px; }
 .capl .project-body .case .cs-goal p.cs-goal-metric { margin-top: 8px; }
+
+/* 인사이트 카드: 세로 길이 줄이기 · 따옴표 제거 · Opportunity 높이 통일 */
+.capl .cs-ins-body { padding: 28px 24px 24px; }
+.capl .project-body .case .cs-ins p.cs-ins-title { margin-top: 16px; }
+.capl .project-body .case .cs-ins p.cs-ins-bubble { margin-top: 20px; padding: 14px 18px; }
+.capl .project-body .case .cs-ins-bubble::before { content: none; }
+.capl .cs-ins-opp {
+  min-height: 112px; padding: 20px 24px;
+  display: flex; flex-direction: column; justify-content: center; align-items: center;
+}
+.capl .project-body .case .cs-ins p.cs-ins-opp-text { margin-top: 6px; }
