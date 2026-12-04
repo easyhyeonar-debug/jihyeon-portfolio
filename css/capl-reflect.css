@@ -1188,3 +1188,5 @@
   .capl .cs-dstep { grid-template-columns: 106px minmax(0, 1fr); }
 }
 @media (min-width: 900px) { .capl .cs-dstep { grid-template-columns: 110px minmax(0, 1fr); } }
+/* 배경·대안·결정 블록 전체를 Decision 제목 시작선(뱃지 폭 + 12px)에 맞춤 */
+@media (min-width: 900px) { .capl .cs-dstep { margin-left: 120px; } }
