@@ -874,3 +874,7 @@
 
 /* Goal 제목 가운데 정렬 */
 .capl .project-body .case .cs-sub--center { text-align: center; }
+
+/* 가운데 소제목 ↔ 콘텐츠 간격 통일 (24px) */
+.capl .project-body .case .cs-sub--center { margin-bottom: 24px; }
+.capl .project-body .case .cs-sub--center + * { margin-top: 0; }
