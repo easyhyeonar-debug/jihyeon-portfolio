@@ -949,3 +949,40 @@
   display: flex; flex-direction: column; justify-content: center; align-items: center;
 }
 .capl .project-body .case .cs-ins p.cs-ins-opp-text { margin-top: 6px; }
+
+/* Decision: A/B 표 → 비교 카드 2장 */
+.capl .cs-vs { display: grid; grid-template-columns: 1fr; gap: 12px; margin-top: 24px; }
+@media (min-width: 768px) { .capl .cs-vs { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; } }
+.capl .cs-vs-card {
+  padding: 22px 24px 24px; border-radius: 16px;
+  background: rgba(255, 255, 255, .03); box-shadow: inset 0 0 0 1px rgba(255, 255, 255, .08);
+}
+.capl .cs-vs-card.is-pick {
+  background: linear-gradient(rgba(113, 47, 255, .16), rgba(113, 47, 255, .28)), rgba(60, 8, 126, .2);
+  box-shadow: inset 0 0 0 1px rgba(186, 156, 255, .45);
+}
+.capl .project-body .case .cs-vs p, .capl .project-body .case .cs-vs ul { max-width: none; margin: 0; }
+.capl .project-body .case .cs-vs p.cs-vs-head {
+  display: flex; align-items: center; gap: 10px; flex-wrap: wrap;
+  font-size: 16px; line-height: 1.5; font-weight: 700; color: var(--muted);
+}
+.capl .project-body .case .cs-vs-card.is-pick p.cs-vs-head { color: var(--text); }
+.capl .cs-vs-badge {
+  display: inline-block; padding: 3px 9px; border-radius: 6px;
+  font-size: 12px; line-height: 1.4; font-weight: 700; letter-spacing: .02em;
+  color: var(--muted); background: rgba(255, 255, 255, .06); box-shadow: inset 0 0 0 1px rgba(255, 255, 255, .12);
+}
+.capl .cs-vs-card.is-pick .cs-vs-badge { color: #f1eaff; background: rgba(113, 47, 255, .55); box-shadow: inset 0 0 0 1px rgba(186, 156, 255, .5); }
+.capl .project-body .case ul.cs-vs-list { list-style: none; padding: 0; margin-top: 16px; display: grid; gap: 10px; }
+.capl .cs-vs-list li {
+  position: relative; padding-left: 28px; margin: 0;
+  font-size: 14px; line-height: 1.6; color: var(--muted);
+}
+.capl .cs-vs-card.is-pick .cs-vs-list li { color: var(--body-text); }
+.capl .cs-vs-card.is-pick .cs-vs-list li.is-pro { color: #f1eaff; }
+.capl .cs-vs-list li::before {
+  position: absolute; left: 0; top: 2px; width: 18px; height: 18px; border-radius: 50%;
+  display: grid; place-items: center; font-size: 13px; line-height: 1; font-weight: 700;
+}
+.capl .cs-vs-list li.is-pro::before { content: "+"; color: #cdb6ff; background: rgba(113, 47, 255, .3); }
+.capl .cs-vs-list li.is-con::before { content: "−"; color: #ff9db3; background: rgba(255, 157, 179, .14); }
