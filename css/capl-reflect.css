@@ -1089,3 +1089,13 @@
   .capl .cs-dstep::before { bottom: -48px; }
   .capl .project-body .case p.cs-dlabel { margin: 0; }
 }
+
+/* Decision 1 결과: 이 결정으로 달라진 점 */
+.capl .cs-dres { list-style: none; margin: 16px 0 0; padding: 0; display: grid; grid-template-columns: 1fr; gap: 12px; }
+@media (min-width: 768px) { .capl .cs-dres { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+.capl .cs-dres li { margin: 0; padding: 20px; border-radius: 14px; background: rgba(255, 255, 255, .04); }
+.capl .project-body .case .cs-dres p { max-width: none; margin: 0; }
+.capl .project-body .case .cs-dres p.cs-dres-k { font-size: 13px; line-height: 1.4; font-weight: 600; color: #b9a4ff; }
+.capl .project-body .case .cs-dres p.cs-dres-v { margin-top: 8px; font-size: 17px; line-height: 1.45; font-weight: 700; color: var(--text); }
+.capl .project-body .case .cs-dres p.cs-dres-d { margin-top: 6px; font-size: 14px; line-height: 1.6; color: var(--body-text); }
+.capl .project-body .case .cs-decision > .cs-flowmap { margin-top: 24px; }
