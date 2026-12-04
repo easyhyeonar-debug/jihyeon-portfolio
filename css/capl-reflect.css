@@ -871,3 +871,6 @@
 .capl .project-body .case .cs-goal p { max-width: none; margin: 0; }
 .capl .project-body .case .cs-goal-title { font-size: 16px; line-height: 1.5; font-weight: 700; color: var(--text); }
 .capl .project-body .case .cs-goal-metric { margin-top: 8px; font-size: 14px; line-height: 1.6; color: var(--body-text); }
+
+/* Goal 제목 가운데 정렬 */
+.capl .project-body .case .cs-sub--center { text-align: center; }
