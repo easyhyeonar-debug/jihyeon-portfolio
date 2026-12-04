@@ -932,3 +932,9 @@
 .capl .cs-ins-opp { padding: 28px 24px 30px; }
 .capl .project-body .case .cs-ins-opp-text { margin-top: 10px; line-height: 1.6; }
 @media (min-width: 900px) { .capl .cs-insights { gap: 20px; } }
+
+/* 인사이트 카드: 뱃지 · 제목 · 말풍선 간격 (p 리셋보다 우선) */
+.capl .project-body .case .cs-ins p.cs-ins-title { margin-top: 20px; }
+.capl .project-body .case .cs-ins p.cs-ins-bubble { margin-top: 28px; }
+.capl .project-body .case .cs-ins p.cs-ins-opp-text { margin-top: 10px; }
+.capl .project-body .case .cs-goal p.cs-goal-metric { margin-top: 8px; }
