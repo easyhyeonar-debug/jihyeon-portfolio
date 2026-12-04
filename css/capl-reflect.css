@@ -835,3 +835,8 @@
 @media (max-width: 1023px) {
   .capl .project-body .case .cs-jm-loop { height: auto; margin-top: 0; }
 }
+/* 반복 라벨과 캐플의 기회 줄이 겹치지 않게 간격 확보 */
+@media (min-width: 1024px) {
+  .capl .project-body .case .cs-jm-loop ~ .cs-jm-opp,
+  .capl .project-body .case .cs-jm-loop + .cs-jm-label { margin-top: 32px; }
+}
