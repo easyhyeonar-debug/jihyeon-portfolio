@@ -1148,3 +1148,21 @@
   .capl .cs-flowmap { padding: 28px 32px 32px; }
   .capl .cs-fm-cap { margin-bottom: 20px; }
 }
+
+/* Decision 2 세로 길이 더 줄이기 */
+@media (min-width: 900px) {
+  .capl .cs-flowmap { padding: 20px 28px 24px; }
+  .capl .cs-fm-cap { margin-bottom: 14px; font-size: 15px; }
+  .capl .cs-fm-card { padding: 12px 14px; }
+  .capl .cs-fm-card-top { display: none; }
+  .capl .project-body .case .cs-fm-card ul { margin-top: 10px; gap: 6px; }
+  .capl .project-body .case .cs-flowmap p.cs-fm-card-foot { margin-top: 10px; padding-top: 8px; }
+  .capl .cs-fm-box { padding: 14px; }
+  .capl .project-body .case p.cs-fm-arrow { margin-top: 28px; }
+}
+.capl .cs-pair > div { padding: 20px 22px; }
+.capl .project-body .case .cs-pair p.cs-mini-title + p { min-height: 0; margin-top: 6px; }
+.capl .project-body .case .cs-pair .cs-rank { margin-top: 10px; gap: 0; }
+.capl .cs-pair .cs-rank li { padding: 7px 0; }
+.capl .project-body .case .cs-decision .cs-dstep + .cs-dstep { margin-top: 32px; }
+.capl .project-body .case .cs-dstep-body > * + * { margin-top: 16px; }
