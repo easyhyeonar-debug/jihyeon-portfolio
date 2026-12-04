@@ -1124,3 +1124,10 @@
   .capl .project-body .case .cs-decision { padding: 40px 40px 44px; }
   .capl .project-body .case .cs-decision + .cs-decision { margin-top: 32px; padding-top: 40px; }
 }
+
+/* Decision 뱃지 옆에 제목 */
+.capl .project-body .case .cs-decision > .cs-decision-num { display: inline-flex; vertical-align: middle; margin: 0 12px 0 0; }
+.capl .project-body .case .cs-decision > .cs-decision-title { display: inline; vertical-align: middle; margin: 0; }
+@media (max-width: 767px) {
+  .capl .project-body .case .cs-decision > .cs-decision-title { display: block; margin-top: 10px; }
+}
