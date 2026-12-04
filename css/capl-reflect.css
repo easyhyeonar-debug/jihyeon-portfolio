@@ -1012,3 +1012,59 @@
   max-width: none; margin: 0 0 32px; text-align: center;
   font-size: 16px; line-height: 1.5; font-weight: 700; color: var(--text);
 }
+
+/* 서비스 구조: 배우 → 프로필 카드 → 제작사 다이어그램 */
+.capl .cs-flowmap {
+  flex: 1 1 100%; margin: 0; padding: 36px 20px 40px; border-radius: 20px;
+  background: rgba(255, 255, 255, .03); box-shadow: inset 0 0 0 1px rgba(255, 255, 255, .08);
+}
+.capl .cs-fm-cap { margin: 0 0 28px; text-align: center; font-size: 16px; line-height: 1.5; font-weight: 700; color: var(--text); }
+.capl .cs-fm-row { display: flex; flex-direction: column; align-items: center; gap: 12px; }
+.capl .cs-fm-side { display: flex; flex-direction: column; align-items: center; gap: 12px; width: 100%; max-width: 240px; }
+.capl .cs-fm-who {
+  display: inline-flex; align-items: center; gap: 6px;
+  font-size: 14px; font-weight: 700; color: #cdb6ff;
+}
+.capl .cs-fm-who svg { width: 20px; height: 20px; fill: none; stroke: currentColor; stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; }
+.capl .cs-fm-box { width: 100%; padding: 18px 16px; border-radius: 14px; text-align: center; background: rgba(255, 255, 255, .06); }
+.capl .project-body .case .cs-flowmap p { max-width: none; margin: 0; }
+.capl .project-body .case .cs-fm-name { font-size: 16px; line-height: 1.5; font-weight: 700; color: var(--text); }
+.capl .project-body .case .cs-flowmap p.cs-fm-desc { margin-top: 6px; font-size: 14px; line-height: 1.6; color: var(--body-text); }
+/* 화살표 (모바일: 아래 방향) */
+.capl .project-body .case p.cs-fm-arrow {
+  position: relative; display: flex; align-items: center; justify-content: center;
+  width: 2px; height: 56px; background: #7b3dff;
+}
+.capl .cs-fm-arrow::after {
+  content: ""; position: absolute; bottom: -2px; left: 50%; width: 10px; height: 10px; transform: translateX(-50%) rotate(45deg);
+  border-right: 2px solid #7b3dff; border-bottom: 2px solid #7b3dff;
+}
+.capl .cs-fm-arrow span {
+  position: absolute; left: 14px; white-space: nowrap;
+  font-size: 12px; font-weight: 700; color: #cdb6ff;
+}
+/* 가운데 프로필 카드 */
+.capl .cs-fm-card {
+  width: 100%; max-width: 240px; padding: 16px; border-radius: 16px; background: #4a1fa8;
+}
+.capl .project-body .case .cs-fm-card-tag { font-size: 12px; font-weight: 700; color: #e6dcff; text-align: center; }
+.capl .cs-fm-card-top { display: flex; align-items: center; gap: 10px; margin-top: 12px; }
+.capl .cs-fm-ava { flex: 0 0 36px; height: 36px; border-radius: 50%; background: rgba(255, 255, 255, .28); }
+.capl .cs-fm-card-top div { flex: 1; display: grid; gap: 6px; }
+.capl .cs-fm-card-top b { display: block; height: 8px; border-radius: 4px; background: rgba(255, 255, 255, .45); width: 70%; }
+.capl .cs-fm-card-top b + b { width: 45%; background: rgba(255, 255, 255, .25); }
+.capl .project-body .case .cs-fm-card ul { list-style: none; margin: 14px 0 0; padding: 0; display: grid; gap: 8px; }
+.capl .cs-fm-card li { display: flex; align-items: center; gap: 10px; margin: 0; padding: 0; }
+.capl .cs-fm-card li em { flex: 0 0 32px; font-style: normal; font-size: 12px; color: #e6dcff; }
+.capl .cs-fm-card li b { flex: 1; height: 8px; border-radius: 4px; background: rgba(255, 255, 255, .22); }
+.capl .project-body .case .cs-flowmap p.cs-fm-card-foot { margin-top: 14px; padding-top: 10px; border-top: 1px solid rgba(255, 255, 255, .18); font-size: 12px; color: #e6dcff; text-align: center; }
+/* 데스크톱: 가로 배치 */
+@media (min-width: 900px) {
+  .capl .cs-flowmap { padding: 40px 40px 44px; }
+  .capl .cs-fm-row { flex-direction: row; justify-content: center; gap: 0; }
+  .capl .cs-fm-side { flex: 0 1 220px; }
+  .capl .cs-fm-card { flex: 0 0 220px; }
+  .capl .project-body .case p.cs-fm-arrow { width: auto; flex: 1 1 64px; max-width: 120px; height: 2px; margin: 32px 16px 0; }
+  .capl .cs-fm-arrow::after { bottom: auto; top: 50%; left: auto; right: -1px; transform: translateY(-50%) rotate(-45deg); }
+  .capl .cs-fm-arrow span { left: 50%; top: -24px; transform: translateX(-50%); }
+}
