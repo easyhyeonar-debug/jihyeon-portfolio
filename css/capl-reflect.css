@@ -1204,3 +1204,11 @@
 .capl .project-body .case .cs-decision-num::before,
 .capl .project-body .case .cs-statement-label::before { border-radius: 999px; }
 .capl .cs-vs-badge, .capl .cs-goal-tag { padding: 4px 12px; }
+
+/* 선택한 안 카드 더 크게 */
+@media (min-width: 768px) {
+  .capl .cs-vs { grid-template-columns: minmax(0, 1fr) minmax(0, 1.4fr); align-items: center; }
+  .capl .cs-vs-card.is-pick { padding: 30px 32px 32px; }
+}
+.capl .project-body .case .cs-vs-card.is-pick p.cs-vs-head { font-size: 19px; }
+.capl .cs-vs-card.is-pick .cs-vs-list li { font-size: 15px; }
