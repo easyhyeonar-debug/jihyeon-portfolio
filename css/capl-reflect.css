@@ -1190,3 +1190,17 @@
 @media (min-width: 900px) { .capl .cs-dstep { grid-template-columns: 110px minmax(0, 1fr); } }
 /* 배경·대안·결정 블록 전체를 Decision 제목 시작선(뱃지 폭 + 12px)에 맞춤 */
 @media (min-width: 900px) { .capl .cs-dstep { margin-left: 120px; } }
+
+/* 칩 모양 통일: 모두 완전히 둥근 알약형 */
+.capl .project-body .case .cs-decision-num,
+.capl .project-body .case .cs-statement-label,
+.capl .project-body .case .step-tag,
+.capl .project-body .case .cs-tradeoff b,
+.capl .project-body .case p.cs-dlabel,
+.capl .cs-vs-badge,
+.capl .cs-goal-tag,
+.capl .project-body .case .cs-ins-tag { border-radius: 999px; }
+.capl .project-body .case .cs-tradeoff b::before,
+.capl .project-body .case .cs-decision-num::before,
+.capl .project-body .case .cs-statement-label::before { border-radius: 999px; }
+.capl .cs-vs-badge, .capl .cs-goal-tag { padding: 4px 12px; }
