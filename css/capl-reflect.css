@@ -1068,3 +1068,24 @@
   .capl .cs-fm-arrow::after { bottom: auto; top: 50%; left: auto; right: -1px; transform: translateY(-50%) rotate(-45deg); }
   .capl .cs-fm-arrow span { left: 50%; top: -24px; transform: translateX(-50%); }
 }
+
+/* Decision: 왜 → 선택지 → 결정 흐름 */
+.capl .cs-dstep { position: relative; margin-top: 32px; padding-left: 28px; }
+.capl .cs-dstep::before {
+  content: ""; position: absolute; left: 7px; top: 8px; bottom: -40px; width: 2px; background: rgba(186, 156, 255, .25);
+}
+.capl .cs-dstep:last-of-type::before { display: none; }
+.capl .cs-dstep::after {
+  content: ""; position: absolute; left: 2px; top: 4px; width: 12px; height: 12px; border-radius: 50%; background: #7b3dff;
+}
+.capl .project-body .case p.cs-dlabel {
+  max-width: none; margin: 0 0 12px; font-size: 15px; line-height: 1.4; font-weight: 700; color: var(--text);
+}
+.capl .cs-dlabel span { margin-right: 8px; font-size: 13px; color: #b9a4ff; letter-spacing: .04em; }
+.capl .cs-dstep-body > :first-child { margin-top: 0; }
+.capl .cs-dstep-body .cs-vs { margin-top: 0; }
+@media (min-width: 900px) {
+  .capl .cs-dstep { display: grid; grid-template-columns: 180px minmax(0, 1fr); gap: 24px; padding-left: 28px; margin-top: 40px; }
+  .capl .cs-dstep::before { bottom: -48px; }
+  .capl .project-body .case p.cs-dlabel { margin: 0; }
+}
