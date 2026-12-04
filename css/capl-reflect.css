@@ -1177,3 +1177,14 @@
   font-size: 13px; line-height: 1.4; font-weight: 700; color: #9a6bff;
 }
 .capl .cs-dlabel span { margin: 0; font-size: 12px; color: #9a6bff; opacity: .75; }
+
+/* 단계 내용을 Decision 제목 시작선에 맞춤 (뱃지 폭 + 12px = 114px) */
+@media (min-width: 900px) {
+  .capl .cs-dstep { grid-template-columns: 104px minmax(0, 1fr); gap: 10px; }
+  .capl .project-body .case p.cs-dlabel { padding: 6px 10px; }
+}
+@media (min-width: 900px) {
+  .capl .project-body .case .cs-decision > .cs-decision-num { width: 104px; justify-content: center; box-sizing: border-box; }
+  .capl .cs-dstep { grid-template-columns: 106px minmax(0, 1fr); }
+}
+@media (min-width: 900px) { .capl .cs-dstep { grid-template-columns: 110px minmax(0, 1fr); } }
