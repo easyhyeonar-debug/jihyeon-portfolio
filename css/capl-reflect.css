@@ -1142,3 +1142,9 @@
 .capl .project-body .case .cs-pair .cs-rank { margin-top: 16px; }
 .capl .cs-pair .cs-rank li { grid-template-columns: 26px 44px 1fr; padding: 12px 0; }
 .capl .cs-rank--steps li:first-child::before { color: #1d1440; background: #cdb6ff; box-shadow: none; }
+
+/* Decision 2 다이어그램 높이 줄이기 */
+@media (min-width: 900px) {
+  .capl .cs-flowmap { padding: 28px 32px 32px; }
+  .capl .cs-fm-cap { margin-bottom: 20px; }
+}
