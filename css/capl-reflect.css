@@ -1099,3 +1099,17 @@
 .capl .project-body .case .cs-dres p.cs-dres-v { margin-top: 8px; font-size: 17px; line-height: 1.45; font-weight: 700; color: var(--text); }
 .capl .project-body .case .cs-dres p.cs-dres-d { margin-top: 6px; font-size: 14px; line-height: 1.6; color: var(--body-text); }
 .capl .project-body .case .cs-decision > .cs-flowmap { margin-top: 24px; }
+
+/* 개요 첫 줄: 캐플 소개 */
+.capl .overview-main .cs-intro { color: var(--text); font-weight: 700; }
+/* 저니맵이 글로우 배경 위로 이동 */
+.capl .project-body .case .cs-stage > .cs-sub--center { margin-top: 0; }
+
+/* 글로우 위 저니맵: 카드가 비치지 않도록 불투명 바탕 */
+.capl .project-body .case .cs-stage .cs-jm-phase,
+.capl .project-body .case .cs-stage .cs-jm-label--phase { background-color: #15122a; }
+.capl .project-body .case .cs-stage .cs-jm-act,
+.capl .project-body .case .cs-stage .cs-jm-label--act { background-color: #0c0a1c; }
+.capl .project-body .case .cs-stage .cs-jm-opp,
+.capl .project-body .case .cs-stage .cs-jm-label--opp { background-color: #140638; }
+.capl .project-body .case .cs-stage .cs-jm-opp.is-empty { background-color: #0e0a2a; }

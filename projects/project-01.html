@@ -9,7 +9,7 @@
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&display=swap">
   <link rel="stylesheet" href="../css/style.css?v=20261203r">
-  <link rel="stylesheet" href="../css/capl-reflect.css?v=20261205r">
+  <link rel="stylesheet" href="../css/capl-reflect.css?v=20261205t">
 </head>
 <body class="detail capl">
   <a href="../index.html#work" class="back-float" aria-label="작업 목록으로 돌아가기">
@@ -30,7 +30,7 @@
             <li><a href="#insights"><span class="toc-num">02</span><span class="toc-en">Key Insights</span><span class="toc-ko">핵심 발견</span></a></li>
             <li><a href="#decisions"><span class="toc-num">03</span><span class="toc-en">Key Decisions</span><span class="toc-ko">핵심 결정</span></a></li>
             <li><a href="#design"><span class="toc-num">04</span><span class="toc-en">Final Design</span><span class="toc-ko">최종 디자인</span></a></li>
-            <li><a href="#result"><span class="toc-num">05</span><span class="toc-en">Launch</span><span class="toc-ko">출시와 회고</span></a></li>
+            <li hidden><a href="#result"><span class="toc-num">05</span><span class="toc-en">Launch</span><span class="toc-ko">출시와 회고</span></a></li>
           </ol>
         </nav>
 
@@ -39,7 +39,7 @@
           <h1 id="overview-title" class="overview-headline">작품도 배우도 늘어난 만큼, 둘을 잇는 길을 넓힙니다</h1>
           <div class="overview-body">
             <div class="overview-main">
-            <p>제작사였던 회사는 새로운 배우를 찾기 어려웠고, 배우들은 오디션 정보를 얻기 어려웠습니다.<br>그래서 배우가 오디션에 지원할수록, 제작사가 찾아볼 수 있는 배우 DB도 함께 쌓이는 구조를 만들고자 했습니다.</p>
+            <p><strong class="cs-intro">캐스팅플레이스(캐플)는 배우와 제작사를 잇는 캐스팅 앱입니다.</strong><br>제작사인 저희 회사는 새로운 배우를 찾기 어려웠고, 배우들은 오디션 정보를 얻기 어려웠습니다.<br>그래서 배우가 오디션에 지원할수록, 제작사가 찾아볼 수 있는 배우 데이터도 함께 쌓이는 구조를 만들고자 했습니다.</p>
             <div class="overview-visuals">
               <img src="../images/project-01/capl-overview-icon.png" alt="캐스팅플레이스 앱 아이콘" width="1000" height="1000" loading="lazy">
               <img src="../images/project-01/capl-overview-app.png" alt="캐스팅플레이스 앱 홈 화면을 손에 든 모습" width="1000" height="1000" loading="lazy">
@@ -78,16 +78,35 @@
             <div class="cs-stage-bg" aria-hidden="true">
               <img src="../images/project-01/capl-glow.webp" alt="" width="1500" height="1234" loading="lazy">
             </div>
-            <div class="cs-glass">
-              <ol class="cs-jsteps" aria-label="기존 캐스팅 과정 5단계">
-                <li class="cs-js"><span class="cs-js-num">1</span><h4 class="cs-js-title">프로필 수집</h4><p class="cs-js-desc">지인·카페·메신저로 프로필을 모으지만, 형식이 제각각입니다.</p></li>
-                <li class="cs-js"><span class="cs-js-num">2</span><h4 class="cs-js-title">개별 연락</h4><p class="cs-js-desc">배우와 매니저에게 한 명씩 직접 연락합니다.</p></li>
-                <li class="cs-js"><span class="cs-js-num">3</span><h4 class="cs-js-title">오디션</h4><p class="cs-js-desc">일정을 맞춰 1~3회 오디션을 진행합니다.</p></li>
-                <li class="cs-js is-loop"><span class="cs-js-num">4</span><h4 class="cs-js-title">결과 통보</h4><p class="cs-js-desc">결과를 개별로 알리고, 불발되면 처음부터 다시 시작합니다.</p></li>
-                <li class="cs-js"><span class="cs-js-num">5</span><h4 class="cs-js-title">계약서 수정</h4><p class="cs-js-desc">확정된 배우에 맞춰 계약서를 다시 작성합니다.</p></li>
-              </ol>
-              <p class="cs-flow-loop"><span aria-hidden="true">↺</span> 4단계에서 불발되면 1단계부터 다시 반복</p>
+          <h3 class="cs-sub cs-sub--center">기존 캐스팅 과정</h3>
+          <div class="cs-road">
+            <div class="cs-jmap-wrap" tabindex="0" role="region" aria-label="기존 캐스팅 과정 저니맵">
+              <div class="cs-jmap">
+                <p class="cs-jm-label cs-jm-label--phase">단계</p>
+                <p class="cs-jm-phase">프로필 수집</p>
+                <p class="cs-jm-phase">연락</p>
+                <p class="cs-jm-phase">오디션</p>
+                <p class="cs-jm-phase is-loop">결과 통보</p>
+                <p class="cs-jm-phase">계약</p>
+
+                <p class="cs-jm-label cs-jm-label--act">행동</p>
+                <p class="cs-jm-act">지인·카페로 프로필 수집</p>
+                <p class="cs-jm-act">배우·매니저에게 개별 연락</p>
+                <p class="cs-jm-act">오디션 1~3회 진행</p>
+                <p class="cs-jm-act">결과를 개별 통보</p>
+                <p class="cs-jm-act">계약서 수정</p>
+
+                <p class="cs-jm-loop"><span><b aria-hidden="true">↺</b> 결과가 불발되면 처음부터 반복</span></p>
+
+                <p class="cs-jm-label cs-jm-label--opp">캐플의 기회</p>
+                <p class="cs-jm-opp">구조화된 프로필</p>
+                <p class="cs-jm-opp">앱 안에서 지원</p>
+                <p class="cs-jm-opp">지원자 한눈에 비교</p>
+                <p class="cs-jm-opp">진행 상태 알림</p>
+                <p class="cs-jm-opp is-empty">—</p>
+              </div>
             </div>
+          </div>
           </div>
 
           <p class="cs-group">제 경험이 개인적인 일이 아니라 업계 공통의 문제인지, 제작 현장 캐스팅 담당자 인터뷰로 확인했습니다.</p>
@@ -118,35 +137,6 @@
             <cite>— 제작사 <span class="ph">[직함]</span></cite>
           </blockquote>
 
-          <h3 class="cs-sub cs-sub--center">기존 캐스팅 과정</h3>
-          <div class="cs-road">
-            <div class="cs-jmap-wrap" tabindex="0" role="region" aria-label="기존 캐스팅 과정 저니맵">
-              <div class="cs-jmap">
-                <p class="cs-jm-label cs-jm-label--phase">단계</p>
-                <p class="cs-jm-phase">프로필 수집</p>
-                <p class="cs-jm-phase">연락</p>
-                <p class="cs-jm-phase">오디션</p>
-                <p class="cs-jm-phase is-loop">결과 통보</p>
-                <p class="cs-jm-phase">계약</p>
-
-                <p class="cs-jm-label cs-jm-label--act">행동</p>
-                <p class="cs-jm-act">지인·카페로 프로필 수집</p>
-                <p class="cs-jm-act">배우·매니저에게 개별 연락</p>
-                <p class="cs-jm-act">오디션 1~3회 진행</p>
-                <p class="cs-jm-act">결과를 개별 통보</p>
-                <p class="cs-jm-act">계약서 수정</p>
-
-                <p class="cs-jm-loop"><span><b aria-hidden="true">↺</b> 결과가 불발되면 처음부터 반복</span></p>
-
-                <p class="cs-jm-label cs-jm-label--opp">캐플의 기회</p>
-                <p class="cs-jm-opp">구조화된 프로필</p>
-                <p class="cs-jm-opp">앱 안에서 지원</p>
-                <p class="cs-jm-opp">지원자 한눈에 비교</p>
-                <p class="cs-jm-opp">진행 상태 알림</p>
-                <p class="cs-jm-opp is-empty">—</p>
-              </div>
-            </div>
-          </div>
 
           <div class="cs-statement">
             <p class="cs-statement-label">문제 정의</p>
@@ -171,7 +161,7 @@
               <span class="cs-goal-tag">비즈니스</span>
               <span class="cs-goal-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><ellipse cx="12" cy="5.5" rx="7.5" ry="3"/><path d="M4.5 5.5v6c0 1.7 3.4 3 7.5 3s7.5-1.3 7.5-3v-6M4.5 11.5v6c0 1.7 3.4 3 7.5 3s7.5-1.3 7.5-3v-6"/></svg></span>
               <p class="cs-goal-title">안정적인 제작 운영</p>
-              <p class="cs-goal-metric">확보한 배우 DB 규모</p>
+              <p class="cs-goal-metric">등록된 배우 수</p>
             </li>
           </ul>
         </section>
@@ -184,13 +174,13 @@
           <ol class="cs-insights" aria-label="대상별 인사이트와 기회">
             <li class="cs-ins">
               <div class="cs-ins-body">
-                <p class="cs-ins-tag">Insight 1 · 제작자</p>
+                <p class="cs-ins-tag">Insight 1 · 제작사</p>
                 <p class="cs-ins-title">문제는 배우 수보다<br>쌓이지 않는 정보에 있다</p>
                 <p class="cs-ins-bubble"><span class="ph">[인터뷰에서 새로 알게 된 것. 예: 받은 프로필이 메신저에 묻혀 다음 작품에서 다시 찾지 못한다]</span></p>
               </div>
               <div class="cs-ins-opp">
                 <p class="cs-ins-opp-tag">Opportunity 1</p>
-                <p class="cs-ins-opp-text">검색·비교할 수 있는 배우 DB</p>
+                <p class="cs-ins-opp-text">검색·비교할 수 있는 배우 데이터</p>
               </div>
             </li>
             <li class="cs-ins">
@@ -259,7 +249,7 @@
             <p class="cs-decision-num">Decision 2</p>
             <h3 class="cs-decision-title">자유 형식 대신 구조화된 프로필</h3>
             <div class="cs-dstep"><p class="cs-dlabel"><span>01</span>배경</p><div class="cs-dstep-body">
-            <p>제작자는 한 배역에 프로필 <span class="ph">[N개]</span>를 비교하고, 인터뷰에서 <span class="ph">[N명 중 N명이 “형식이 제각각이라 비교가 어렵다”]</span>고 답했습니다.<br>배우 쪽에서도 <span class="ph">[배우 인터뷰 근거. 예: 지원처마다 프로필을 다시 만든다]</span>.<br>그래서 프로필을 정해진 필드로 구조화했습니다.</p>
+            <p>제작사는 한 배역에 프로필 <span class="ph">[N개]</span>를 비교하고, 인터뷰에서 <span class="ph">[N명 중 N명이 “형식이 제각각이라 비교가 어렵다”]</span>고 답했습니다.<br>배우 쪽에서도 <span class="ph">[배우 인터뷰 근거. 예: 지원처마다 프로필을 다시 만든다]</span>.<br>그래서 프로필을 정해진 항목으로 통일했습니다.</p>
             </div></div>
             <div class="cs-dstep"><p class="cs-dlabel"><span>02</span>검토한 대안</p><div class="cs-dstep-body">
             <div class="cs-vs" role="group" aria-label="대안 비교">
@@ -269,7 +259,7 @@
               </div>
               <div class="cs-vs-card is-pick">
                 <p class="cs-vs-head"><span class="cs-vs-badge">B안 · 선택</span>구조화 프로필</p>
-                <ul class="cs-vs-list"><li class="is-pro">비교·검색 가능, DB로 쌓임</li><li class="is-con">입력 피로, 개성 감소</li></ul>
+                <ul class="cs-vs-list"><li class="is-pro">비교·검색 가능, 데이터로 쌓임</li><li class="is-con">입력 피로, 개성 감소</li></ul>
               </div>
             </div>
             </div></div>
@@ -289,7 +279,7 @@
                     <p class="cs-fm-card-tag">같은 양식의 프로필</p>
                     <div class="cs-fm-card-top"><i class="cs-fm-ava"></i><div><b></b><b></b></div></div>
                     <ul><li><em>나이</em><b></b></li><li><em>키</em><b></b></li><li><em>경력</em><b></b></li></ul>
-                    <p class="cs-fm-card-foot">지원할수록 배우 DB로 쌓임</p>
+                    <p class="cs-fm-card-foot">지원할수록 배우 데이터로 쌓임</p>
                   </div>
                   <p class="cs-fm-arrow"><span>전달</span></p>
                   <div class="cs-fm-side">
@@ -303,8 +293,8 @@
               </figure>
             <div class="cs-pair">
               <div>
-                <p class="cs-mini-title">정보 위계</p>
-                <p>인터뷰에서 제작자가 “가장 먼저 본다”고 꼽은 순서를 따랐습니다.</p>
+                <p class="cs-mini-title">보여주는 순서</p>
+                <p>인터뷰에서 제작사가 “가장 먼저 본다”고 꼽은 순서를 따랐습니다.</p>
                 <ol class="cs-rank">
                   <li><b>첫인상</b>대표 사진, 나이대, 키</li>
                   <li><b>역량</b>필모그래피, 연기 영상</li>
@@ -313,7 +303,7 @@
               </div>
               <div>
                 <p class="cs-mini-title">입력 피로 줄이기</p>
-                <p>필수/선택 항목을 나누고 단계형 입력으로 설계했습니다.</p>
+                <p>필수/선택 항목을 나누고 여러 단계로 나눠 입력하게 했습니다.</p>
               </div>
             </div>
             <div class="cs-shots">
@@ -337,7 +327,7 @@
               </div>
               <div class="cs-vs-card is-pick">
                 <p class="cs-vs-head"><span class="cs-vs-badge">B안 · 선택</span>캐스팅 + 피드</p>
-                <ul class="cs-vs-list"><li class="is-pro">리텐션, 아티스트 범위 확장</li><li class="is-con">운영 부담, 본질이 흐려질 위험</li></ul>
+                <ul class="cs-vs-list"><li class="is-pro">재방문 증가, 모델·가수 등으로 확장</li><li class="is-con">운영 부담, 본질이 흐려질 위험</li></ul>
               </div>
             </div>
             </div></div>
@@ -752,7 +742,7 @@
         </section>
 
         <!-- 5. 그래서 어떻게 됐어? — 짧게 -->
-        <section class="case" id="result" aria-labelledby="result-title">
+        <section class="case" id="result" aria-labelledby="result-title" hidden>
           <p class="case-label">05 Launch &amp; Retrospective</p>
           <h2 id="result-title">출시와 회고</h2>
           <p>2인 팀 출시, 확인하려던 지표, 배운 점을 적어주세요.</p>
