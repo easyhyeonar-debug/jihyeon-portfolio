@@ -878,3 +878,48 @@
 /* 가운데 소제목 ↔ 콘텐츠 간격 통일 (24px) */
 .capl .project-body .case .cs-sub--center { margin-bottom: 24px; }
 .capl .project-body .case .cs-sub--center + * { margin-top: 0; }
+
+/* Key Insights: 인사이트 → 기회 카드 3개 */
+.capl .project-body .case .cs-method { margin-bottom: 24px; }
+.capl .cs-insights {
+  list-style: none; margin: 0 auto; padding: 0; max-width: 1000px;
+  display: grid; grid-template-columns: 1fr; gap: 16px;
+}
+@media (min-width: 900px) { .capl .cs-insights { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+.capl .cs-ins {
+  display: flex; flex-direction: column; border-radius: 16px; overflow: hidden;
+  background: rgba(255, 255, 255, .04); box-shadow: inset 0 0 0 1px rgba(255, 255, 255, .1);
+}
+.capl .cs-ins-body {
+  flex: 1; display: flex; flex-direction: column; align-items: center; text-align: center;
+  padding: 28px 20px 32px; position: relative;
+}
+.capl .project-body .case .cs-ins p { max-width: none; margin: 0; }
+.capl .project-body .case .cs-ins-tag {
+  display: inline-block; padding: 4px 12px; border-radius: 999px;
+  font-size: 12px; line-height: 1.4; font-weight: 700; letter-spacing: .02em;
+  color: #f1eaff; background: rgba(113, 47, 255, .45); box-shadow: inset 0 0 0 1px rgba(186, 156, 255, .45);
+}
+.capl .project-body .case .cs-ins-title {
+  margin-top: 16px; font-size: 16px; line-height: 1.5; font-weight: 700; color: var(--text);
+}
+.capl .project-body .case .cs-ins-bubble {
+  position: relative; margin-top: 20px; padding: 14px 16px; border-radius: 14px;
+  font-size: 14px; line-height: 1.6; color: var(--body-text);
+  background: rgba(255, 255, 255, .05); box-shadow: inset 0 0 0 1px rgba(255, 255, 255, .1);
+}
+.capl .project-body .case .cs-ins-bubble::before { content: "“"; display: block; font-size: 20px; line-height: 1; color: #b9a4ff; margin-bottom: 2px; }
+/* 인사이트 → 기회 연결 화살표 */
+.capl .cs-ins-body::after {
+  content: ""; position: absolute; left: 50%; bottom: -1px; width: 20px; height: 10px; transform: translateX(-50%);
+  background: rgba(113, 47, 255, .55); clip-path: polygon(0 100%, 50% 0, 100% 100%);
+}
+.capl .cs-ins-opp {
+  padding: 20px; text-align: center;
+  background: linear-gradient(rgba(113, 47, 255, .30), rgba(113, 47, 255, .50)), rgba(60, 8, 126, .3);
+  box-shadow: inset 0 1px 0 rgba(186, 156, 255, .4);
+}
+.capl .project-body .case .cs-ins-opp-tag { font-size: 12px; line-height: 1.4; font-weight: 600; letter-spacing: .04em; color: #cdb6ff; }
+.capl .project-body .case .cs-ins-opp-text { margin-top: 6px; font-size: 15px; line-height: 1.5; font-weight: 700; color: #f6f2ff; }
+.capl #insights > .cs-method, .capl #insights > .cs-quote { max-width: 1000px; margin-left: auto; margin-right: auto; }
+.capl .project-body .case .cs-ins-bubble { align-self: stretch; }
