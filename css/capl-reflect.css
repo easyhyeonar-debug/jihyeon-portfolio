@@ -1426,3 +1426,49 @@
 .capl .project-body .case .cs-stage .cs-jm-act,
 .capl .project-body .case .cs-stage .cs-jm-label--act,
 .capl .project-body .case .cs-stage .cs-jm-opp.is-empty { -webkit-backdrop-filter: blur(12px); backdrop-filter: blur(12px); }
+
+/* ===== 전체 통일 =====
+   글자 단계: 섹션 제목 24 / 카드 제목 20 / 소제목 16 굵게 / 본문 16 / 보조 14 / 캡션 13 / 칩 12
+   색: 제목 흰색, 본문·보조 #a8a6b7, 캡션 #918ea0
+   레이아웃: 섹션 간격 200, 콘텐츠 폭 1120, 바깥 카드 모서리 20 / 안쪽 카드 16 */
+
+/* 카드 제목: 안쪽 소제목보다 커야 위계가 맞음 */
+.capl .project-body .case .cs-decision-title { font-size: 20px; font-weight: 700; line-height: 1.4; }
+
+/* 본문 색 통일 */
+.capl .overview-main p { color: #a8a6b7; }
+.capl .project-body .case .cs-ctx p.cs-group { font-size: 16px; }
+
+/* 소제목 16 굵게 */
+.capl .project-body .case .cs-mini-title,
+.capl .project-body .case .cs-fm-cap,
+.capl .project-body .case .cs-ins-opp-text { font-size: 16px; font-weight: 700; }
+
+/* 보조 14 */
+.capl .project-body .case .sd-desc { font-size: 14px; color: #a8a6b7; }
+
+/* 캡션 13 */
+.capl .project-body .case .cs-stat-check { font-size: 13px; }
+
+/* 칩 12 굵게 */
+.capl .project-body .case p.cs-dlabel { font-size: 12px; }
+
+/* 수치 강조 */
+.capl .project-body .case .cs-dres-v { font-size: 18px; }
+
+/* 저니맵 행 이름 굵기 통일 */
+.capl .project-body .case .cs-jm-label { font-weight: 600; }
+
+/* 레이아웃: 인사이트도 카드와 같은 1120 폭 */
+.capl .cs-insights,
+.capl .project-body .case .cs-method,
+.capl .project-body #insights .cs-quote { max-width: none; }
+
+/* 모서리: 바깥 20 / 안쪽 16 */
+.capl .project-body .case .cs-dres li,
+.capl .project-body .case .cs-flowmap { border-radius: 16px; }
+.capl .project-body .case .ds-panel { border-radius: 20px; }
+
+/* 섹션 간격 200으로 통일 (01만 위아래 120이 더 붙어 있었음) */
+.capl .project-body .case.case-band { padding-top: 0; padding-bottom: 0; }
+@media (max-width: 767px) { .capl .project-body .case .cs-decision-title { font-size: 18px; } }
