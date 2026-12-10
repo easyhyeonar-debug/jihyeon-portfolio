@@ -1415,3 +1415,14 @@
 .capl .project-body .case .cs-stage .cs-jm-act,
 .capl .project-body .case .cs-stage .cs-jm-label--act { background: #1b1538; color: rgba(255, 255, 255, .9); }
 .capl .project-body .case .cs-stage .cs-jm-opp.is-empty { background: #1b1538; }
+/* 저니맵 단계·기존 방식: 너무 어둡지 않게, 반투명 + 블러로 가독성 */
+.capl .project-body .case .cs-stage .cs-jm-phase,
+.capl .project-body .case .cs-stage .cs-jm-label--phase { background: rgba(92, 70, 170, .55); }
+.capl .project-body .case .cs-stage .cs-jm-act,
+.capl .project-body .case .cs-stage .cs-jm-label--act,
+.capl .project-body .case .cs-stage .cs-jm-opp.is-empty { background: rgba(62, 46, 122, .5); }
+.capl .project-body .case .cs-stage .cs-jm-phase,
+.capl .project-body .case .cs-stage .cs-jm-label--phase,
+.capl .project-body .case .cs-stage .cs-jm-act,
+.capl .project-body .case .cs-stage .cs-jm-label--act,
+.capl .project-body .case .cs-stage .cs-jm-opp.is-empty { -webkit-backdrop-filter: blur(12px); backdrop-filter: blur(12px); }
