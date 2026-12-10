@@ -1472,3 +1472,12 @@
 /* 섹션 간격 200으로 통일 (01만 위아래 120이 더 붙어 있었음) */
 .capl .project-body .case.case-band { padding-top: 0; padding-bottom: 0; }
 @media (max-width: 767px) { .capl .project-body .case .cs-decision-title { font-size: 18px; } }
+
+/* 문제 정의: 상자 없이, 라벨 + 크게 강조한 한 문장 */
+.capl .project-body .case .cs-statement {
+  padding: 8px 0; border: 0; border-radius: 0; background: none; box-shadow: none; text-align: center;
+}
+@media (min-width: 1024px) { .capl .project-body .case .cs-statement { padding: 8px 0; } }
+.capl .project-body .case .cs-statement-text { font-size: 22px; font-weight: 600; line-height: 1.5; margin-top: 16px; }
+.capl .project-body .case .cs-statement-text em { color: #b99bff; font-weight: 700; }
+@media (max-width: 767px) { .capl .project-body .case .cs-statement-text { font-size: 19px; } }
