@@ -1405,3 +1405,13 @@
 .capl .project-body .case .cs-stage .cs-jm-opp,
 .capl .project-body .case .cs-stage .cs-jm-label--opp { background: #4a1fa8; }
 .capl .project-body .case .cs-stage .cs-jm-opp.is-empty { background: rgba(255, 255, 255, .03); }
+
+/* 01 한 상자: 인용 뒤 문제 정의 간격 */
+.capl .project-body .case .cs-ctx .cs-quote + .cs-statement { margin-top: 56px; }
+
+/* 저니맵 단계·기존 방식: 글로우 위에서도 읽히는 불투명 카드 */
+.capl .project-body .case .cs-stage .cs-jm-phase,
+.capl .project-body .case .cs-stage .cs-jm-label--phase { background: #2a2052; color: #fff; }
+.capl .project-body .case .cs-stage .cs-jm-act,
+.capl .project-body .case .cs-stage .cs-jm-label--act { background: #1b1538; color: rgba(255, 255, 255, .9); }
+.capl .project-body .case .cs-stage .cs-jm-opp.is-empty { background: #1b1538; }
