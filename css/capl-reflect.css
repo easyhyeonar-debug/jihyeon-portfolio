@@ -1522,3 +1522,27 @@
   margin-top: 16px; padding: 6px 12px; border-radius: 999px; width: fit-content; max-width: none; margin-left: auto; margin-right: auto;
   background: #4a1fa8; font-size: 12px; line-height: 1.4; font-weight: 700; color: #fff;
 }
+
+/* 저니맵에서 기회 줄 제거 후: 반복 표시 아래 여백 정리 */
+.capl .project-body .case .cs-jm-loop { margin-bottom: 8px; }
+
+/* 캐플이 바꾸는 것: 단계별 기존 → 캐플 */
+.capl .project-body .case .cs-summary > .cs-change { margin-top: 32px; }
+.capl .cs-change { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: 1fr; gap: 12px; }
+@media (min-width: 768px) { .capl .cs-change { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (min-width: 1024px) { .capl .cs-change { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+.capl .cs-change li { display: flex; flex-direction: column; gap: 10px; padding: 20px; border-radius: 16px; background: rgba(255, 255, 255, .04); text-align: center; }
+.capl .project-body .case .cs-change p { margin: 0; max-width: none; }
+.capl .project-body .case p.cs-change-step {
+  align-self: center; padding: 6px 12px; border-radius: 999px;
+  background: #16112b; box-shadow: inset 0 0 0 1px rgba(186, 156, 255, .14);
+  font-size: 12px; line-height: 1.4; font-weight: 700; color: #9a6bff;
+}
+.capl .project-body .case p.cs-change-before { font-size: 14px; line-height: 1.5; color: #a8a6b7; }
+.capl .project-body .case p.cs-change-before::after {
+  content: ""; display: block; width: 16px; height: 16px; margin: 10px auto 0;
+  background: no-repeat center / 16px url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M8 2v12M3.5 9.5 8 14l4.5-4.5' fill='none' stroke='%23c4b0ff' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
+}
+.capl .project-body .case p.cs-change-after { margin-top: auto; padding: 12px; border-radius: 12px; background: #4a1fa8; font-size: 15px; font-weight: 700; color: #fff; }
+.capl .project-body .case .cs-summary > .cs-change + .cs-goals { margin-top: 16px; }
+.capl .project-body .case .cs-summary > .cs-goals { max-width: none; }
