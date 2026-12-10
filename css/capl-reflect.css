@@ -1343,3 +1343,14 @@
     background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 84'%3E%3Cpath d='M8 1v80M2.5 77 8 82.5 13.5 77' fill='none' stroke='%23c4b0ff' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
   }
 }
+
+/* 01 섹션: Decision과 같은 카드로 묶기 */
+.capl .project-body .case > p + .cs-ctx { margin-top: 32px; }
+.capl .project-body .case .cs-ctx > .cs-decision-title + * { margin-top: 28px; }
+.capl .project-body .case .cs-ctx > * + * { margin-top: 24px; }
+.capl .project-body .case .cs-ctx > .cs-decision-num + .cs-decision-title { margin-top: 0; }
+.capl .project-body .case .cs-ctx .cs-stage { margin-top: 28px; padding: 0; }
+.capl .project-body .case .cs-ctx p.cs-group { margin-top: 20px; max-width: none; }
+.capl .project-body .case .cs-ctx .cs-stage { margin-top: 29px; }
+.capl .project-body .case .cs-ctx p.cs-group,
+.capl .project-body .case .cs-ctx > .cs-statement { margin-top: 33px; }
