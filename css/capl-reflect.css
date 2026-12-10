@@ -1510,3 +1510,10 @@
   font-size: 13px; font-weight: 700; letter-spacing: .02em; color: #9a6bff; text-align: center;
 }
 .capl .project-body .case .cs-ctx p.cs-goals-label + .cs-goals { margin-top: 16px; }
+
+/* 한눈에 보는 개선 방향 (03 끝, 04 화면 앞) */
+.capl .project-body .case .cs-summary { margin-top: 120px; }
+.capl .project-body .case .cs-summary > .cs-sub { margin-top: 0; }
+.capl .project-body .case .cs-summary > .cs-goals { margin-top: 32px; }
+.capl .project-body .case .cs-goal p.cs-goal-desc { margin-top: 10px; font-size: 14px; line-height: 1.5; color: #e6dcff; max-width: none; }
+.capl .project-body .case .cs-goal p.cs-goal-metric { margin-top: 12px; font-size: 13px; color: #918ea0; }
