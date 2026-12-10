@@ -1546,3 +1546,6 @@
 .capl .project-body .case p.cs-change-after { margin-top: auto; padding: 12px; border-radius: 12px; background: #4a1fa8; font-size: 15px; font-weight: 700; color: #fff; }
 .capl .project-body .case .cs-summary > .cs-change + .cs-goals { margin-top: 16px; }
 .capl .project-body .case .cs-summary > .cs-goals { max-width: none; }
+
+/* 저니맵: 반복 라벨이 아래로 삐져나와 생기던 스크롤 제거 */
+.capl .cs-jmap-wrap { overflow: visible; padding-bottom: 20px; }
