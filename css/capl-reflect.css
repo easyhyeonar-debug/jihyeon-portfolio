@@ -1221,3 +1221,35 @@
 .capl .project-body .case .cs-dstep-body > p:not([class]) {
   font-size: 16px;
 }
+
+/* 기존 캐스팅 과정: 글로우와 어울리는 보라 톤 유리 카드 */
+.capl .project-body .case .cs-stage .cs-jm-phase,
+.capl .project-body .case .cs-stage .cs-jm-label--phase,
+.capl .project-body .case .cs-stage .cs-jm-act,
+.capl .project-body .case .cs-stage .cs-jm-label--act,
+.capl .project-body .case .cs-stage .cs-jm-opp,
+.capl .project-body .case .cs-stage .cs-jm-label--opp {
+  -webkit-backdrop-filter: blur(14px);
+  backdrop-filter: blur(14px);
+}
+.capl .project-body .case .cs-stage .cs-jm-phase,
+.capl .project-body .case .cs-stage .cs-jm-label--phase {
+  background-color: rgba(52, 32, 110, .55);
+  box-shadow: inset 0 0 0 1px rgba(200, 175, 255, .22);
+}
+.capl .project-body .case .cs-stage .cs-jm-act,
+.capl .project-body .case .cs-stage .cs-jm-label--act {
+  background-color: rgba(30, 18, 70, .55);
+  box-shadow: inset 0 0 0 1px rgba(200, 175, 255, .14);
+}
+.capl .project-body .case .cs-stage .cs-jm-opp,
+.capl .project-body .case .cs-stage .cs-jm-label--opp {
+  background-color: rgba(92, 52, 190, .5);
+  box-shadow: inset 0 0 0 1px rgba(210, 185, 255, .3);
+}
+.capl .project-body .case .cs-stage .cs-jm-opp.is-empty {
+  background-color: rgba(30, 18, 70, .45);
+  box-shadow: inset 0 0 0 1px rgba(200, 175, 255, .12);
+}
+.capl .project-body .case .cs-stage .cs-jm-act,
+.capl .project-body .case .cs-stage .cs-jm-label--act { background-color: rgba(34, 18, 82, .72); }
