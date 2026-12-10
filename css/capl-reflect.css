@@ -1253,3 +1253,16 @@
 }
 .capl .project-body .case .cs-stage .cs-jm-act,
 .capl .project-body .case .cs-stage .cs-jm-label--act { background-color: rgba(34, 18, 82, .72); }
+/* 단계·행동 줄: 채도 낮추고 투명하게 (기회 줄만 강조) */
+.capl .project-body .case .cs-stage .cs-jm-phase,
+.capl .project-body .case .cs-stage .cs-jm-label--phase {
+  background-color: rgba(38, 28, 74, .42);
+  box-shadow: inset 0 0 0 1px rgba(220, 205, 255, .16);
+}
+.capl .project-body .case .cs-stage .cs-jm-act,
+.capl .project-body .case .cs-stage .cs-jm-label--act {
+  background-color: rgba(22, 16, 46, .48);
+  box-shadow: inset 0 0 0 1px rgba(220, 205, 255, .1);
+}
+.capl .project-body .case .cs-stage .cs-jm-act,
+.capl .project-body .case .cs-stage .cs-jm-label--act { color: rgba(240, 234, 255, .86); }
