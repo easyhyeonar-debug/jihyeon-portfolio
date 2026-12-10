@@ -1517,3 +1517,8 @@
 .capl .project-body .case .cs-summary > .cs-goals { margin-top: 32px; }
 .capl .project-body .case .cs-goal p.cs-goal-desc { margin-top: 10px; font-size: 14px; line-height: 1.5; color: #e6dcff; max-width: none; }
 .capl .project-body .case .cs-goal p.cs-goal-metric { margin-top: 12px; font-size: 13px; color: #918ea0; }
+/* 개선 방향 카드: 해당 Decision 표시 */
+.capl .project-body .case .cs-goal p.cs-goal-via {
+  margin-top: 16px; padding: 6px 12px; border-radius: 999px; width: fit-content; max-width: none; margin-left: auto; margin-right: auto;
+  background: #4a1fa8; font-size: 12px; line-height: 1.4; font-weight: 700; color: #fff;
+}
