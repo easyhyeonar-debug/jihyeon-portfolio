@@ -1004,3 +1004,8 @@
   padding: 0; border-radius: 0; background: none;
   font-size: 16px; line-height: 1.5; color: #fff;
 }
+
+/* 인사이트 말풍선: 상자 없이 글자만 */
+.capl .project-body .case p.cs-ins-bubble { background: none; box-shadow: none; padding: 0; border-radius: 0; }
+.capl .project-body .case p.cs-ins-bubble::before,
+.capl .project-body .case p.cs-ins-bubble::after { content: none; }
