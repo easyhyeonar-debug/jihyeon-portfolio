@@ -978,3 +978,7 @@
 
 /* 저니맵: 반복 라벨이 아래로 삐져나와 생기던 스크롤 제거 */
 .capl .cs-jmap-wrap { overflow: visible; padding-bottom: 20px; }
+
+/* 결론 요약 라벨: Context·Decision과 같은 프리즘 칩, 가운데 */
+.capl .project-body .case .cs-summary-label { margin: 0 auto 24px; }
+.capl .project-body .case .cs-summary .cs-summary-label + .cs-change { margin-top: 0; }
