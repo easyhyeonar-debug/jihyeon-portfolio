@@ -999,37 +999,8 @@
 }
 .capl .project-body .case .cs-tradeoff b::before { border-radius: 6px; }
 
-/* ---------- 상자 줄이기: 부가 정보는 상자 없이 타이포(색·크기)로만 구분 ---------- */
-/* 카드 안 보조 카드 → 평면 텍스트 블록 */
-.capl .project-body .case ul.cs-stats > li.cs-stat,
-.capl .project-body .case ul.cs-dres > li,
-.capl .project-body .case div.cs-pair > div,
-.capl .project-body .case ol.cs-change > li,
-.capl .project-body .case figure.cs-flowmap {
-  background: none; box-shadow: none; border-radius: 0; padding: 0;
+/* Before → After 결과: 보라 상자 대신 밝은 굵은 글자로 강조 */
+.capl .project-body .case p.cs-change-after {
+  padding: 0; border-radius: 0; background: none;
+  font-size: 16px; line-height: 1.5; color: #fff;
 }
-/* 카드 안 태그 → 색 글자 라벨 */
-.capl .project-body .case p.cs-ins-tag,
-.capl .project-body .case span.cs-goal-tag,
-.capl .project-body .case p.cs-dlabel,
-.capl .project-body .case p.cs-shift-label,
-.capl .project-body .case p.cs-change-step,
-.capl .project-body .case .cs-tradeoff b {
-  min-height: 0; padding: 0; border-radius: 0;
-  background: none; box-shadow: none; -webkit-backdrop-filter: none; backdrop-filter: none;
-  color: #9a6bff; -webkit-text-fill-color: currentColor;
-  font-size: 13px; font-weight: 700; line-height: 20px; letter-spacing: .02em;
-}
-.capl .project-body .case .cs-tradeoff b::before { content: none; }
-.capl .project-body .case span.cs-vs-badge {
-  min-height: 0; padding: 0; border-radius: 0; background: none; box-shadow: none;
-  font-size: 13px; font-weight: 700; line-height: 20px;
-}
-/* 인사이트 말풍선 → 인용 텍스트 */
-.capl .project-body .case p.cs-ins-bubble {
-  background: none; padding: 0; border-radius: 0; color: var(--muted);
-}
-.capl .project-body .case p.cs-ins-bubble::before,
-.capl .project-body .case p.cs-ins-bubble::after { content: none; }
-.capl .project-body .case .is-after p.cs-shift-label { color: rgba(255, 255, 255, .72); }
-.capl .project-body .case .cs-summary ul.cs-goals { margin-top: 56px; }
