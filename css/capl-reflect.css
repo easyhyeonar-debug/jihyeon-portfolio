@@ -1009,3 +1009,21 @@
 .capl .project-body .case p.cs-ins-bubble { background: none; box-shadow: none; padding: 0; border-radius: 0; }
 .capl .project-body .case p.cs-ins-bubble::before,
 .capl .project-body .case p.cs-ins-bubble::after { content: none; }
+
+/* ---------- 타이포 그룹핑 정리 (가까운 것끼리 묶고, 덩어리 사이는 넓게) ---------- */
+/* 섹션 머리말 → 본문: 32px 통일 */
+.capl .project-body .case p.cs-method { margin-bottom: 32px; }
+/* 통계: 숫자 → 라벨 → 근거가 한 덩어리로 */
+.capl .project-body .case p.cs-stat-label { margin-top: 8px; }
+.capl .project-body .case p.cs-stat-check { margin-top: 4px; }
+/* 근거 묶음: 안내문은 통계에 붙이고, 인용은 한 칸 띄워 */
+.capl .project-body .case .cs-ctx ul.cs-stats { margin-top: 16px; }
+.capl .project-body .case .cs-ctx blockquote.cs-quote--lead { margin-top: 48px; }
+/* 인사이트: 칩 → 제목 → 근거 */
+.capl .project-body .case p.cs-ins-title { margin-top: 12px; }
+.capl .project-body .case p.cs-ins-bubble { margin-top: 12px; }
+/* 목표 카드: 지표는 설명과 구분 */
+.capl .project-body .case p.cs-goal-metric { margin-top: 16px; }
+/* 요약: Before → After 와 Goals 를 별도 덩어리로 */
+.capl .project-body .case .cs-summary > p.cs-goals-label { margin-top: 72px; }
+.capl .project-body .case .cs-summary > .cs-goals-label + ul.cs-goals { margin-top: 0; }
