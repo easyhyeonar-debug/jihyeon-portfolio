@@ -982,3 +982,19 @@
 /* 결론 요약 라벨: Context·Decision과 같은 프리즘 칩, 가운데 */
 .capl .project-body .case .cs-summary-label { margin: 0 auto 24px; }
 .capl .project-body .case .cs-summary .cs-summary-label + .cs-change { margin-top: 0; }
+
+/* ---------- 칩 위계: 제목 칩(크고 둥근 알약) vs 카드 안 칩(작고 각진 태그) ---------- */
+.capl .project-body .case p.cs-decision-num {
+  min-height: 36px; padding: 8px 18px; font-size: 14px; line-height: 20px; border-radius: 999px;
+}
+.capl .project-body .case .cs-decision > p.cs-decision-num { width: auto; min-width: 124px; justify-content: center; }
+.capl .project-body .case p.cs-ins-tag,
+.capl .project-body .case span.cs-goal-tag,
+.capl .project-body .case p.cs-dlabel,
+.capl .project-body .case p.cs-shift-label,
+.capl .project-body .case p.cs-change-step,
+.capl .project-body .case span.cs-vs-badge,
+.capl .project-body .case .cs-tradeoff b {
+  min-height: 0; padding: 3px 8px; font-size: 12px; line-height: 18px; border-radius: 6px;
+}
+.capl .project-body .case .cs-tradeoff b::before { border-radius: 6px; }
