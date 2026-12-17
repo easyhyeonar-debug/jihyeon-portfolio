@@ -5,7 +5,7 @@
   <meta name="color-scheme" content="dark">
   <meta name="theme-color" content="#030014">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-  <title>캐플 V2 · 핵심 요약 — 이지현 포트폴리오</title>
+  <title>캐플 V2 · 설계 과정 — 이지현 포트폴리오</title>
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&display=swap">
   <link rel="stylesheet" href="../css/style.css?v=20261203r">
@@ -31,12 +31,23 @@
 <div id="insights" class="voices"><div><b>제작사 · 비교의 어려움</b><blockquote>“캐스팅했지만 촬영 스케줄과 맞지 않아, 그 역할을 다시 찾느라 고생했습니다.”</blockquote></div>
 <div><b>배우 · 정보의 부족</b><blockquote>“소속사가 가져온 일 외에는 정보를 확인할 수 없고, 대부분 구두나 카톡으로 전달받습니다.”</blockquote></div></div>
 <p class="source">제작실장 경험과 캐스팅 담당자 1명 · 배우 1명 인터뷰를 바탕으로 정리했습니다. 2주는 직접 겪은 사례입니다.</p></section>
-<section id="decisions"><small>02 &nbsp; / &nbsp; 핵심 결정</small><h2>먼저 만들 기능을 고른 기준</h2>
-<div class="choice"><strong>개발 범위</strong><span>개발자 1명, 초기 제작사 1곳</span><b>배우용 앱 + 제작사 관리 페이지</b></div><div class="choice"><strong>프로필</strong><span>배역당 50~60명, 제각각인 양식</span><b>사진 · 출연작 · 특기 순으로 통일</b></div><div class="choice"><strong>재방문 가설</strong><span>공고가 뜸한 기간에도 쓸 이유가 필요</span><b>활동을 공유하는 피드와 프로필 연결</b></div>
+<section id="decisions"><small>02 &nbsp; / &nbsp; 핵심 결정</small><h2>캐플을 설계하며 내린 세 가지 결정</h2>
+<div class="decision">
+  <div><small>01 &nbsp; 출시 범위</small><p>제작사용 앱도 함께 만들까?</p></div>
+  <div><h3>배우용 앱과 제작사 관리 페이지로 시작</h3><p>첫 고객은 제가 일하던 제작사 한 곳이었고, 개발자는 한 명이었습니다. 제작사용 앱까지 만들면 다른 회사도 바로 쓸 수 있지만, 4주 안에 두 앱을 완성하기는 어려웠습니다.</p><p class="balance">먼저 배우의 지원부터 제작사의 검토까지 연결하고, 외부 제작사 가입 기능은 다음 단계로 미뤘습니다.</p></div>
+</div>
+<div class="decision">
+  <div><small>02 &nbsp; 프로필 설계</small><p>배우가 원하는 양식으로 제출하면 어떨까?</p></div>
+  <div><h3>사진과 출연작을 같은 순서로 배치</h3><p>자유 양식은 배우의 개성을 보여주기 좋지만, 담당자는 배역 하나에 50~60명의 자료를 넘기며 같은 항목을 찾아야 했습니다. 인터뷰에서 가장 먼저 본다는 사진과 출연작을 앞에 뒀습니다.</p><p class="balance">양식을 통일하면 입력 부담이 커집니다. 필수 정보부터 받고 특기와 자기소개는 나중에도 채울 수 있게 했습니다.</p></div>
+</div>
+<div class="decision">
+  <div><small>03 &nbsp; 재방문 가설</small><p>공고가 없는 날에도 앱을 열 이유가 있을까?</p></div>
+  <div><h3>배우의 최근 활동을 프로필과 연결</h3><p>공고만 운영하면 목적이 명확하지만 새 공고가 없을 때는 볼거리도 줄어듭니다. 제작진이 배우의 평소 활동에서 질문거리를 찾는다는 인터뷰에 주목했습니다.</p><p class="balance">피드 운영 부담을 감수하되, 게시물에서 바로 배우의 경력을 살펴볼 수 있게 했습니다. 재방문에 미친 영향은 아직 검증이 필요합니다.</p></div>
+</div>
 </section>
 <section id="design"><small>03 &nbsp; / &nbsp; V2 개선안</small><h2 id="v2-flow">배우가 결정하는 세 가지 순간</h2>
 <p>첫 출시 이후 다시 설계한 화면입니다. 각 단계에서 판단에 필요한 정보를 먼저 보여줬습니다.</p>
-<article id="casting"><small>01 &nbsp; 배역 지원</small><h3>내가 지원할 수 있는 배역일까?</h3><p>장르 중심이던 필터에 연령과 촬영 지역을 더했습니다. 공고 상세에서는 포스터 높이를 줄여 모집 배역을 위로 올렸습니다.</p><div class="phones"><figure><img loading="lazy" src="../images/project-01/screens/v2/casting-event.webp" alt="조건으로 찾기"><figcaption>조건으로 찾기</figcaption></figure><figure><img loading="lazy" src="../images/project-01/screens/v2/casting-detail.webp" alt="배역 비교"><figcaption>배역 비교</figcaption></figure><figure><img loading="lazy" src="../images/project-01/screens/v2/apply.webp" alt="프로필로 지원"><figcaption>프로필로 지원</figcaption></figure></div><details><summary>배역 지원 설계 의도 보기</summary>
+<article id="casting"><small>01 &nbsp; 배역 지원</small><h3>내가 지원할 수 있는 배역일까?</h3><p>작품이 마음에 들어도 연령이나 촬영 지역이 맞지 않으면 지원하기 어렵습니다. <b>지원 가능 여부를 먼저 판단</b>하도록 목록에 조건 필터를 더하고, 상세에서는 포스터를 줄여 첫 화면에 모집 배역을 보여줬습니다.</p><div class="phones"><figure><img loading="lazy" src="../images/project-01/screens/v2/casting-event.webp" alt="조건으로 찾기"><figcaption>조건으로 찾기</figcaption></figure><figure><img loading="lazy" src="../images/project-01/screens/v2/casting-detail.webp" alt="배역 비교"><figcaption>배역 비교</figcaption></figure><figure><img loading="lazy" src="../images/project-01/screens/v2/apply.webp" alt="프로필로 지원"><figcaption>프로필로 지원</figcaption></figure></div><details><summary>배역 지원 설계 의도 보기</summary>
 <section class="sd" aria-label="캐스팅 화면 상세"><p class="sd-title"><span>캐스팅</span></p>
 <div class="sd-stage"><div class="sd-phone"><img src="../images/project-01/screens/v2/casting-event.webp" alt="캐스팅" width="375" height="812" loading="lazy"><span class="sd-pin sd-pin--r" style="--y:9%" aria-hidden="true">1</span><span class="sd-pin sd-pin--l" style="--y:24%" aria-hidden="true">2</span><span class="sd-pin sd-pin--r" style="--y:55%" aria-hidden="true">3</span></div>
 <ol class="sd-notes"><li class="sd-note sd-note--r" style="--y:9%"><p class="sd-head"><span class="sd-num">1</span><b>탭</b></p><p class="sd-desc">지원할 작품을 찾을 때는 캐스팅, 감독과 만날 자리를 찾을 때는 이벤트를 선택합니다.</p></li>
@@ -55,7 +66,7 @@
 <li class="sd-note sd-note--l" style="--y:50%"><p class="sd-head"><span class="sd-num">2</span><b>프로필</b></p><p class="sd-desc">등록한 프로필을 불러와 같은 정보를 매번 입력하는 과정을 덜었습니다.</p></li>
 <li class="sd-note sd-note--r" style="--y:69%"><p class="sd-head"><span class="sd-num">3</span><b>지원</b></p><p class="sd-desc">메시지 최소 글자 수를 입력란 가까이에 표시했습니다.</p></li>
 </ol></div></section></details>
-</article><article id="v2-events"><small>02 &nbsp; 행사 참여</small><h3>누구를 만나고 무엇을 배울까?</h3><p>감독과의 대화와 세미나를 이벤트 탭에 모았습니다. 카드에 주제와 연사를 크게 표시하고, 신청 전에는 일정과 장소를 확인하게 했습니다.</p><div class="phones"><figure><img loading="lazy" src="../images/project-01/screens/v2/events.webp" alt="행사 탐색"><figcaption>행사 탐색</figcaption></figure><figure><img loading="lazy" src="../images/project-01/screens/v2/event-detail.webp" alt="일정 확인"><figcaption>일정 확인</figcaption></figure><figure><img loading="lazy" src="../images/project-01/screens/v2/event-apply.webp" alt="참여 신청"><figcaption>참여 신청</figcaption></figure></div><details><summary>행사 참여 설계 의도 보기</summary>
+</article><article id="v2-events"><small>02 &nbsp; 행사 참여</small><h3>누구를 만나고 무엇을 배울까?</h3><p>오디션은 배역 조건이 중요하지만, 세미나는 <b>누구에게 무엇을 배울 수 있는지</b>가 선택의 기준입니다. 별도 탭을 두고 카드에는 주제와 연사를, 신청 직전에는 일정과 장소를 강조했습니다.</p><div class="phones"><figure><img loading="lazy" src="../images/project-01/screens/v2/events.webp" alt="행사 탐색"><figcaption>행사 탐색</figcaption></figure><figure><img loading="lazy" src="../images/project-01/screens/v2/event-detail.webp" alt="일정 확인"><figcaption>일정 확인</figcaption></figure><figure><img loading="lazy" src="../images/project-01/screens/v2/event-apply.webp" alt="참여 신청"><figcaption>참여 신청</figcaption></figure></div><details><summary>행사 참여 설계 의도 보기</summary>
 <section class="sd" aria-label="이벤트 화면 상세"><p class="sd-title"><span>이벤트</span></p>
 <div class="sd-stage"><div class="sd-phone"><img src="../images/project-01/screens/v2/events.webp" alt="이벤트" width="375" height="900" loading="lazy"><span class="sd-pin sd-pin--r" style="--y:9%" aria-hidden="true">1</span><span class="sd-pin sd-pin--l" style="--y:31%" aria-hidden="true">2</span><span class="sd-pin sd-pin--r" style="--y:68%" aria-hidden="true">3</span></div>
 <ol class="sd-notes"><li class="sd-note sd-note--r" style="--y:9%"><p class="sd-head"><span class="sd-num">1</span><b>탐색</b></p><p class="sd-desc">전환 캐스팅 옆에 이벤트 탭을 두어 공고를 보다가도 행사 일정을 찾을 수 있게 했습니다.</p></li>
@@ -74,7 +85,7 @@
 <li class="sd-note sd-note--l" style="--y:61%"><p class="sd-head"><span class="sd-num">2</span><b>신청자</b></p><p class="sd-desc">지원 메시지를 쓰는 단계 없이 본인 정보를 확인합니다.</p></li>
 <li class="sd-note sd-note--r" style="--y:76%"><p class="sd-head"><span class="sd-num">3</span><b>선정</b></p><p class="sd-desc">안내 신청과 참석 확정의 차이를 제출 전에 알립니다.</p></li>
 </ol></div></section></details>
-</article><article id="artists"><small>03 &nbsp; 배우 탐색</small><h3>어떤 배우가 배역에 어울릴까?</h3><p>사진으로 첫인상을 보고, 목록으로 바꿔 특기를 비교합니다. 후보를 좁힌 뒤 프로필에서 출연작과 경력을 살펴봅니다.</p><div class="phones"><figure><img loading="lazy" src="../images/project-01/screens/v2/artist-grid.webp" alt="사진으로 탐색"><figcaption>사진으로 탐색</figcaption></figure><figure><img loading="lazy" src="../images/project-01/screens/v2/artist-list.webp" alt="특기 비교"><figcaption>특기 비교</figcaption></figure><figure><img loading="lazy" src="../images/project-01/screens/v2/artist-detail.webp" alt="경력 확인"><figcaption>경력 확인</figcaption></figure></div><details><summary>배우 탐색 설계 의도 보기</summary>
+</article><article id="artists"><small>03 &nbsp; 배우 탐색</small><h3>어떤 배우가 배역에 어울릴까?</h3><p>사진을 크게 보여주면 배역에 어울리는 인상을 찾기 좋지만 여러 배우의 특기를 비교하기는 어렵습니다. <b>첫인상은 사진으로, 특기는 목록으로</b> 살펴볼 수 있게 두 가지 보기를 제공했습니다.</p><div class="phones"><figure><img loading="lazy" src="../images/project-01/screens/v2/artist-grid.webp" alt="사진으로 탐색"><figcaption>사진으로 탐색</figcaption></figure><figure><img loading="lazy" src="../images/project-01/screens/v2/artist-list.webp" alt="특기 비교"><figcaption>특기 비교</figcaption></figure><figure><img loading="lazy" src="../images/project-01/screens/v2/artist-detail.webp" alt="경력 확인"><figcaption>경력 확인</figcaption></figure></div><details><summary>배우 탐색 설계 의도 보기</summary>
 <section class="sd" aria-label="사진 보기 화면 상세"><p class="sd-title"><span>사진 보기</span></p>
 <div class="sd-stage"><div class="sd-phone"><img src="../images/project-01/screens/v2/artist-grid.webp" alt="사진 보기" width="375" height="812" loading="lazy"><span class="sd-pin sd-pin--r" style="--y:15%" aria-hidden="true">1</span><span class="sd-pin sd-pin--l" style="--y:47%" aria-hidden="true">2</span></div>
 <ol class="sd-notes"><li class="sd-note sd-note--r" style="--y:15%"><p class="sd-head"><span class="sd-num">1</span><b>검색</b></p><p class="sd-desc">이름을 모를 때는 특기로 검색할 수 있습니다.</p></li>
