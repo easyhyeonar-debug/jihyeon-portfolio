@@ -1,0 +1,57 @@
+.flow{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));padding:0;list-style:none;margin:36px 0;gap:3%}
+.flow li{position:relative;display:flex;flex-direction:column;align-items:center;gap:7px;text-align:center}
+.flow li:before{content:"";width:10px;height:10px;border:2px solid var(--purple);border-radius:50%;background:#f8f8f5;margin-bottom:10px}
+.flow li:last-child:before{background:var(--purple)}
+.flow li:not(:last-child):after{content:"";position:absolute;top:3px;height:8px;background:var(--purple);left:calc(50% + 14px);width:calc(110% - 28px);clip-path:polygon(0 44%,calc(100% - 7px) 44%,calc(100% - 7px) 0,100% 50%,calc(100% - 7px) 100%,calc(100% - 7px) 56%,0 56%)}
+.flow strong{font-size:clamp(18px,1.55vw,22px)}
+.flow span,.defer{font-size:15px;color:#565453}
+.intro{border-top:1px solid var(--line);margin:0;padding:32px 0}
+.repeat{background:#efede7;padding:30px 0 24px;margin:32px 0}
+.repeat .flow{margin:0 0 12px}
+.return{position:relative;border:1px solid #837d77;border-top:none;width:69%;height:24px;margin:0 auto 12px;text-align:center}
+.return:before{content:"";position:absolute;left:-5px;top:0;border:solid #837d77;border-width:1px 1px 0 0;width:8px;height:8px;transform:rotate(-45deg)}
+.return span{position:relative;top:14px;padding:0 12px;background:#efede7;font-weight:650;color:#514d47;font-size:14px}
+.finding{font-weight:650;margin-top:16px}
+.matrix{width:100%;border-collapse:collapse;margin-top:28px;line-height:1.55;text-align:left}
+.matrix th,.matrix td{padding:17px 16px;border-bottom:1px solid var(--line)}
+.matrix thead th{border-top:1px solid;font-size:14px;color:#65615b}
+.matrix tbody th{color:var(--purple);width:18%}
+#scope tbody tr:first-child th{color:#666}
+#scope tbody tr:last-child{background:#efe9fa;font-weight:600}
+.launch,.closing{margin-top:48px}
+.defer{text-align:center;max-width:none}
+.branches{display:grid;grid-template-columns:18% 1fr;align-items:center;margin:44px 0}
+.root{background:#201e24;color:white;text-align:center;padding:16px 0;font-weight:650}
+.branches ul{list-style:none;padding-left:12%;position:relative}
+.branches ul:before{content:"";position:absolute;top:50%;left:0;width:6%;height:1px;background:#986bc7}
+.branches li{position:relative;display:grid;grid-template-columns:27% 36% 37%;align-items:center;padding:22px 0;border-bottom:1px solid var(--line)}
+.branches li:first-child{border-top:1px solid var(--line)}
+.branches li:before{content:"";position:absolute;left:-6.82%;width:5%;height:100%;border-left:1px solid #986bc7;background:linear-gradient(#986bc7,#986bc7) left center/100% 1px no-repeat}
+.branches li:first-child:before{top:50%;height:51%;background-position:left top}
+.branches li:last-child:before{bottom:50%;height:51%;background-position:left bottom}
+.branches b:before{content:"→";margin-right:14px}
+.journey figcaption small{display:block;margin-bottom:6px}
+.journey:not(.pair) figure{position:relative}
+.journey:not(.pair) figure:not(:last-child):after{content:"→";position:absolute;right:-12%;top:41%;color:#7750a6;font-size:22px}
+#artists .journey figure:first-child:after{content:"↔"}
+.palette span{font:600 13px/1.7 Pre,sans-serif;padding-top:42px}
+@media(max-width:720px){
+.flow{gap:0}.flow li{padding:0 3px}.flow strong{font-size:15px}.flow span{font-size:13px;line-height:1.45}
+.flow li:not(:last-child):after{width:calc(100% - 28px)}
+.return{width:67%}.return span{font-size:12px;padding:0 4px}
+.branches{display:block}.root{width:42%;margin-bottom:10px}
+.branches ul{padding-left:0}.branches :is(ul,li):before{display:none}
+.branches li{font-size:14px;grid-template-columns:26% 32% 42%;line-height:1.5}
+.branches b:before{margin-right:4px}
+.matrix,.matrix tbody,.matrix tr,.matrix td,.matrix tbody th{display:block;width:100%}
+.matrix thead{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}
+.matrix tr{border-top:1px solid var(--line);padding:14px 10px}
+.matrix td,.matrix tbody th{border:0;padding:5px 0;font-size:15px}
+.matrix td{display:grid;grid-template-columns:30% 1fr}
+.matrix td:before{content:attr(data-key);color:#635d65;font-size:13px;padding-top:2px}
+.journey:not(.pair) figure:not(:last-child):after{top:auto;right:48%;bottom:-37px;content:"↓"}
+#artists .journey figure:first-child:after{content:"↕"}
+.journey figure+figure{margin-top:52px}
+.palette span{font-size:12px;padding-inline:4px}
+}
+@media(max-width:380px){.return span{font-size:11px}.flow strong{font-size:14px}}

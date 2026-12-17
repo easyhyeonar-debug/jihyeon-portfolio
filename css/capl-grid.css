@@ -1,0 +1,113 @@
+@font-face{font-family:Pre;src:url(PretendardVariable.woff2);font-weight:100 900;font-display:swap}
+*{margin:0;box-sizing:border-box}
+:root{--ink:#171715;--line:#d3d2cc;--purple:#7027d7;color:var(--ink);background:#f8f8f5;font:16px Pre,sans-serif;letter-spacing:-.025em;word-break:keep-all}
+main,footer{width:min(90%,1120px);margin:auto}
+nav,footer{display:flex;justify-content:space-between;padding:22px 0;font-weight:670;font-size:14px;border-bottom:1px solid}
+a{color:inherit;text-decoration:none}
+a:hover,i,em,b,small{color:var(--purple);font-style:normal}
+nav span,small,dt,.samples>div{font-size:14px;font-weight:600}
+nav span,dt{color:#696961}
+header{display:grid;grid-template-columns:44% 56%;align-items:center;padding:42px 0}
+h1{font-size:clamp(98px,12vw,164px);font-weight:840;letter-spacing:-.08em;line-height:.85;margin:18px 0 32px -.04em}
+h2,h3{letter-spacing:-.045em;text-wrap:balance;line-height:1.25}
+h2{font-size:clamp(32px,3.3vw,44px);margin-bottom:18px}
+header h2{font-size:clamp(24px,2.45vw,33px);margin-bottom:10px}
+p,blockquote{color:#555550;font-size:17px;line-height:1.68;max-width:39em}
+dl{border-top:1px solid var(--line);display:grid;grid-template-columns:76px auto;gap:10px;align-items:center;margin-top:26px;padding-top:22px;width:86%;font-size:15px;font-weight:570}
+.film{height:100%;min-height:420px;isolation:isolate;position:relative;background:black}
+.film:before{content:"";position:absolute;inset:0;background:url(../images/project-01/problem-01.jpg) 40% center / cover;filter:grayscale(1) brightness(.82);z-index:-1}
+.phone{position:absolute;right:11%;top:9%;height:82%;border-radius:12% / 5.6%;border:4px solid #151515;box-shadow:0 0 0 1px #ccc,0 18px 45px #0006}
+.briefing,.choice,.samples{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;border-top:1px solid var(--line);padding:26px 0}
+.briefing strong{display:block;margin-top:8px;font-size:clamp(16px,1.6vw,21px)}
+section{display:grid;grid-template-columns:20% minmax(0,1fr);padding:76px 0;border-top:1px solid}
+section>small{position:sticky;top:30px;align-self:start;padding-top:10px;font-size:15px}
+.voices,.type,.pair{display:grid;grid-template-columns:1fr 1fr;gap:32px;margin-top:36px}
+.voices>div{border-top:1px solid var(--line);padding-top:22px}
+blockquote{margin-top:10px;color:var(--ink)}
+.source{margin-top:22px;font-size:14px;max-width:none}
+.decision,article{border-top:1px solid var(--line);padding-top:32px;margin-top:36px}
+.decision{display:block}
+.decision small{float:left;padding:3px 16px 0 0}.decision h3{clear:both}
+.decision p:first-child{font-size:16px}
+h3{font-weight:670;font-size:clamp(23px,2.1vw,29px);margin:9px 0 14px}
+.balance{margin-top:9px}
+.topic p b{color:#282825}
+.journey{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4%;margin-top:32px}
+.journey figure{display:grid;grid-row:span 2;grid-template-rows:subgrid}
+.journey:not(.pair){row-gap:22px}
+.screen{align-self:center}
+.screen img{display:block;width:92%;height:auto;max-width:258px;border-radius:11% / 5%;margin:auto;box-shadow:0 0 0 1px #17161414,0 12px 24px #1e152210}
+figcaption strong{font-size:18px}
+figcaption p{font-size:15px;margin-top:7px}
+article+article{margin-top:64px}
+.journey.pair{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:24px}
+.pair figcaption{grid-row:1}
+.pair .screen{grid-row:2;align-self:start}
+.pair img{width:72%;max-width:238px}
+.pair img:is([alt="홈"],[alt="마이페이지"]){border-radius:11% / 3%}
+.pair .screen:has(img[alt="시작"]),.pair .screen:has(img[alt="캐플 존"]){position:sticky;top:36px}
+.type{align-items:center}
+.type strong{font-size:clamp(32px,4vw,55px);letter-spacing:-.05em}
+.palette{display:flex}
+.palette span{flex:1;padding:76px 8px 12px;background:#8036e8;color:white;font:12px monospace}
+.palette span+span{background:#efe1ff;color:black}
+.palette span:last-child{background:#141414;color:white}
+.samples,.choice:first-of-type{margin-top:32px}
+.samples>div>*{display:block;margin-top:16px}
+.samples b{font-size:24px;color:black}
+.samples img{width:24px;margin-right:14px}
+.samples span{padding:12px;background:linear-gradient(110deg,#8036e8,#00a6dd);color:white;text-align:center;border-radius:40px}
+.choice{grid-template-columns:20% 36% 1fr;gap:10px}
+.next{margin-top:18px}
+footer{border-top:1px solid;border-bottom:0}
+@media(max-width:920px){
+section{display:block;padding:54px 0}
+section>small{position:static;display:block;margin-bottom:14px}
+header p{font-size:15px}
+}
+@media(max-width:720px){
+main,footer{width:88%}
+nav span{display:none}
+header,.type,.voices,.decision,.journey,.journey figure,.samples,.choice{display:block}
+header{padding:30px 0 24px}
+h1{font-size:28vw;margin:12px 0 22px -.04em}
+dl{width:100%;margin:18px 0 24px;padding-top:16px;gap:7px}
+.film{min-height:0;height:min(74vw,360px)}
+.briefing{grid-template-columns:1fr;gap:12px;padding:19px 0}
+.briefing>div{display:grid;grid-template-columns:30% 1fr;align-items:center}
+.briefing strong{font-size:15px;margin:0}
+p,blockquote{font-size:16px}
+h2{font-size:30px}
+.decision,article{margin-top:26px;padding-top:24px}
+.decision small{float:none}.decision p:first-child{margin-top:10px;font-size:15px}
+.voices>div+div,.samples>div+div,.palette{margin-top:22px}
+.journey figure,.pair figure{display:flex;flex-direction:column;gap:22px}
+.journey figure+figure{margin-top:36px}
+.journey .screen{position:static!important;width:100%}
+.screen img{width:70%}
+.journey figcaption{order:-1}
+article+article{margin-top:44px}
+.choice>*{display:block;margin-top:6px}
+.choice{padding:16px 0}
+}
+
+
+.photo-row{display:grid;grid-template-columns:1fr 1.05fr;gap:5%;align-items:center;clear:both}
+.photo-row h2{font-size:clamp(30px,3vw,41px)}
+.still>div{background:url(../images/project-01/casting-scenes.png) .35% .35% / 201% auto no-repeat;aspect-ratio:1.5}
+.actor>div{background-position:99.65% .35%}
+.review>div{background-position:.35% 99.65%}
+.talk>div{background-position:99.65% 99.65%}
+.still figcaption{text-align:right;font-size:11px;color:#74736c;margin-top:6px}
+.decision .photo-row{grid-template-columns:1.3fr 1fr;margin-top:12px}
+.decision .photo-row h3{margin-top:0}
+@media(max-width:760px){
+.photo-row,.decision .photo-row{display:block}
+.still{margin-top:20px}
+}
+
+.impact{font-size:20px;color:var(--ink);font-weight:640;margin-bottom:8px}
+.decision h3{margin-top:0}
+.decision .photo-row{margin-top:0}
+.balance b{display:inline-block;font-size:15px;margin-right:5px}
+.journey strong{line-height:1.4}
