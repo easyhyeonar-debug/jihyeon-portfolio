@@ -9,13 +9,13 @@
 .brief h2{font-size:clamp(28px,3.3vw,42px);margin:12px 0 18px}
 .brief h3{font-size:clamp(23px,2.4vw,32px);margin:10px 0}
 .brief :is(header,article,section[id])>p,.brief header p,.brief blockquote{font-size:18px;color:#cecbd9;line-height:1.7;max-width:690px}
-.brief dl,.brief .phones,.brief .choice{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.brief dl,.brief .choice{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
 .brief dl{padding:28px 0;border-block:1px solid var(--line)}
 .brief dt,.brief dl span,.brief section p.source{font-size:14px;color:#b6b1c5;font-weight:450}
 .brief dd{font-size:clamp(21px,2vw,28px);font-weight:700}
 .brief nav{display:flex;gap:clamp(12px,4vw,50px);position:sticky;top:0;z-index:9;background:#030014f5;padding:19px 0;justify-content:center;border-bottom:1px solid var(--line);font-size:15px}
 .brief nav a{color:#e2dfec;text-decoration:none}
-.brief nav a:hover,.brief summary:hover{color:var(--accent)}
+.brief nav a:hover{color:var(--accent)}
 .brief [id]{scroll-margin-top:78px}
 .brief>section{padding:72px 0;border-bottom:1px solid var(--line)}
 .brief .voices{display:grid;grid-template-columns:1fr 1fr;gap:32px;margin:32px 0 18px}
@@ -24,14 +24,14 @@
 .brief .choice{grid-template-columns:1fr 2fr 2fr;border-top:1px solid var(--line);padding:22px 0;font-size:18px}
 .brief .choice:first-of-type{margin-top:32px}
 .brief .choice span{color:#c1bdce}
-.brief article,.brief aside{margin-top:64px}
-.brief .phones{margin:26px 0 14px;padding:40px 7% 24px;gap:7%;border-radius:24px;background:radial-gradient(ellipse at top,#39225d,#110e21 80%)}
-.brief .phones img{display:block;width:100%;aspect-ratio:375/812;object-fit:cover;object-position:top;border-radius:11% / 5%;box-shadow:0 12px 32px #0006}
-.brief figcaption{text-align:center;font-size:16px;margin-top:18px;font-weight:600}
-.brief details{border-bottom:1px solid var(--line)}
-.brief summary{display:flex;justify-content:space-between;cursor:pointer;padding:18px 0;font-weight:600}
-.brief summary:after{content:'+';color:var(--accent)}
-.brief details[open]>summary:after{content:'−'}
+.brief article{margin-top:64px}
+
+
+
+
+
+
+
 .brief .next{margin-top:22px}
 @media(max-width:800px){
 .brief header{display:flex;flex-direction:column;align-items:stretch;gap:26px;padding:86px 0 22px}
@@ -44,15 +44,15 @@
 .brief .choice,.brief :is(article,section[id])>p,.brief header p,.brief blockquote{font-size:16px}
 .brief>section{padding:46px 0}
 .brief article{margin-top:42px}
-.brief .phones{overflow-x:auto;grid-template-columns:repeat(3,min(55vw,230px));gap:18px;padding:22px;scroll-snap-type:x proximity;scroll-padding:22px}
-.brief .phones figure{scroll-snap-align:start}
-.brief figcaption{font-size:14px}
+
+
+
 .brief nav{justify-content:space-between}
 }
 .capl .brief .rf-cover{opacity:1;transform:none;transition:none}
 .brief nav a:hover,.brief nav a:focus-visible{color:#d8baff}
 @media(min-width:801px) and (max-width:1100px){.brief header{gap:18px;grid-template-columns:46% 1fr}.brief header p{font-size:16px}}
-@media(max-width:800px){.brief .phones{grid-template-columns:repeat(3,min(62vw,230px))}}
+
 
 .brief .decision{display:grid;grid-template-columns:30% 1fr;gap:6%;border-top:1px solid var(--line);padding:36px 0}
 .brief .decision:first-of-type{margin-top:36px}
@@ -66,3 +66,27 @@
 .brief .decision p,.brief .decision>div:first-child p{font-size:16px}
 .brief .decision>div:first-child p{max-width:none;margin-top:5px;color:#c7bfd8}
 }
+
+.brief .journey{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(20px,4vw,54px);margin:30px 0 0}
+.brief .journey.pair{grid-template-columns:repeat(2,minmax(0,1fr))}
+.brief .screen{padding:26px 8%;background:radial-gradient(ellipse at top,#39225d,#161027 85%);border-radius:20px}
+.brief .screen img{display:block;width:100%;max-width:272px;margin:auto;height:auto;border-radius:11% / 5%;box-shadow:0 12px 30px #0005}
+.brief .journey figcaption{padding:20px 4px 0}
+.brief .journey strong{font-size:20px;color:#fff;letter-spacing:-.03em}
+.brief .journey figcaption p{font-size:16px;color:#c9c5d7;line-height:1.75;margin-top:6px}
+.brief .journey.pair figure{display:flex;flex-direction:column}
+.brief .pair figcaption{order:-1;margin-bottom:20px;border-top:1px solid var(--line)}
+.brief .pair .screen{margin-top:auto;flex:1}
+.brief .pair figure:has(img[alt="홈"]),.brief .pair figure:has(img[alt="마이페이지"]){align-self:start}
+.brief .pair img[alt="홈"],.brief .pair img[alt="마이페이지"]{border-radius:11% / 2.8%}
+.brief .pair .screen:has(img[alt="시작"]),.brief .pair .screen:has(img[alt="캐플 존"]){position:sticky;top:80px;flex:none;margin-top:0}
+@media(max-width:800px){
+.brief .journey,.brief .journey.pair{grid-template-columns:1fr;gap:34px}
+.brief .journey figure{display:flex;flex-direction:column}
+.brief .journey figcaption{order:-1;margin:0 0 18px;padding:16px 0 0;border-top:1px solid var(--line)}
+.brief .journey .screen{position:static!important;padding:22px}
+.brief .journey img{max-width:260px}
+.brief nav{padding-left:24px}
+}
+@media(min-width:801px){.brief .journey:not(.pair) .screen{display:grid;align-items:center;flex:1}.brief .journey:not(.pair){grid-template-rows:auto auto;row-gap:0}.brief .journey:not(.pair) figure{display:grid;grid-row:span 2;grid-template-rows:subgrid}}
+@media(max-width:800px){.brief nav{padding-left:44px;gap:6px;font-size:12px}}

@@ -5,12 +5,12 @@
   <meta name="color-scheme" content="dark">
   <meta name="theme-color" content="#030014">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-  <title>캐플 V2 · 설계 과정 — 이지현 포트폴리오</title>
+  <title>캐플 V2 · 전체 보기 — 이지현 포트폴리오</title>
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&display=swap">
   <link rel="stylesheet" href="../css/style.css?v=20261203r">
   <link rel="stylesheet" href="../css/capl-reflect.css?v=20261214j">
-<link rel="stylesheet" href="../css/capl-brief.css?v=2">
+<link rel="stylesheet" href="../css/capl-brief.css?v=3">
 </head>
 <body class="detail capl">
   <a href="../index.html#work" class="back-float" aria-label="작업 목록으로 돌아가기">
@@ -47,110 +47,42 @@
 </section>
 <section id="design"><small>03 &nbsp; / &nbsp; V2 개선안</small><h2 id="v2-flow">배우가 결정하는 세 가지 순간</h2>
 <p>첫 출시 이후 다시 설계한 화면입니다. 각 단계에서 판단에 필요한 정보를 먼저 보여줬습니다.</p>
-<article id="casting"><small>01 &nbsp; 배역 지원</small><h3>내가 지원할 수 있는 배역일까?</h3><p>작품이 마음에 들어도 연령이나 촬영 지역이 맞지 않으면 지원하기 어렵습니다. <b>지원 가능 여부를 먼저 판단</b>하도록 목록에 조건 필터를 더하고, 상세에서는 포스터를 줄여 첫 화면에 모집 배역을 보여줬습니다.</p><div class="phones"><figure><img loading="lazy" src="../images/project-01/screens/v2/casting-event.webp" alt="조건으로 찾기"><figcaption>조건으로 찾기</figcaption></figure><figure><img loading="lazy" src="../images/project-01/screens/v2/casting-detail.webp" alt="배역 비교"><figcaption>배역 비교</figcaption></figure><figure><img loading="lazy" src="../images/project-01/screens/v2/apply.webp" alt="프로필로 지원"><figcaption>프로필로 지원</figcaption></figure></div><details><summary>배역 지원 설계 의도 보기</summary>
-<section class="sd" aria-label="캐스팅 화면 상세"><p class="sd-title"><span>캐스팅</span></p>
-<div class="sd-stage"><div class="sd-phone"><img src="../images/project-01/screens/v2/casting-event.webp" alt="캐스팅" width="375" height="812" loading="lazy"><span class="sd-pin sd-pin--r" style="--y:9%" aria-hidden="true">1</span><span class="sd-pin sd-pin--l" style="--y:24%" aria-hidden="true">2</span><span class="sd-pin sd-pin--r" style="--y:55%" aria-hidden="true">3</span></div>
-<ol class="sd-notes"><li class="sd-note sd-note--r" style="--y:9%"><p class="sd-head"><span class="sd-num">1</span><b>탭</b></p><p class="sd-desc">지원할 작품을 찾을 때는 캐스팅, 감독과 만날 자리를 찾을 때는 이벤트를 선택합니다.</p></li>
-<li class="sd-note sd-note--l" style="--y:24%"><p class="sd-head"><span class="sd-num">2</span><b>상세</b></p><p class="sd-desc">조건 배역과 연령, 성별, 촬영 지역을 조합하고 마감된 공고를 제외할 수 있습니다.</p></li>
-<li class="sd-note sd-note--r" style="--y:55%"><p class="sd-head"><span class="sd-num">3</span><b>공고</b></p><p class="sd-desc">카드 작품명 옆에서 마감까지 남은 시간과 모집 배역을 함께 확인합니다.</p></li>
-</ol></div></section>
-<section class="sd" aria-label="공고 상세 화면 상세"><p class="sd-title"><span>공고 상세</span></p>
-<div class="sd-stage"><div class="sd-phone"><img src="../images/project-01/screens/v2/casting-full.webp" alt="공고 상세" width="375" height="1703" loading="lazy"><span class="sd-pin sd-pin--r" style="--y:33%" aria-hidden="true">1</span><span class="sd-pin sd-pin--l" style="--y:65%" aria-hidden="true">2</span><span class="sd-pin sd-pin--r" style="--y:94%" aria-hidden="true">3</span></div>
-<ol class="sd-notes"><li class="sd-note sd-note--r" style="--y:33%"><p class="sd-head"><span class="sd-num">1</span><b>작품</b></p><p class="sd-desc">정보 포스터 아래에 모집 조건을 배치해 첫 화면에서도 배역을 살펴볼 수 있습니다.</p></li>
-<li class="sd-note sd-note--l" style="--y:65%"><p class="sd-head"><span class="sd-num">2</span><b>배역</b></p><p class="sd-desc">선택 전체 공고가 열려 있어도 모집이 끝난 배역은 따로 구분했습니다.</p></li>
-<li class="sd-note sd-note--r" style="--y:94%"><p class="sd-head"><span class="sd-num">3</span><b>지원하기</b></p><p class="sd-desc">긴 작품 소개를 읽은 뒤에도 바로 지원할 수 있도록 하단에 버튼을 뒀습니다.</p></li>
-</ol></div></section>
-<section class="sd" aria-label="지원서 화면 상세"><p class="sd-title"><span>지원서</span></p>
-<div class="sd-stage"><div class="sd-phone"><img src="../images/project-01/screens/v2/apply.webp" alt="지원서" width="375" height="812" loading="lazy"><span class="sd-pin sd-pin--r" style="--y:28%" aria-hidden="true">1</span><span class="sd-pin sd-pin--l" style="--y:50%" aria-hidden="true">2</span><span class="sd-pin sd-pin--r" style="--y:69%" aria-hidden="true">3</span></div>
-<ol class="sd-notes"><li class="sd-note sd-note--r" style="--y:28%"><p class="sd-head"><span class="sd-num">1</span><b>지원</b></p><p class="sd-desc">대상 작품명과 배역을 함께 표시해 다른 역할로 잘못 지원하는 일을 줄이고자 했습니다.</p></li>
-<li class="sd-note sd-note--l" style="--y:50%"><p class="sd-head"><span class="sd-num">2</span><b>프로필</b></p><p class="sd-desc">등록한 프로필을 불러와 같은 정보를 매번 입력하는 과정을 덜었습니다.</p></li>
-<li class="sd-note sd-note--r" style="--y:69%"><p class="sd-head"><span class="sd-num">3</span><b>지원</b></p><p class="sd-desc">메시지 최소 글자 수를 입력란 가까이에 표시했습니다.</p></li>
-</ol></div></section></details>
-</article><article id="v2-events"><small>02 &nbsp; 행사 참여</small><h3>누구를 만나고 무엇을 배울까?</h3><p>오디션은 배역 조건이 중요하지만, 세미나는 <b>누구에게 무엇을 배울 수 있는지</b>가 선택의 기준입니다. 별도 탭을 두고 카드에는 주제와 연사를, 신청 직전에는 일정과 장소를 강조했습니다.</p><div class="phones"><figure><img loading="lazy" src="../images/project-01/screens/v2/events.webp" alt="행사 탐색"><figcaption>행사 탐색</figcaption></figure><figure><img loading="lazy" src="../images/project-01/screens/v2/event-detail.webp" alt="일정 확인"><figcaption>일정 확인</figcaption></figure><figure><img loading="lazy" src="../images/project-01/screens/v2/event-apply.webp" alt="참여 신청"><figcaption>참여 신청</figcaption></figure></div><details><summary>행사 참여 설계 의도 보기</summary>
-<section class="sd" aria-label="이벤트 화면 상세"><p class="sd-title"><span>이벤트</span></p>
-<div class="sd-stage"><div class="sd-phone"><img src="../images/project-01/screens/v2/events.webp" alt="이벤트" width="375" height="900" loading="lazy"><span class="sd-pin sd-pin--r" style="--y:9%" aria-hidden="true">1</span><span class="sd-pin sd-pin--l" style="--y:31%" aria-hidden="true">2</span><span class="sd-pin sd-pin--r" style="--y:68%" aria-hidden="true">3</span></div>
-<ol class="sd-notes"><li class="sd-note sd-note--r" style="--y:9%"><p class="sd-head"><span class="sd-num">1</span><b>탐색</b></p><p class="sd-desc">전환 캐스팅 옆에 이벤트 탭을 두어 공고를 보다가도 행사 일정을 찾을 수 있게 했습니다.</p></li>
-<li class="sd-note sd-note--l" style="--y:31%"><p class="sd-head"><span class="sd-num">2</span><b>추천</b></p><p class="sd-desc">행사 사진 위에 주제와 연사, 날짜와 정원을 모았습니다. 배우가 누구에게 무엇을 배울 수 있는지 먼저 읽히도록 했습니다.</p></li>
-<li class="sd-note sd-note--r" style="--y:68%"><p class="sd-head"><span class="sd-num">3</span><b>행사</b></p><p class="sd-desc">목록 일정순으로 정렬해 참석 가능한 날의 행사를 비교합니다.</p></li>
-</ol></div></section>
-<section class="sd" aria-label="행사 상세 화면 상세"><p class="sd-title"><span>행사 상세</span></p>
-<div class="sd-stage"><div class="sd-phone"><img src="../images/project-01/screens/v2/event-detail.webp" alt="행사 상세" width="375" height="812" loading="lazy"><span class="sd-pin sd-pin--r" style="--y:46%" aria-hidden="true">1</span><span class="sd-pin sd-pin--l" style="--y:63%" aria-hidden="true">2</span><span class="sd-pin sd-pin--r" style="--y:91%" aria-hidden="true">3</span></div>
-<ol class="sd-notes"><li class="sd-note sd-note--r" style="--y:46%"><p class="sd-head"><span class="sd-num">1</span><b>대화</b></p><p class="sd-desc">주제 행사 제목과 진행자를 함께 보여줘 관심 있는 감독의 프로그램인지 판단할 수 있습니다.</p></li>
-<li class="sd-note sd-note--l" style="--y:63%"><p class="sd-head"><span class="sd-num">2</span><b>참석</b></p><p class="sd-desc">조건 시간과 장소, 정원을 묶어 신청 전에 이동과 일정이 가능한지 확인합니다.</p></li>
-<li class="sd-note sd-note--r" style="--y:91%"><p class="sd-head"><span class="sd-num">3</span><b>참여</b></p><p class="sd-desc">신청 배역에 지원하는 행동과 구별해 버튼에 ‘참여 신청하기’라고 적었습니다.</p></li>
-</ol></div></section>
-<section class="sd" aria-label="참여 신청 화면 상세"><p class="sd-title"><span>참여 신청</span></p>
-<div class="sd-stage"><div class="sd-phone"><img src="../images/project-01/screens/v2/event-apply.webp" alt="참여 신청" width="375" height="812" loading="lazy"><span class="sd-pin sd-pin--r" style="--y:44%" aria-hidden="true">1</span><span class="sd-pin sd-pin--l" style="--y:61%" aria-hidden="true">2</span><span class="sd-pin sd-pin--r" style="--y:76%" aria-hidden="true">3</span></div>
-<ol class="sd-notes"><li class="sd-note sd-note--r" style="--y:44%"><p class="sd-head"><span class="sd-num">1</span><b>행사</b></p><p class="sd-desc">요약 신청 창에서도 행사명과 일정을 다시 보여줍니다.</p></li>
-<li class="sd-note sd-note--l" style="--y:61%"><p class="sd-head"><span class="sd-num">2</span><b>신청자</b></p><p class="sd-desc">지원 메시지를 쓰는 단계 없이 본인 정보를 확인합니다.</p></li>
-<li class="sd-note sd-note--r" style="--y:76%"><p class="sd-head"><span class="sd-num">3</span><b>선정</b></p><p class="sd-desc">안내 신청과 참석 확정의 차이를 제출 전에 알립니다.</p></li>
-</ol></div></section></details>
-</article><article id="artists"><small>03 &nbsp; 배우 탐색</small><h3>어떤 배우가 배역에 어울릴까?</h3><p>사진을 크게 보여주면 배역에 어울리는 인상을 찾기 좋지만 여러 배우의 특기를 비교하기는 어렵습니다. <b>첫인상은 사진으로, 특기는 목록으로</b> 살펴볼 수 있게 두 가지 보기를 제공했습니다.</p><div class="phones"><figure><img loading="lazy" src="../images/project-01/screens/v2/artist-grid.webp" alt="사진으로 탐색"><figcaption>사진으로 탐색</figcaption></figure><figure><img loading="lazy" src="../images/project-01/screens/v2/artist-list.webp" alt="특기 비교"><figcaption>특기 비교</figcaption></figure><figure><img loading="lazy" src="../images/project-01/screens/v2/artist-detail.webp" alt="경력 확인"><figcaption>경력 확인</figcaption></figure></div><details><summary>배우 탐색 설계 의도 보기</summary>
-<section class="sd" aria-label="사진 보기 화면 상세"><p class="sd-title"><span>사진 보기</span></p>
-<div class="sd-stage"><div class="sd-phone"><img src="../images/project-01/screens/v2/artist-grid.webp" alt="사진 보기" width="375" height="812" loading="lazy"><span class="sd-pin sd-pin--r" style="--y:15%" aria-hidden="true">1</span><span class="sd-pin sd-pin--l" style="--y:47%" aria-hidden="true">2</span></div>
-<ol class="sd-notes"><li class="sd-note sd-note--r" style="--y:15%"><p class="sd-head"><span class="sd-num">1</span><b>검색</b></p><p class="sd-desc">이름을 모를 때는 특기로 검색할 수 있습니다.</p></li>
-<li class="sd-note sd-note--l" style="--y:47%"><p class="sd-head"><span class="sd-num">2</span><b>사진</b></p><p class="sd-desc">비교 두 열에 인물 사진을 크게 배치해 배역 이미지에 어울리는 배우를 찾도록 했습니다.</p></li>
-</ol></div></section>
-<section class="sd" aria-label="목록 보기 화면 상세"><p class="sd-title"><span>목록 보기</span></p>
-<div class="sd-stage"><div class="sd-phone"><img src="../images/project-01/screens/v2/artist-list.webp" alt="목록 보기" width="375" height="812" loading="lazy"><span class="sd-pin sd-pin--r" style="--y:26%" aria-hidden="true">1</span><span class="sd-pin sd-pin--l" style="--y:46%" aria-hidden="true">2</span></div>
-<ol class="sd-notes"><li class="sd-note sd-note--r" style="--y:26%"><p class="sd-head"><span class="sd-num">1</span><b>보기</b></p><p class="sd-desc">전환 같은 배우 목록을 사진 중심과 정보 중심으로 바꿔 봅니다.</p></li>
-<li class="sd-note sd-note--l" style="--y:46%"><p class="sd-head"><span class="sd-num">2</span><b>특기</b></p><p class="sd-desc">배역에 필요한 기술을 찾기 쉽도록 특기에 강조색을 썼습니다.</p></li>
-</ol></div></section>
-<section class="sd" aria-label="배우 상세 화면 상세"><p class="sd-title"><span>배우 상세</span></p>
-<div class="sd-stage"><div class="sd-phone"><img src="../images/project-01/screens/v2/artist-detail.webp" alt="배우 상세" width="375" height="812" loading="lazy"><span class="sd-pin sd-pin--r" style="--y:27%" aria-hidden="true">1</span><span class="sd-pin sd-pin--l" style="--y:54%" aria-hidden="true">2</span><span class="sd-pin sd-pin--r" style="--y:72%" aria-hidden="true">3</span></div>
-<ol class="sd-notes"><li class="sd-note sd-note--r" style="--y:27%"><p class="sd-head"><span class="sd-num">1</span><b>대표</b></p><p class="sd-desc">사진 먼저 인물의 이미지를 확인합니다.</p></li>
-<li class="sd-note sd-note--l" style="--y:54%"><p class="sd-head"><span class="sd-num">2</span><b>정보</b></p><p class="sd-desc">구분 프로필과 포트폴리오, 경력을 탭으로 나눠 필요한 자료로 바로 이동합니다.</p></li>
-<li class="sd-note sd-note--r" style="--y:72%"><p class="sd-head"><span class="sd-num">3</span><b>기본</b></p><p class="sd-desc">정보 출생 연도와 키, 특기를 같은 형식으로 정리했습니다.</p></li>
-</ol></div></section></details>
-</article><aside><h3>더 살펴보기</h3><details><summary>시작 · 홈</summary>
-<section class="sd" aria-label="시작 화면 상세"><p class="sd-title"><span>시작</span></p>
-<div class="sd-stage"><div class="sd-phone"><img src="../images/project-01/screens/v2/splash.webp" alt="시작" width="375" height="812" loading="lazy"><span class="sd-pin sd-pin--r" style="--y:35%" aria-hidden="true">1</span><span class="sd-pin sd-pin--l" style="--y:61%" aria-hidden="true">2</span></div>
-<ol class="sd-notes"><li class="sd-note sd-note--r" style="--y:35%"><p class="sd-head"><span class="sd-num">1</span><b>첫</b></p><p class="sd-desc">문장 이제부터 내가 주인공이라는 문장으로 배우에게 먼저 말을 건넵니다.</p></li>
-<li class="sd-note sd-note--l" style="--y:61%"><p class="sd-head"><span class="sd-num">2</span><b>캐릭터</b></p><p class="sd-desc">보라색 캐릭터와 로고를 같은 축에 배치했습니다.</p></li>
-</ol></div></section>
-<section class="sd" aria-label="홈 화면 상세"><p class="sd-title"><span>홈</span></p>
-<div class="sd-stage"><div class="sd-phone"><img src="../images/project-01/screens/v2/home.webp" alt="홈" width="375" height="1528" loading="lazy"><span class="sd-pin sd-pin--r" style="--y:22%" aria-hidden="true">1</span><span class="sd-pin sd-pin--l" style="--y:46%" aria-hidden="true">2</span><span class="sd-pin sd-pin--r" style="--y:62%" aria-hidden="true">3</span><span class="sd-pin sd-pin--l" style="--y:81%" aria-hidden="true">4</span></div>
-<ol class="sd-notes"><li class="sd-note sd-note--r" style="--y:22%"><p class="sd-head"><span class="sd-num">1</span><b>추천작</b></p><p class="sd-desc">포스터를 크게 보여줘 작품의 분위기를 먼저 전달합니다.</p></li>
-<li class="sd-note sd-note--l" style="--y:46%"><p class="sd-head"><span class="sd-num">2</span><b>마감</b></p><p class="sd-desc">임박 지원 기한이 짧은 공고를 따로 모았습니다.</p></li>
-<li class="sd-note sd-note--r" style="--y:62%"><p class="sd-head"><span class="sd-num">3</span><b>아티스트</b></p><p class="sd-desc">배우 사진을 가로로 넘기며 새로운 얼굴을 찾습니다.</p></li>
-<li class="sd-note sd-note--l" style="--y:81%"><p class="sd-head"><span class="sd-num">4</span><b>숏폼</b></p><p class="sd-desc">짧은 영상으로 배우가 연기하는 모습을 볼 수 있습니다.</p></li>
-</ol></div></section></details>
-<details><summary>캐플 존 · 마이페이지</summary>
-<section class="sd" aria-label="캐플 존 화면 상세"><p class="sd-title"><span>캐플 존</span></p>
-<div class="sd-stage"><div class="sd-phone"><img src="../images/project-01/screens/v2/caplzone.webp" alt="캐플 존" width="375" height="812" loading="lazy"><span class="sd-pin sd-pin--r" style="--y:14%" aria-hidden="true">1</span><span class="sd-pin sd-pin--l" style="--y:42%" aria-hidden="true">2</span></div>
-<ol class="sd-notes"><li class="sd-note sd-note--r" style="--y:14%"><p class="sd-head"><span class="sd-num">1</span><b>게시물</b></p><p class="sd-desc">검색 배우의 소식과 게시글을 찾아볼 수 있습니다.</p></li>
-<li class="sd-note sd-note--l" style="--y:42%"><p class="sd-head"><span class="sd-num">2</span><b>피드</b></p><p class="sd-desc">작성자와 게시물을 함께 보여줘 최근 활동에서 배우 프로필로 관심이 이어지도록 했습니다.</p></li>
-</ol></div></section>
-<section class="sd" aria-label="마이페이지 화면 상세"><p class="sd-title"><span>마이페이지</span></p>
-<div class="sd-stage"><div class="sd-phone"><img src="../images/project-01/screens/v2/profile.webp" alt="마이페이지" width="375" height="1390" loading="lazy"><span class="sd-pin sd-pin--r" style="--y:15%" aria-hidden="true">1</span><span class="sd-pin sd-pin--l" style="--y:25%" aria-hidden="true">2</span><span class="sd-pin sd-pin--r" style="--y:76%" aria-hidden="true">3</span></div>
-<ol class="sd-notes"><li class="sd-note sd-note--r" style="--y:15%"><p class="sd-head"><span class="sd-num">1</span><b>공개</b></p><p class="sd-desc">설정 내 프로필이 다른 사람에게 보이는지 상단에서 확인합니다.</p></li>
-<li class="sd-note sd-note--l" style="--y:25%"><p class="sd-head"><span class="sd-num">2</span><b>내</b></p><p class="sd-desc">활동 활동 내역과 멤버십을 계정 설정보다 먼저 보여줍니다.</p></li>
-<li class="sd-note sd-note--r" style="--y:76%"><p class="sd-head"><span class="sd-num">3</span><b>계정</b></p><p class="sd-desc">관리 연결 계정처럼 가끔 확인하는 항목은 아래에 모았습니다.</p></li>
-</ol></div></section></details>
-<details><summary>멤버십 · 두 가지 요금 시안과 구독 관리</summary>
-<section class="sd" aria-label="월간 단일안 화면 상세"><p class="sd-title"><span>월간 단일안</span></p>
-<div class="sd-stage"><div class="sd-phone"><img src="../images/project-01/screens/v2/membership-monthly.webp" alt="월간 단일안" width="375" height="812" loading="lazy"><span class="sd-pin sd-pin--r" style="--y:40%" aria-hidden="true">1</span><span class="sd-pin sd-pin--l" style="--y:62%" aria-hidden="true">2</span></div>
-<ol class="sd-notes"><li class="sd-note sd-note--r" style="--y:40%"><p class="sd-head"><span class="sd-num">1</span><b>월간</b></p><p class="sd-desc">요금 한 달에 내는 금액을 먼저 보여주는 안입니다.</p></li>
-<li class="sd-note sd-note--l" style="--y:62%"><p class="sd-head"><span class="sd-num">2</span><b>혜택</b></p><p class="sd-desc">이용할 수 있는 기능을 한 목록에 정리했습니다.</p></li>
-</ol></div></section>
-<section class="sd" aria-label="기간 선택안 화면 상세"><p class="sd-title"><span>기간 선택안</span></p>
-<div class="sd-stage"><div class="sd-phone"><img src="../images/project-01/screens/v2/membership-plans.webp" alt="기간 선택안" width="375" height="812" loading="lazy"><span class="sd-pin sd-pin--r" style="--y:39%" aria-hidden="true">1</span><span class="sd-pin sd-pin--l" style="--y:69%" aria-hidden="true">2</span></div>
-<ol class="sd-notes"><li class="sd-note sd-note--r" style="--y:39%"><p class="sd-head"><span class="sd-num">1</span><b>기간</b></p><p class="sd-desc">선택 두 기간의 금액을 나란히 살펴보고 선택하는 안입니다.</p></li>
-<li class="sd-note sd-note--l" style="--y:69%"><p class="sd-head"><span class="sd-num">2</span><b>공통</b></p><p class="sd-desc">혜택 기간을 선택한 뒤 제공되는 기능을 다시 확인합니다.</p></li>
-</ol></div></section>
-<section class="sd" aria-label="구독 현황 화면 상세"><p class="sd-title"><span>구독 현황</span></p>
-<div class="sd-stage"><div class="sd-phone"><img src="../images/project-01/screens/v2/subscription.webp" alt="구독 현황" width="375" height="812" loading="lazy"><span class="sd-pin sd-pin--r" style="--y:26%" aria-hidden="true">1</span><span class="sd-pin sd-pin--l" style="--y:53%" aria-hidden="true">2</span><span class="sd-pin sd-pin--r" style="--y:89%" aria-hidden="true">3</span></div>
-<ol class="sd-notes"><li class="sd-note sd-note--r" style="--y:26%"><p class="sd-head"><span class="sd-num">1</span><b>이용</b></p><p class="sd-desc">상태 현재 구독 상태와 날짜를 함께 표시합니다.</p></li>
-<li class="sd-note sd-note--l" style="--y:53%"><p class="sd-head"><span class="sd-num">2</span><b>이용</b></p><p class="sd-desc">혜택 현재 사용할 수 있는 기능을 확인합니다.</p></li>
-<li class="sd-note sd-note--r" style="--y:89%"><p class="sd-head"><span class="sd-num">3</span><b>해지</b></p><p class="sd-desc">진입 구독 정보를 확인한 화면에서 해지 절차를 시작합니다.</p></li>
-</ol></div></section>
-<section class="sd" aria-label="해지 확인 화면 상세"><p class="sd-title"><span>해지 확인</span></p>
-<div class="sd-stage"><div class="sd-phone"><img src="../images/project-01/screens/v2/cancel.webp" alt="해지 확인" width="375" height="812" loading="lazy"><span class="sd-pin sd-pin--r" style="--y:21%" aria-hidden="true">1</span><span class="sd-pin sd-pin--l" style="--y:44%" aria-hidden="true">2</span><span class="sd-pin sd-pin--r" style="--y:90%" aria-hidden="true">3</span></div>
-<ol class="sd-notes"><li class="sd-note sd-note--r" style="--y:21%"><p class="sd-head"><span class="sd-num">1</span><b>종료</b></p><p class="sd-desc">시점 혜택이 언제 끝나는지 먼저 알립니다.</p></li>
-<li class="sd-note sd-note--l" style="--y:44%"><p class="sd-head"><span class="sd-num">2</span><b>변경</b></p><p class="sd-desc">사항 해지 후 제한되는 기능을 결정 전에 검토할 수 있게 했습니다.</p></li>
-<li class="sd-note sd-note--r" style="--y:90%"><p class="sd-head"><span class="sd-num">3</span><b>최종</b></p><p class="sd-desc">선택 유지와 해지 중 원하는 행동을 명시적으로 선택합니다.</p></li>
-</ol></div></section></details>
-<details><summary>디자인 시스템 · 서체와 컴포넌트</summary><div class="ds">
+<article id="casting"><small>01 &nbsp; 배역 지원</small><h3>내가 지원할 수 있는 배역일까?</h3><p>작품이 마음에 들어도 연령이나 촬영 지역이 맞지 않으면 지원하기 어렵습니다. <b>지원 가능 여부를 먼저 판단</b>하도록 목록에 조건 필터를 더하고, 상세에서는 포스터를 줄여 첫 화면에 모집 배역을 보여줬습니다.</p><div class="journey">
+<figure><div class="screen"><img src="../images/project-01/screens/v2/casting-event.webp" alt="캐스팅" width="375" height="812" loading="lazy"></div><figcaption><strong>조건으로 찾기</strong><p>연령과 촬영 지역을 조합하고 마감된 공고는 제외합니다. 남은 기간과 모집 배역을 카드에서 바로 비교할 수 있습니다.</p></figcaption></figure>
+<figure><div class="screen"><img loading="lazy" src="../images/project-01/screens/v2/casting-detail.webp" width="375" height="812" alt="배역 비교"></div><figcaption><strong>모집 요강 확인</strong><p>촬영 기간과 첫 번째 모집 배역이 한 화면에 보입니다. 조건을 읽는 동안에도 지원 버튼은 하단에 남겨뒀습니다.</p></figcaption></figure>
+<figure><div class="screen"><img src="../images/project-01/screens/v2/apply.webp" alt="지원서" width="375" height="812" loading="lazy"></div><figcaption><strong>프로필로 지원</strong><p>등록한 프로필을 불러와 반복 입력을 줄였습니다. 제출 전 작품과 배역을 다시 확인하고 메시지를 작성합니다.</p></figcaption></figure>
+</div>
+</article><article id="v2-events"><small>02 &nbsp; 행사 참여</small><h3>누구를 만나고 무엇을 배울까?</h3><p>오디션은 배역 조건이 중요하지만, 세미나는 <b>누구에게 무엇을 배울 수 있는지</b>가 선택의 기준입니다. 별도 탭을 두고 카드에는 주제와 연사를, 신청 직전에는 일정과 장소를 강조했습니다.</p><div class="journey">
+<figure><div class="screen"><img src="../images/project-01/screens/v2/events.webp" alt="이벤트" width="375" height="900" loading="lazy"></div><figcaption><strong>관심 행사 발견</strong><p>추천 행사에는 주제와 연사를 크게 담고, 다른 행사는 일정순으로 모아 날짜를 비교하기 쉽게 했습니다.</p></figcaption></figure>
+<figure><div class="screen"><img src="../images/project-01/screens/v2/event-detail.webp" alt="행사 상세" width="375" height="812" loading="lazy"></div><figcaption><strong>참석 조건 확인</strong><p>시간과 장소, 정원을 한곳에 모았습니다. 행사 소개를 읽기 전에 참석할 수 있는 일정인지 판단할 수 있습니다.</p></figcaption></figure>
+<figure><div class="screen"><img src="../images/project-01/screens/v2/event-apply.webp" alt="참여 신청" width="375" height="812" loading="lazy"></div><figcaption><strong>참여 신청</strong><p>행사명과 신청자 정보를 다시 보여줍니다. 신청만으로 참석이 확정된다고 오해하지 않도록 선정 안내를 덧붙였습니다.</p></figcaption></figure>
+</div>
+</article><article id="artists"><small>03 &nbsp; 배우 탐색</small><h3>어떤 배우가 배역에 어울릴까?</h3><p>사진을 크게 보여주면 배역에 어울리는 인상을 찾기 좋지만 여러 배우의 특기를 비교하기는 어렵습니다. <b>첫인상은 사진으로, 특기는 목록으로</b> 살펴볼 수 있게 두 가지 보기를 제공했습니다.</p><div class="journey">
+<figure><div class="screen"><img src="../images/project-01/screens/v2/artist-grid.webp" alt="사진 보기" width="375" height="812" loading="lazy"></div><figcaption><strong>사진으로 탐색</strong><p>이름을 몰라도 특기로 검색할 수 있습니다. 두 열로 배치한 대표 사진을 보며 배역의 이미지와 어울리는 배우를 찾습니다.</p></figcaption></figure>
+<figure><div class="screen"><img src="../images/project-01/screens/v2/artist-list.webp" alt="목록 보기" width="375" height="812" loading="lazy"></div><figcaption><strong>목록으로 비교</strong><p>사진을 줄이고 특기를 강조색으로 표시했습니다. 프로필을 하나씩 열지 않고도 배역에 필요한 기술을 비교할 수 있습니다.</p></figcaption></figure>
+<figure><div class="screen"><img src="../images/project-01/screens/v2/artist-detail.webp" alt="배우 상세" width="375" height="812" loading="lazy"></div><figcaption><strong>경력 확인</strong><p>프로필과 포트폴리오, 경력을 탭으로 나눴습니다. 기본 조건을 확인한 후 필요한 자료를 골라 볼 수 있습니다.</p></figcaption></figure>
+</div>
+</article><article><small>04 &nbsp; 시작과 홈</small><h3>오늘 살펴볼 작품을 한눈에</h3><div class="journey pair">
+<figure><div class="screen"><img src="../images/project-01/screens/v2/splash.webp" alt="시작" width="375" height="812" loading="lazy"></div><figcaption><strong>첫인상</strong><p>‘이제부터 내가 주인공’이라는 문구로 배우에게 말을 건넵니다. 보라색 캐릭터와 로고를 같은 축에 배치했습니다.</p></figcaption></figure>
+<figure><div class="screen"><img src="../images/project-01/screens/v2/home.webp" alt="홈" width="375" height="1528" loading="lazy"></div><figcaption><strong>홈에서 발견하는 기회</strong><p>추천작은 포스터로 분위기를 전하고, 마감이 임박한 공고는 따로 모았습니다. 아래로 내려가면 배우 사진과 연기 영상을 볼 수 있습니다.</p></figcaption></figure>
+</div>
+</article>
+<article><small>05 &nbsp; 활동과 관리</small><h3>게시물에서 프로필까지</h3><div class="journey pair">
+<figure><div class="screen"><img src="../images/project-01/screens/v2/caplzone.webp" alt="캐플 존" width="375" height="812" loading="lazy"></div><figcaption><strong>캐플 존</strong><p>작성자와 게시물을 함께 보여줍니다. 최근 활동에 관심이 생기면 배우의 프로필까지 이어서 살펴볼 수 있습니다.</p></figcaption></figure>
+<figure><div class="screen"><img src="../images/project-01/screens/v2/profile.webp" alt="마이페이지" width="375" height="1390" loading="lazy"></div><figcaption><strong>마이페이지</strong><p>프로필 공개 여부와 내 활동을 위에 배치했습니다. 자주 바꾸지 않는 연결 계정은 아래로 옮겼습니다.</p></figcaption></figure>
+</div>
+</article>
+<article><small>06 &nbsp; 멤버십</small><h3>가입할 때 무엇을 먼저 비교할까?</h3><p>요금과 선택 방식이 다른 두 시안입니다. 한 달 이용료를 바로 보여주는 방식과 이용 기간을 먼저 고르는 방식을 비교했습니다.</p><div class="journey pair">
+<figure><div class="screen"><img src="../images/project-01/screens/v2/membership-monthly.webp" alt="월간 단일안" width="375" height="812" loading="lazy"></div><figcaption><strong>A안 · 월간 단일 요금</strong><p>한 달에 내는 금액을 먼저 보여주고 이용 혜택을 이어서 설명합니다. 처음 가입할 때 고려할 선택지를 줄이는 안입니다.</p></figcaption></figure>
+<figure><div class="screen"><img src="../images/project-01/screens/v2/membership-plans.webp" alt="기간 선택안" width="375" height="812" loading="lazy"></div><figcaption><strong>B안 · 기간별 선택</strong><p>연간과 월간 금액을 한 화면에서 비교합니다. 두 요금제에 공통으로 포함된 기능은 한 번만 설명합니다.</p></figcaption></figure>
+</div>
+</article>
+<article><small>07 &nbsp; 구독 관리</small><h3>해지하면 언제부터 달라질까?</h3><div class="journey pair">
+<figure><div class="screen"><img src="../images/project-01/screens/v2/subscription.webp" alt="구독 현황" width="375" height="812" loading="lazy"></div><figcaption><strong>구독 현황</strong><p>현재 상태와 이용 기간을 먼저 보여줍니다. 이용 중인 혜택을 확인한 자리에서 해지 절차를 시작할 수 있습니다.</p></figcaption></figure>
+<figure><div class="screen"><img src="../images/project-01/screens/v2/cancel.webp" alt="해지 확인" width="375" height="812" loading="lazy"></div><figcaption><strong>해지 확인</strong><p>혜택 종료일과 제한되는 기능을 먼저 알려줍니다. 변경 사항을 확인한 뒤 유지와 해지 중 하나를 선택할 수 있습니다.</p></figcaption></figure>
+</div>
+</article>
+</section><section id="system"><small>04 &nbsp; / &nbsp; 디자인 시스템</small><h2>서체와 색상, 컴포넌트</h2><div class="ds">
             <div class="ds-row">
               <section class="ds-panel" aria-label="타이포그래피">
                 <p class="ds-heading">Typography</p>
@@ -241,7 +173,7 @@
               </div>
             </section>
           </div>
-          </details></aside></section><section id="result"><small>04 &nbsp; / &nbsp; 출시와 회고</small><h2>지원과 신청의 차이</h2><p>첫 버전에서는 4주 안에 배우가 지원하고 제작사가 검토하는 흐름에 집중했습니다. V2에서는 두 가지 신청 과정에서 배우가 확인할 내용을 구분했습니다.</p><div class="choice"><strong>배역 지원</strong><span>지원 조건과 제출 자료</span><b>프로필과 메시지 확인</b></div><div class="choice"><strong>행사 참여</strong><span>시간과 참석 가능 여부</span><b>일정과 선정 안내 확인</b></div><p class="next"><b>다음 검증 과제</b> &nbsp; 배우가 원하는 배역을 스스로 찾을 수 있을까? 행사 신청과 참석 확정을 구별할 수 있을까?</p></section></main>
+          </section><section id="result"><small>05 &nbsp; / &nbsp; 출시와 회고</small><h2>지원과 신청의 차이</h2><p>첫 버전에서는 4주 안에 배우가 지원하고 제작사가 검토하는 흐름에 집중했습니다. V2에서는 두 가지 신청 과정에서 배우가 확인할 내용을 구분했습니다.</p><div class="choice"><strong>배역 지원</strong><span>지원 조건과 제출 자료</span><b>프로필과 메시지 확인</b></div><div class="choice"><strong>행사 참여</strong><span>시간과 참석 가능 여부</span><b>일정과 선정 안내 확인</b></div><p class="next"><b>다음 검증 과제</b> &nbsp; 배우가 원하는 배역을 스스로 찾을 수 있을까? 행사 신청과 참석 확정을 구별할 수 있을까?</p></section></main>
 <footer class="site-footer">
     <div class="container">© <span id="year"></span> Lee Jihyeon</div>
   </footer>
